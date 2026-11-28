@@ -1,10 +1,17 @@
 {
- "version": "V22.437",
+ "version": "V22.438",
  "date": "2026-11-29",
  "notes": [
-  "Điều hành sản xuất – đổi bố cục menu: menu dọc bên trái là các mục lớn (Tổng quan, Đội xe, Xưởng PE, Cơ khí, Kho vật tư, Phê duyệt, Định mức, Sửa chữa TX, Nhiên liệu, Báo cáo & KPI, Khác); menu ngang phía trên là chức năng (Nhập liệu, Xác nhận, Sản lượng, Theo ngày, Tính lương, Danh mục, Lịch sử; Xưởng PE có thêm Lệnh sản xuất). “Điều hành SX & tiền lương” đổi thành “Đội xe”. Bỏ nội dung trùng: thanh menu ngang cũ của PHR/trang riêng, thanh chọn Đội xe - Cơ khí / Xưởng PE (thay bằng menu dọc), tiêu đề và tên người dùng lặp trong menu dọc. Trên điện thoại: các mục lớn là dải nút cuộn ngang phía trên, chức năng ở thanh dưới."
+  "Trang Điều hành sản xuất có chức năng Đăng ký và Quên mật khẩu (mã PIN qua email). Tài khoản đăng ký trên trang Điều hành SX chỉ dùng được trang đó (máy chủ chặn đăng nhập PHR); tài khoản PHR dùng được cả hai nơi. Admin nhận email khi có người đăng ký; Phòng PT&QLKCN cấp quyền, thu hồi ở Điều hành SX › Danh mục › Tài khoản (PHR › Quản trị tài khoản ghi rõ “Chỉ dùng Điều hành SX”). Thêm nút 📲 Cài đặt: cài ứng dụng lên điện thoại, link đăng ký & cài đặt …/dieuhanhsanxuat/?cai-dat, mã QR, chia sẻ qua Zalo. Cần cập nhật Code.gs V22.438."
  ],
  "history": [
+  {
+   "version": "V22.438",
+   "date": "2026-11-29",
+   "notes": [
+    "Trang Điều hành sản xuất có chức năng Đăng ký và Quên mật khẩu (mã PIN qua email). Tài khoản đăng ký trên trang Điều hành SX chỉ dùng được trang đó (máy chủ chặn đăng nhập PHR); tài khoản PHR dùng được cả hai nơi. Admin nhận email khi có người đăng ký; Phòng PT&QLKCN cấp quyền, thu hồi ở Điều hành SX › Danh mục › Tài khoản (PHR › Quản trị tài khoản ghi rõ “Chỉ dùng Điều hành SX”). Thêm nút 📲 Cài đặt: cài ứng dụng lên điện thoại, link đăng ký & cài đặt …/dieuhanhsanxuat/?cai-dat, mã QR, chia sẻ qua Zalo. Cần cập nhật Code.gs V22.438."
+   ]
+  },
   {
    "version": "V22.437",
    "date": "2026-11-29",
