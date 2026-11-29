@@ -1,10 +1,17 @@
 {
- "version": "V22.438",
+ "version": "V22.439",
  "date": "2026-11-29",
  "notes": [
-  "Trang Điều hành sản xuất có chức năng Đăng ký và Quên mật khẩu (mã PIN qua email). Tài khoản đăng ký trên trang Điều hành SX chỉ dùng được trang đó (máy chủ chặn đăng nhập PHR); tài khoản PHR dùng được cả hai nơi. Admin nhận email khi có người đăng ký; Phòng PT&QLKCN cấp quyền, thu hồi ở Điều hành SX › Danh mục › Tài khoản (PHR › Quản trị tài khoản ghi rõ “Chỉ dùng Điều hành SX”). Thêm nút 📲 Cài đặt: cài ứng dụng lên điện thoại, link đăng ký & cài đặt …/dieuhanhsanxuat/?cai-dat, mã QR, chia sẻ qua Zalo. Cần cập nhật Code.gs V22.438."
+  "Trang Điều hành sản xuất: đăng ký bằng số điện thoại (họ tên, mã nhân viên, mật khẩu – không cần mã xác thực, Phòng PT&QLKCN đối chiếu nhân sự rồi cấp quyền); đăng nhập bằng số điện thoại. Quên mật khẩu bằng số điện thoại: gửi yêu cầu, Phòng PT&QLKCN cấp mật khẩu tạm ở Danh mục › Tài khoản (🔑 Mật khẩu tạm, sao chép tin nhắn gửi Zalo), người dùng phải đặt mật khẩu mới khi đăng nhập. Bảng Tài khoản hiện họ tên, số điện thoại, tự gợi ý nhân sự trùng tên / MSNV và gắn MSNV khi cấp quyền. Cần cập nhật Code.gs V22.439."
  ],
  "history": [
+  {
+   "version": "V22.439",
+   "date": "2026-11-29",
+   "notes": [
+    "Trang Điều hành sản xuất: đăng ký bằng số điện thoại (họ tên, mã nhân viên, mật khẩu – không cần mã xác thực, Phòng PT&QLKCN đối chiếu nhân sự rồi cấp quyền); đăng nhập bằng số điện thoại. Quên mật khẩu bằng số điện thoại: gửi yêu cầu, Phòng PT&QLKCN cấp mật khẩu tạm ở Danh mục › Tài khoản (🔑 Mật khẩu tạm, sao chép tin nhắn gửi Zalo), người dùng phải đặt mật khẩu mới khi đăng nhập. Bảng Tài khoản hiện họ tên, số điện thoại, tự gợi ý nhân sự trùng tên / MSNV và gắn MSNV khi cấp quyền. Cần cập nhật Code.gs V22.439."
+   ]
+  },
   {
    "version": "V22.438",
    "date": "2026-11-29",
