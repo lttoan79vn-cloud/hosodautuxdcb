@@ -1,10 +1,17 @@
 {
- "version": "V22.439",
- "date": "2026-11-29",
+ "version": "V22.440",
+ "date": "2026-12-01",
  "notes": [
-  "Trang Điều hành sản xuất: đăng ký bằng số điện thoại (họ tên, mã nhân viên, mật khẩu – không cần mã xác thực, Phòng PT&QLKCN đối chiếu nhân sự rồi cấp quyền); đăng nhập bằng số điện thoại. Quên mật khẩu bằng số điện thoại: gửi yêu cầu, Phòng PT&QLKCN cấp mật khẩu tạm ở Danh mục › Tài khoản (🔑 Mật khẩu tạm, sao chép tin nhắn gửi Zalo), người dùng phải đặt mật khẩu mới khi đăng nhập. Bảng Tài khoản hiện họ tên, số điện thoại, tự gợi ý nhân sự trùng tên / MSNV và gắn MSNV khi cấp quyền. Cần cập nhật Code.gs V22.439."
+  "Sửa lỗi mất sản lượng các ngày nạp sau cùng và dữ liệu không giống nhau giữa PHR và trang Điều hành SX: khi lưu liên tục, Google Drive có thể trả bản cũ của gói dữ liệu tháng trong vài giây → lượt lưu sau ghi đè làm mất dòng của lượt trước. Máy chủ nay lưu kèm số phiên bản và bản mới nhất trong bộ nhớ đệm, đọc lại khi Drive trả bản cũ; chương trình tự gửi lại khi máy chủ báo lỗi tạm thời và tự nạp lại gói bị lỗi. Cần cập nhật Code.gs V22.440."
  ],
  "history": [
+  {
+   "version": "V22.440",
+   "date": "2026-12-01",
+   "notes": [
+    "Sửa lỗi mất sản lượng các ngày nạp sau cùng và dữ liệu không giống nhau giữa PHR và trang Điều hành SX: khi lưu liên tục, Google Drive có thể trả bản cũ của gói dữ liệu tháng trong vài giây → lượt lưu sau ghi đè làm mất dòng của lượt trước. Máy chủ nay lưu kèm số phiên bản và bản mới nhất trong bộ nhớ đệm, đọc lại khi Drive trả bản cũ; chương trình tự gửi lại khi máy chủ báo lỗi tạm thời và tự nạp lại gói bị lỗi. Cần cập nhật Code.gs V22.440."
+   ]
+  },
   {
    "version": "V22.439",
    "date": "2026-11-29",
