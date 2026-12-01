@@ -1,10 +1,17 @@
 {
- "version": "V22.442",
+ "version": "V22.443",
  "date": "2026-12-01",
  "notes": [
-  "Phiếu báo sản lượng / phần mềm cân ZEN: dòng đã có trong chương trình nay ghi rõ “đã nhập & đã xác nhận” hoặc “đã nhập – chờ xác nhận” (chưa tính chấm công, sản lượng, lương); thêm nút “✓ Xác nhận N chuyến đang chờ” ngay ở chân danh sách cho Phòng PT&QLKCN, Điều hành."
+  "Sửa nút “Xác nhận tất cả” (Xác nhận, Theo ngày, Nhập phiếu, Đối chiếu ZEN): trước đây gửi lần lượt từng mục và mất dòng tiến độ khi màn hình vẽ lại nên trông như mỗi lần chỉ xác nhận 1 mục; nay gửi tất cả trong một lượt, xác nhận hàng chục chuyến trong vài giây."
  ],
  "history": [
+  {
+   "version": "V22.443",
+   "date": "2026-12-01",
+   "notes": [
+    "Sửa nút “Xác nhận tất cả” (Xác nhận, Theo ngày, Nhập phiếu, Đối chiếu ZEN): trước đây gửi lần lượt từng mục và mất dòng tiến độ khi màn hình vẽ lại nên trông như mỗi lần chỉ xác nhận 1 mục; nay gửi tất cả trong một lượt, xác nhận hàng chục chuyến trong vài giây."
+   ]
+  },
   {
    "version": "V22.442",
    "date": "2026-12-01",
