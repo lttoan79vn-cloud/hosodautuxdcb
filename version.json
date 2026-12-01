@@ -1,10 +1,17 @@
 {
- "version": "V22.441",
+ "version": "V22.442",
  "date": "2026-12-01",
  "notes": [
-  "Nhập phiếu: phiếu của tháng trước (VD: ngày 01/12 nhập phiếu cân 29–30/11) không còn bị chặn “ngày ngoài kỳ” mà ghi vào đúng tháng của ngày phiếu. Thêm nút “🔎 Đối chiếu cả tháng với ZEN” ở Nhập phiếu › Lấy từ phần mềm cân ZEN: từng ngày so số chuyến trên ZEN với số đã xác nhận / chờ xác nhận / chưa nhập / không nhập được (kèm lý do); một bấm đưa các chuyến còn thiếu vào danh sách để Nhập, một bấm xác nhận các chuyến đang chờ."
+  "Phiếu báo sản lượng / phần mềm cân ZEN: dòng đã có trong chương trình nay ghi rõ “đã nhập & đã xác nhận” hoặc “đã nhập – chờ xác nhận” (chưa tính chấm công, sản lượng, lương); thêm nút “✓ Xác nhận N chuyến đang chờ” ngay ở chân danh sách cho Phòng PT&QLKCN, Điều hành."
  ],
  "history": [
+  {
+   "version": "V22.442",
+   "date": "2026-12-01",
+   "notes": [
+    "Phiếu báo sản lượng / phần mềm cân ZEN: dòng đã có trong chương trình nay ghi rõ “đã nhập & đã xác nhận” hoặc “đã nhập – chờ xác nhận” (chưa tính chấm công, sản lượng, lương); thêm nút “✓ Xác nhận N chuyến đang chờ” ngay ở chân danh sách cho Phòng PT&QLKCN, Điều hành."
+   ]
+  },
   {
    "version": "V22.441",
    "date": "2026-12-01",
