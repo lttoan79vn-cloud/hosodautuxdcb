@@ -1,10 +1,17 @@
 {
- "version": "V22.443",
+ "version": "V22.444",
  "date": "2026-12-01",
  "notes": [
-  "Sửa nút “Xác nhận tất cả” (Xác nhận, Theo ngày, Nhập phiếu, Đối chiếu ZEN): trước đây gửi lần lượt từng mục và mất dòng tiến độ khi màn hình vẽ lại nên trông như mỗi lần chỉ xác nhận 1 mục; nay gửi tất cả trong một lượt, xác nhận hàng chục chuyến trong vài giây."
+  "Tự động cập nhật từ phần mềm cân ZEN (Nhập phiếu › Lấy từ phần mềm cân ZEN › ⏱ Tự động cập nhật): Phòng PT&QLKCN cài giờ chạy trong ngày (VD 06:30, 12:00, 17:30) và/hoặc theo dõi liên tục mỗi 15/30/60 phút, số ngày quét lại, nhà máy, tự xác nhận. Đến giờ, máy Phòng PT&QLKCN / Điều hành đang mở chương trình tự lấy phiếu cân, nhập chuyến mới (bỏ qua chuyến đã có, kể cả phiếu tháng trước), tự xác nhận chuyến chờ khớp ZEN; nhiều máy cùng mở không nhập trùng; có nút Chạy ngay và nhật ký các lần chạy."
  ],
  "history": [
+  {
+   "version": "V22.444",
+   "date": "2026-12-01",
+   "notes": [
+    "Tự động cập nhật từ phần mềm cân ZEN (Nhập phiếu › Lấy từ phần mềm cân ZEN › ⏱ Tự động cập nhật): Phòng PT&QLKCN cài giờ chạy trong ngày (VD 06:30, 12:00, 17:30) và/hoặc theo dõi liên tục mỗi 15/30/60 phút, số ngày quét lại, nhà máy, tự xác nhận. Đến giờ, máy Phòng PT&QLKCN / Điều hành đang mở chương trình tự lấy phiếu cân, nhập chuyến mới (bỏ qua chuyến đã có, kể cả phiếu tháng trước), tự xác nhận chuyến chờ khớp ZEN; nhiều máy cùng mở không nhập trùng; có nút Chạy ngay và nhật ký các lần chạy."
+   ]
+  },
   {
    "version": "V22.443",
    "date": "2026-12-01",
