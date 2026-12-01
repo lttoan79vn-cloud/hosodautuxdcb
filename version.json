@@ -1,10 +1,17 @@
 {
- "version": "V22.440",
+ "version": "V22.441",
  "date": "2026-12-01",
  "notes": [
-  "Sửa lỗi mất sản lượng các ngày nạp sau cùng và dữ liệu không giống nhau giữa PHR và trang Điều hành SX: khi lưu liên tục, Google Drive có thể trả bản cũ của gói dữ liệu tháng trong vài giây → lượt lưu sau ghi đè làm mất dòng của lượt trước. Máy chủ nay lưu kèm số phiên bản và bản mới nhất trong bộ nhớ đệm, đọc lại khi Drive trả bản cũ; chương trình tự gửi lại khi máy chủ báo lỗi tạm thời và tự nạp lại gói bị lỗi. Cần cập nhật Code.gs V22.440."
+  "Nhập phiếu: phiếu của tháng trước (VD: ngày 01/12 nhập phiếu cân 29–30/11) không còn bị chặn “ngày ngoài kỳ” mà ghi vào đúng tháng của ngày phiếu. Thêm nút “🔎 Đối chiếu cả tháng với ZEN” ở Nhập phiếu › Lấy từ phần mềm cân ZEN: từng ngày so số chuyến trên ZEN với số đã xác nhận / chờ xác nhận / chưa nhập / không nhập được (kèm lý do); một bấm đưa các chuyến còn thiếu vào danh sách để Nhập, một bấm xác nhận các chuyến đang chờ."
  ],
  "history": [
+  {
+   "version": "V22.441",
+   "date": "2026-12-01",
+   "notes": [
+    "Nhập phiếu: phiếu của tháng trước (VD: ngày 01/12 nhập phiếu cân 29–30/11) không còn bị chặn “ngày ngoài kỳ” mà ghi vào đúng tháng của ngày phiếu. Thêm nút “🔎 Đối chiếu cả tháng với ZEN” ở Nhập phiếu › Lấy từ phần mềm cân ZEN: từng ngày so số chuyến trên ZEN với số đã xác nhận / chờ xác nhận / chưa nhập / không nhập được (kèm lý do); một bấm đưa các chuyến còn thiếu vào danh sách để Nhập, một bấm xác nhận các chuyến đang chờ."
+   ]
+  },
   {
    "version": "V22.440",
    "date": "2026-12-01",
