@@ -1,10 +1,17 @@
 {
- "version": "V22.444",
- "date": "2026-12-01",
+ "version": "V22.445",
+ "date": "2026-12-02",
  "notes": [
-  "Tự động cập nhật từ phần mềm cân ZEN (Nhập phiếu › Lấy từ phần mềm cân ZEN › ⏱ Tự động cập nhật): Phòng PT&QLKCN cài giờ chạy trong ngày (VD 06:30, 12:00, 17:30) và/hoặc theo dõi liên tục mỗi 15/30/60 phút, số ngày quét lại, nhà máy, tự xác nhận. Đến giờ, máy Phòng PT&QLKCN / Điều hành đang mở chương trình tự lấy phiếu cân, nhập chuyến mới (bỏ qua chuyến đã có, kể cả phiếu tháng trước), tự xác nhận chuyến chờ khớp ZEN; nhiều máy cùng mở không nhập trùng; có nút Chạy ngay và nhật ký các lần chạy."
+  "Sản lượng (Đội xe): thêm khung Đối chiếu báo cáo sản lượng mủ vận chuyển về nhà máy – nạp file PDF/Excel Báo cáo tổng hợp tháng (P.QLCL xác nhận), chương trình tự đọc số mủ nước, mủ tạp theo đơn vị × nhà máy và mủ tạp xe tải thùng 1T–4T, so với chuyến đã xác nhận / đang chờ trên hệ thống, chỉ rõ dòng khớp, dòng sẽ khớp khi xác nhận nốt và dòng lệch; nhắc chuyến mủ tạp chỉ nhập công, chuyến chưa ghi nhà máy, thu mua."
  ],
  "history": [
+  {
+   "version": "V22.445",
+   "date": "2026-12-02",
+   "notes": [
+    "Sản lượng (Đội xe): thêm khung Đối chiếu báo cáo sản lượng mủ vận chuyển về nhà máy – nạp file PDF/Excel Báo cáo tổng hợp tháng (P.QLCL xác nhận), chương trình tự đọc số mủ nước, mủ tạp theo đơn vị × nhà máy và mủ tạp xe tải thùng 1T–4T, so với chuyến đã xác nhận / đang chờ trên hệ thống, chỉ rõ dòng khớp, dòng sẽ khớp khi xác nhận nốt và dòng lệch; nhắc chuyến mủ tạp chỉ nhập công, chuyến chưa ghi nhà máy, thu mua."
+   ]
+  },
   {
    "version": "V22.444",
    "date": "2026-12-01",
