@@ -1,10 +1,17 @@
 {
- "version": "V22.446",
+ "version": "V22.447",
  "date": "2026-12-02",
  "notes": [
-  "Đối chiếu báo cáo sản lượng mủ vận chuyển: nhóm NM Bố Lá – Ly Tâm gộp mọi nhà máy tên Bố Lá / Ly Tâm như báo cáo; mủ tạp xe tải thùng 1T–4T chỉ so ở bảng riêng (không cộng trùng vào cột mủ tạp đơn vị); bấm từng dòng để xem sản lượng hệ thống theo ngày; ghi chú liệt kê chuyến có tên nhà máy lạ, nguồn ngoài 6 đội, loại vận chuyển khác kèm số chuyến và kg."
+  "Tính lương & biểu mẫu (Đội xe): thêm biểu mẫu Báo cáo tổng hợp sản lượng mủ vận chuyển về các nhà máy theo mẫu tháng 11/2026 (P.QLCL xác nhận – Phòng PT&QLKCN): mủ nước, mủ tạp từng ĐSX × NM Cuaparis / NM Bố Lá – Ly Tâm, tổng 2 nhà máy, ghi chú mủ tạp xe tải thùng; lấy số chuyến đã xác nhận, mủ tạp chưa có kg lấy theo báo cáo P.QLCL đã nạp; xuất Excel, Word, PDF và có trong Trọn bộ."
  ],
  "history": [
+  {
+   "version": "V22.447",
+   "date": "2026-12-02",
+   "notes": [
+    "Tính lương & biểu mẫu (Đội xe): thêm biểu mẫu Báo cáo tổng hợp sản lượng mủ vận chuyển về các nhà máy theo mẫu tháng 11/2026 (P.QLCL xác nhận – Phòng PT&QLKCN): mủ nước, mủ tạp từng ĐSX × NM Cuaparis / NM Bố Lá – Ly Tâm, tổng 2 nhà máy, ghi chú mủ tạp xe tải thùng; lấy số chuyến đã xác nhận, mủ tạp chưa có kg lấy theo báo cáo P.QLCL đã nạp; xuất Excel, Word, PDF và có trong Trọn bộ."
+   ]
+  },
   {
    "version": "V22.446",
    "date": "2026-12-02",
