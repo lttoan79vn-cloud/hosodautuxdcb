@@ -1,10 +1,17 @@
 {
- "version": "V22.445",
+ "version": "V22.446",
  "date": "2026-12-02",
  "notes": [
-  "Sản lượng (Đội xe): thêm khung Đối chiếu báo cáo sản lượng mủ vận chuyển về nhà máy – nạp file PDF/Excel Báo cáo tổng hợp tháng (P.QLCL xác nhận), chương trình tự đọc số mủ nước, mủ tạp theo đơn vị × nhà máy và mủ tạp xe tải thùng 1T–4T, so với chuyến đã xác nhận / đang chờ trên hệ thống, chỉ rõ dòng khớp, dòng sẽ khớp khi xác nhận nốt và dòng lệch; nhắc chuyến mủ tạp chỉ nhập công, chuyến chưa ghi nhà máy, thu mua."
+  "Đối chiếu báo cáo sản lượng mủ vận chuyển: nhóm NM Bố Lá – Ly Tâm gộp mọi nhà máy tên Bố Lá / Ly Tâm như báo cáo; mủ tạp xe tải thùng 1T–4T chỉ so ở bảng riêng (không cộng trùng vào cột mủ tạp đơn vị); bấm từng dòng để xem sản lượng hệ thống theo ngày; ghi chú liệt kê chuyến có tên nhà máy lạ, nguồn ngoài 6 đội, loại vận chuyển khác kèm số chuyến và kg."
  ],
  "history": [
+  {
+   "version": "V22.446",
+   "date": "2026-12-02",
+   "notes": [
+    "Đối chiếu báo cáo sản lượng mủ vận chuyển: nhóm NM Bố Lá – Ly Tâm gộp mọi nhà máy tên Bố Lá / Ly Tâm như báo cáo; mủ tạp xe tải thùng 1T–4T chỉ so ở bảng riêng (không cộng trùng vào cột mủ tạp đơn vị); bấm từng dòng để xem sản lượng hệ thống theo ngày; ghi chú liệt kê chuyến có tên nhà máy lạ, nguồn ngoài 6 đội, loại vận chuyển khác kèm số chuyến và kg."
+   ]
+  },
   {
    "version": "V22.445",
    "date": "2026-12-02",
