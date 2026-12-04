@@ -1,13 +1,21 @@
 {
- "version": "V22.448",
+ "version": "V22.449",
  "date": "2026-12-04",
  "notes": [
-  "Soạn thảo văn bản: mẫu văn bản của Phòng cho mọi loại văn bản – 📂 Quản lý mẫu: nạp mẫu từ file Word (.docx) (tự nhận loại, tên loại như BIÊN BẢN HỌP PHÒNG, trích yếu, nội dung giữ đề mục, chữ đậm/nghiêng, bảng, các ô chữ ký, nơi nhận), lưu văn bản đang soạn làm mẫu, đặt ★ mẫu mặc định thay mẫu có sẵn của chương trình.",
-  "Soạn thảo văn bản: thành phần ký bổ sung cho mọi loại văn bản (người lập, xác nhận các phòng…) in cùng hàng người ký chính / Thư ký – Chủ trì; biên bản đổi được chức danh ký và chọn trình bày Tự do; ô Tên loại in trên tiêu đề.",
-  "Soạn thảo thông minh: 🤖 Soạn văn bản theo mẫu (AI) – nhập ý chính, số liệu, AI soạn văn bản mới giữ bố cục, đề mục, văn phong của mẫu, không tự đặt số liệu.",
-  "KPI Phòng: 📥 Nạp kết quả chấm (Excel) – nạp % hoàn thành, kết quả thực hiện, nhận xét từ file Bảng tổng hợp chấm điểm KPI (khớp tiêu chí theo tên); 📝 Biên bản họp Phòng – lập biên bản họp đánh giá nhiệm vụ theo điểm KPI của kỳ."
+  "KPI Phòng: 📋 Danh mục báo cáo, sản phẩm định kỳ cho từng cá nhân theo mọi nội dung KPI (thiết bị, năng lượng, ISO, KHCN, EUDR, quy hoạch, đấu thầu, đội xe, xưởng PE, nhiên liệu, an toàn, báo cáo…) – tần suất, hạn, nơi nhận, minh chứng; danh mục mẫu theo chức danh, sửa ở ⚙ Danh mục.",
+  "Cá nhân tự cập nhật trong phiếu KPI tháng: đã thực hiện, ngày hoàn thành, số văn bản / minh chứng; tự nhận văn bản đã lấy số trong Sổ văn bản; tự kiểm tra Đúng (trong hạn) – Đủ (có minh chứng, đủ số lần), tính điểm từng việc và cộng vào gợi ý % hoàn thành; nút ↻ Tính lại theo hệ thống.",
+  "Bảng tổng hợp tự kiểm tra cả Phòng; Biên bản họp Phòng tự nêu số việc đúng – đủ, trễ hạn, thiếu minh chứng, chưa thực hiện và danh sách tồn tại cần khắc phục."
  ],
  "history": [
+  {
+   "version": "V22.449",
+   "date": "2026-12-04",
+   "notes": [
+    "KPI Phòng: 📋 Danh mục báo cáo, sản phẩm định kỳ cho từng cá nhân theo mọi nội dung KPI (thiết bị, năng lượng, ISO, KHCN, EUDR, quy hoạch, đấu thầu, đội xe, xưởng PE, nhiên liệu, an toàn, báo cáo…) – tần suất, hạn, nơi nhận, minh chứng; danh mục mẫu theo chức danh, sửa ở ⚙ Danh mục.",
+    "Cá nhân tự cập nhật trong phiếu KPI tháng: đã thực hiện, ngày hoàn thành, số văn bản / minh chứng; tự nhận văn bản đã lấy số trong Sổ văn bản; tự kiểm tra Đúng (trong hạn) – Đủ (có minh chứng, đủ số lần), tính điểm từng việc và cộng vào gợi ý % hoàn thành; nút ↻ Tính lại theo hệ thống.",
+    "Bảng tổng hợp tự kiểm tra cả Phòng; Biên bản họp Phòng tự nêu số việc đúng – đủ, trễ hạn, thiếu minh chứng, chưa thực hiện và danh sách tồn tại cần khắc phục."
+   ]
+  },
   {
    "version": "V22.448",
    "date": "2026-12-04",
