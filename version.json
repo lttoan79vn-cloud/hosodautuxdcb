@@ -1,12 +1,21 @@
 {
- "version": "V22.449",
+ "version": "V22.450",
  "date": "2026-12-04",
  "notes": [
-  "KPI Phòng: 📋 Danh mục báo cáo, sản phẩm định kỳ cho từng cá nhân theo mọi nội dung KPI (thiết bị, năng lượng, ISO, KHCN, EUDR, quy hoạch, đấu thầu, đội xe, xưởng PE, nhiên liệu, an toàn, báo cáo…) – tần suất, hạn, nơi nhận, minh chứng; danh mục mẫu theo chức danh, sửa ở ⚙ Danh mục.",
-  "Cá nhân tự cập nhật trong phiếu KPI tháng: đã thực hiện, ngày hoàn thành, số văn bản / minh chứng; tự nhận văn bản đã lấy số trong Sổ văn bản; tự kiểm tra Đúng (trong hạn) – Đủ (có minh chứng, đủ số lần), tính điểm từng việc và cộng vào gợi ý % hoàn thành; nút ↻ Tính lại theo hệ thống.",
-  "Bảng tổng hợp tự kiểm tra cả Phòng; Biên bản họp Phòng tự nêu số việc đúng – đủ, trễ hạn, thiếu minh chứng, chưa thực hiện và danh sách tồn tại cần khắc phục."
+  "KPI Phòng – đánh giá công việc đầu tư XDCB theo bước kế hoạch trong tháng: bước có ngày kết thúc kế hoạch trong kỳ là việc được giao của gói; hoàn thành các bước đó trong kỳ = 100% phần việc của gói (bước làm bù, làm vượt được cộng); mỗi gói tính vào một nội dung KPI, bước lựa chọn nhà thầu vào nội dung đấu thầu.",
+  "Nội dung KPI trong kỳ không phát sinh việc được giao, bước kế hoạch hay báo cáo đến hạn → tự tính hoàn thành 100% (vẫn có 💡 gợi ý nếu thực tế có làm).",
+  "⬇ Excel KPI: bộ file có công thức – Hướng dẫn, Tổng hợp (liên kết sheet cá nhân, KPI Phòng bình quân), từng cá nhân (% tính, điểm, tổng, xếp loại), Danh mục BC (đúng hạn, đủ, điểm, tự kiểm tra), XDCB theo bước (hoàn thành trong kỳ, % theo gói, bình quân cá nhân), thang Xếp loại sửa được."
  ],
  "history": [
+  {
+   "version": "V22.450",
+   "date": "2026-12-04",
+   "notes": [
+    "KPI Phòng – đánh giá công việc đầu tư XDCB theo bước kế hoạch trong tháng: bước có ngày kết thúc kế hoạch trong kỳ là việc được giao của gói; hoàn thành các bước đó trong kỳ = 100% phần việc của gói (bước làm bù, làm vượt được cộng); mỗi gói tính vào một nội dung KPI, bước lựa chọn nhà thầu vào nội dung đấu thầu.",
+    "Nội dung KPI trong kỳ không phát sinh việc được giao, bước kế hoạch hay báo cáo đến hạn → tự tính hoàn thành 100% (vẫn có 💡 gợi ý nếu thực tế có làm).",
+    "⬇ Excel KPI: bộ file có công thức – Hướng dẫn, Tổng hợp (liên kết sheet cá nhân, KPI Phòng bình quân), từng cá nhân (% tính, điểm, tổng, xếp loại), Danh mục BC (đúng hạn, đủ, điểm, tự kiểm tra), XDCB theo bước (hoàn thành trong kỳ, % theo gói, bình quân cá nhân), thang Xếp loại sửa được."
+   ]
+  },
   {
    "version": "V22.449",
    "date": "2026-12-04",
