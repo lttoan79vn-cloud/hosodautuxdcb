@@ -1,12 +1,21 @@
 {
- "version": "V22.450",
- "date": "2026-12-04",
+ "version": "V22.451",
+ "date": "2026-12-05",
  "notes": [
-  "KPI Phòng – đánh giá công việc đầu tư XDCB theo bước kế hoạch trong tháng: bước có ngày kết thúc kế hoạch trong kỳ là việc được giao của gói; hoàn thành các bước đó trong kỳ = 100% phần việc của gói (bước làm bù, làm vượt được cộng); mỗi gói tính vào một nội dung KPI, bước lựa chọn nhà thầu vào nội dung đấu thầu.",
-  "Nội dung KPI trong kỳ không phát sinh việc được giao, bước kế hoạch hay báo cáo đến hạn → tự tính hoàn thành 100% (vẫn có 💡 gợi ý nếu thực tế có làm).",
-  "⬇ Excel KPI: bộ file có công thức – Hướng dẫn, Tổng hợp (liên kết sheet cá nhân, KPI Phòng bình quân), từng cá nhân (% tính, điểm, tổng, xếp loại), Danh mục BC (đúng hạn, đủ, điểm, tự kiểm tra), XDCB theo bước (hoàn thành trong kỳ, % theo gói, bình quân cá nhân), thang Xếp loại sửa được."
+  "🔔 Số nền đỏ cảnh báo việc cần thực hiện trên menu: Báo cáo (danh mục báo cáo KPI của tôi quá hạn / sắp đến hạn, phiếu KPI tháng trước chờ lãnh đạo đánh giá), Kế hoạch (việc mới được giao chưa xem), Điều hành SX (chuyến, phiếu chờ xác nhận, lệnh chờ duyệt), Tổng quan (lịch công tác quá hạn / đến hạn).",
+  "Chuông 🔔 ở đầu trang: tổng số việc, danh sách theo nhóm, nút Mở để thực hiện đưa thẳng tới phiếu / màn hình cần xử lý; số hiện trên biểu tượng ứng dụng khi cài trên điện thoại.",
+  "Điều hành SX: số chờ xác nhận / phê duyệt đổi sang nền đỏ viền trắng; trang riêng hiện số trên biểu tượng ứng dụng, tiêu đề tab và thông báo khi có việc chờ."
  ],
  "history": [
+  {
+   "version": "V22.451",
+   "date": "2026-12-05",
+   "notes": [
+    "🔔 Số nền đỏ cảnh báo việc cần thực hiện trên menu: Báo cáo (danh mục báo cáo KPI của tôi quá hạn / sắp đến hạn, phiếu KPI tháng trước chờ lãnh đạo đánh giá), Kế hoạch (việc mới được giao chưa xem), Điều hành SX (chuyến, phiếu chờ xác nhận, lệnh chờ duyệt), Tổng quan (lịch công tác quá hạn / đến hạn).",
+    "Chuông 🔔 ở đầu trang: tổng số việc, danh sách theo nhóm, nút Mở để thực hiện đưa thẳng tới phiếu / màn hình cần xử lý; số hiện trên biểu tượng ứng dụng khi cài trên điện thoại.",
+    "Điều hành SX: số chờ xác nhận / phê duyệt đổi sang nền đỏ viền trắng; trang riêng hiện số trên biểu tượng ứng dụng, tiêu đề tab và thông báo khi có việc chờ."
+   ]
+  },
   {
    "version": "V22.450",
    "date": "2026-12-04",
