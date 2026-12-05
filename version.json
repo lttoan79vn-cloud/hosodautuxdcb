@@ -1,12 +1,21 @@
 {
- "version": "V22.451",
+ "version": "V22.452",
  "date": "2026-12-05",
  "notes": [
-  "🔔 Số nền đỏ cảnh báo việc cần thực hiện trên menu: Báo cáo (danh mục báo cáo KPI của tôi quá hạn / sắp đến hạn, phiếu KPI tháng trước chờ lãnh đạo đánh giá), Kế hoạch (việc mới được giao chưa xem), Điều hành SX (chuyến, phiếu chờ xác nhận, lệnh chờ duyệt), Tổng quan (lịch công tác quá hạn / đến hạn).",
-  "Chuông 🔔 ở đầu trang: tổng số việc, danh sách theo nhóm, nút Mở để thực hiện đưa thẳng tới phiếu / màn hình cần xử lý; số hiện trên biểu tượng ứng dụng khi cài trên điện thoại.",
-  "Điều hành SX: số chờ xác nhận / phê duyệt đổi sang nền đỏ viền trắng; trang riêng hiện số trên biểu tượng ứng dụng, tiêu đề tab và thông báo khi có việc chờ."
+  "🗄 Kho lưu trữ – menu mới ở cuối thanh menu: lưu trữ tập trung văn bản người dùng soạn và bản đã trình ký thành bộ hồ sơ.",
+  "📁 Bộ hồ sơ dự án: mỗi hồ sơ đầu tư XDCB / thiết bị / giá thành là một bộ – danh sách văn bản, số ngày, bản đã ký, tệp đính kèm, tình trạng đủ / thiếu bản ký; ⬇ Trọn bộ (.zip) gồm mục lục, bản đã ký, bản soạn Word, tệp đính kèm; 📎 Bản ký mở đúng văn bản để tải lên.",
+  "📝 Văn bản đã ban hành: Sổ văn bản theo năm / tháng – ⬆ tải lên bản đã ký, tải về, Word bản soạn, ⬇ Trọn bộ tháng / năm kèm sổ đăng ký văn bản đi."
  ],
  "history": [
+  {
+   "version": "V22.452",
+   "date": "2026-12-05",
+   "notes": [
+    "🗄 Kho lưu trữ – menu mới ở cuối thanh menu: lưu trữ tập trung văn bản người dùng soạn và bản đã trình ký thành bộ hồ sơ.",
+    "📁 Bộ hồ sơ dự án: mỗi hồ sơ đầu tư XDCB / thiết bị / giá thành là một bộ – danh sách văn bản, số ngày, bản đã ký, tệp đính kèm, tình trạng đủ / thiếu bản ký; ⬇ Trọn bộ (.zip) gồm mục lục, bản đã ký, bản soạn Word, tệp đính kèm; 📎 Bản ký mở đúng văn bản để tải lên.",
+    "📝 Văn bản đã ban hành: Sổ văn bản theo năm / tháng – ⬆ tải lên bản đã ký, tải về, Word bản soạn, ⬇ Trọn bộ tháng / năm kèm sổ đăng ký văn bản đi."
+   ]
+  },
   {
    "version": "V22.451",
    "date": "2026-12-05",
