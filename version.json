@@ -1,12 +1,19 @@
 {
- "version": "V22.452",
- "date": "2026-12-05",
+ "version": "V22.453",
+ "date": "2026-12-06",
  "notes": [
-  "🗄 Kho lưu trữ – menu mới ở cuối thanh menu: lưu trữ tập trung văn bản người dùng soạn và bản đã trình ký thành bộ hồ sơ.",
-  "📁 Bộ hồ sơ dự án: mỗi hồ sơ đầu tư XDCB / thiết bị / giá thành là một bộ – danh sách văn bản, số ngày, bản đã ký, tệp đính kèm, tình trạng đủ / thiếu bản ký; ⬇ Trọn bộ (.zip) gồm mục lục, bản đã ký, bản soạn Word, tệp đính kèm; 📎 Bản ký mở đúng văn bản để tải lên.",
-  "📝 Văn bản đã ban hành: Sổ văn bản theo năm / tháng – ⬆ tải lên bản đã ký, tải về, Word bản soạn, ⬇ Trọn bộ tháng / năm kèm sổ đăng ký văn bản đi."
+  "Hồ sơ giá thành – Bảng báo giá & dự toán: 📷 Quét file báo giá (ảnh chụp điện thoại, PDF scan, Word, Excel) – AI đọc tên đơn vị, địa chỉ, người đại diện, điện thoại, MST, tài khoản, số / ngày báo giá, VAT, danh mục và đơn giá; xem lại, ghép từng dòng vào danh mục (hoặc thêm dòng mới), quy đổi giá đã gồm VAT; 📷 Quét nhiều file báo giá – mỗi file một đơn vị.",
+  "Soạn thảo văn bản: văn bản của Phòng ghi tên Phòng (PHÒNG PT&QLKCN) và họ tên người ký – không ghi KT. Trưởng phòng / Phó phòng; người soạn chọn được mọi người của Phòng ký; bản nháp cũ tự chuyển."
  ],
  "history": [
+  {
+   "version": "V22.453",
+   "date": "2026-12-06",
+   "notes": [
+    "Hồ sơ giá thành – Bảng báo giá & dự toán: 📷 Quét file báo giá (ảnh chụp điện thoại, PDF scan, Word, Excel) – AI đọc tên đơn vị, địa chỉ, người đại diện, điện thoại, MST, tài khoản, số / ngày báo giá, VAT, danh mục và đơn giá; xem lại, ghép từng dòng vào danh mục (hoặc thêm dòng mới), quy đổi giá đã gồm VAT; 📷 Quét nhiều file báo giá – mỗi file một đơn vị.",
+    "Soạn thảo văn bản: văn bản của Phòng ghi tên Phòng (PHÒNG PT&QLKCN) và họ tên người ký – không ghi KT. Trưởng phòng / Phó phòng; người soạn chọn được mọi người của Phòng ký; bản nháp cũ tự chuyển."
+   ]
+  },
   {
    "version": "V22.452",
    "date": "2026-12-05",
