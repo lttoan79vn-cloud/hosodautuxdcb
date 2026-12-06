@@ -1,11 +1,19 @@
 {
- "version": "V22.453",
+ "version": "V22.454",
  "date": "2026-12-06",
  "notes": [
-  "Hồ sơ giá thành – Bảng báo giá & dự toán: 📷 Quét file báo giá (ảnh chụp điện thoại, PDF scan, Word, Excel) – AI đọc tên đơn vị, địa chỉ, người đại diện, điện thoại, MST, tài khoản, số / ngày báo giá, VAT, danh mục và đơn giá; xem lại, ghép từng dòng vào danh mục (hoặc thêm dòng mới), quy đổi giá đã gồm VAT; 📷 Quét nhiều file báo giá – mỗi file một đơn vị.",
-  "Soạn thảo văn bản: văn bản của Phòng ghi tên Phòng (PHÒNG PT&QLKCN) và họ tên người ký – không ghi KT. Trưởng phòng / Phó phòng; người soạn chọn được mọi người của Phòng ký; bản nháp cũ tự chuyển."
+  "Soạn thảo văn bản: “Kính gửi:” lùi vào 2 tab cho cân đối, các nơi nhận thẳng cột, mỗi nơi một dòng (dòng cuối dấu chấm) – cả xem trước, in và Word.",
+  "Có Kính gửi thì Nơi nhận tự có dòng “- Như trên;” ở đầu; nút chọn nhanh nơi nhận khác (Ban TGĐ, HĐQT, Ban Kiểm soát, các Phòng, Nông trường, Nhà máy, Đội xe, đơn vị khác…) – tự chèn trước dòng Lưu."
  ],
  "history": [
+  {
+   "version": "V22.454",
+   "date": "2026-12-06",
+   "notes": [
+    "Soạn thảo văn bản: “Kính gửi:” lùi vào 2 tab cho cân đối, các nơi nhận thẳng cột, mỗi nơi một dòng (dòng cuối dấu chấm) – cả xem trước, in và Word.",
+    "Có Kính gửi thì Nơi nhận tự có dòng “- Như trên;” ở đầu; nút chọn nhanh nơi nhận khác (Ban TGĐ, HĐQT, Ban Kiểm soát, các Phòng, Nông trường, Nhà máy, Đội xe, đơn vị khác…) – tự chèn trước dòng Lưu."
+   ]
+  },
   {
    "version": "V22.453",
    "date": "2026-12-06",
