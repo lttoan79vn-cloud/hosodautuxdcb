@@ -1,11 +1,25 @@
 {
- "version": "V22.455",
+ "version": "V22.456",
  "date": "2026-12-07",
  "notes": [
-  "Phần ký của Phòng trên mọi văn bản (báo cáo tiến độ thi công, báo cáo tuần/tháng, báo cáo thẩm định, tờ trình hồ sơ, soạn thảo…): thay “KT. TRƯỞNG PHÒNG / PHÓ PHÒNG” bằng “PHÒNG PT&QLKCN”, tên người ký ở dưới.",
-  "Văn bản đã lập trước đây cũng tự hiển thị và xuất Word theo cách ghi mới; chức danh cấp Công ty (TGĐ, PTGĐ, HĐQT) giữ nguyên."
+  "Bấm chỗ còn trống trên văn bản để đến ô nhập: các ô trong bảng Kế hoạch LCNT (thời gian bắt đầu tổ chức LCNT, thời gian thực hiện gói thầu, tên gói, giá, nguồn vốn…) nay đi thẳng đúng ô của đúng gói thầu, không nhảy nhầm sang ô “Thời gian” ở bước khác (nghiệm thu, báo giá…).",
+  "Thời gian hiển thị (nhật ký đăng nhập, lịch sử lưu, bản thảo…) chỉ ghi tới phút: giờ:phút ngày/tháng/năm.",
+  "Hồ sơ giá thành – Đơn vị báo giá: nút 🤖 Tổng hợp bảng so sánh. Quét từ 2 báo giá trở lên, AI tự tổng hợp nội dung chính các đơn vị chào thành bảng so sánh: cột là đơn vị báo giá 1, 2, 3…; dòng là nội dung công việc / hàng hóa, hoặc chọn Gọn chỉ so sánh giá tổng. Xem, sửa rồi áp dụng vào bảng đơn giá.",
+  "Đồng bộ dữ liệu giữa các tài khoản: máy chủ gộp thay đổi của nhiều người cùng sửa (kế hoạch, KPI, danh mục) thay vì ghi đè; chống đọc nhầm bản cũ trên Drive; cán bộ không có quyền Danh mục vẫn gửi được phần KPI của mình (danh mục báo cáo, tự đánh dấu, tự đánh giá); chương trình tự nhận dữ liệu mới của người khác mỗi 3 phút và khi quay lại ứng dụng.",
+  "Cần cập nhật Code.gs (máy chủ) bản V22.456."
  ],
  "history": [
+  {
+   "version": "V22.456",
+   "date": "2026-12-07",
+   "notes": [
+    "Bấm chỗ còn trống trên văn bản để đến ô nhập: các ô trong bảng Kế hoạch LCNT (thời gian bắt đầu tổ chức LCNT, thời gian thực hiện gói thầu, tên gói, giá, nguồn vốn…) nay đi thẳng đúng ô của đúng gói thầu, không nhảy nhầm sang ô “Thời gian” ở bước khác (nghiệm thu, báo giá…).",
+    "Thời gian hiển thị (nhật ký đăng nhập, lịch sử lưu, bản thảo…) chỉ ghi tới phút: giờ:phút ngày/tháng/năm.",
+    "Hồ sơ giá thành – Đơn vị báo giá: nút 🤖 Tổng hợp bảng so sánh. Quét từ 2 báo giá trở lên, AI tự tổng hợp nội dung chính các đơn vị chào thành bảng so sánh: cột là đơn vị báo giá 1, 2, 3…; dòng là nội dung công việc / hàng hóa, hoặc chọn Gọn chỉ so sánh giá tổng. Xem, sửa rồi áp dụng vào bảng đơn giá.",
+    "Đồng bộ dữ liệu giữa các tài khoản: máy chủ gộp thay đổi của nhiều người cùng sửa (kế hoạch, KPI, danh mục) thay vì ghi đè; chống đọc nhầm bản cũ trên Drive; cán bộ không có quyền Danh mục vẫn gửi được phần KPI của mình (danh mục báo cáo, tự đánh dấu, tự đánh giá); chương trình tự nhận dữ liệu mới của người khác mỗi 3 phút và khi quay lại ứng dụng.",
+    "Cần cập nhật Code.gs (máy chủ) bản V22.456."
+   ]
+  },
   {
    "version": "V22.455",
    "date": "2026-12-07",
