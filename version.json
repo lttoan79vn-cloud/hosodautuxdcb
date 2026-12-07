@@ -1,11 +1,19 @@
 {
- "version": "V22.457",
+ "version": "V22.458",
  "date": "2026-12-07",
  "notes": [
-  "Hồ sơ giá thành – Phụ lục Kế hoạch lựa chọn nhà thầu: bấm chỗ trống “Thời gian bắt đầu tổ chức LCNT” (và Tóm tắt công việc, Nguồn vốn) đi thẳng tới ô nhập ở thẻ Kế hoạch lựa chọn nhà thầu (phụ lục), không nhảy sang Biên bản nghiệm thu.",
-  "Tìm ô nhập theo tên: ô có nhãn chứa đủ các từ của tên trường được ưu tiên hơn ô có nhãn ngắn chỉ trùng một phần (VD “Thời gian bắt đầu”)."
+  "Mọi tờ trình trong hồ sơ đều có dòng “Kính gửi” ngay dưới tên văn bản. Đã bổ sung cho các mẫu còn thiếu: Tờ trình phê duyệt dự toán và kế hoạch lựa chọn nhà thầu (hồ sơ giá thành) – Kính gửi Ban Tổng Giám đốc; Tờ trình thành lập Tổ chuyên gia (một gói và nhiều gói) – Kính gửi Tổng Giám đốc.",
+  "Chốt an toàn: tờ trình nào (kể cả mẫu bổ sung sau) thiếu “Kính gửi” thì chương trình tự thêm, lấy người nhận theo câu “kính trình …” trong nội dung (mặc định Tổng Giám đốc Công ty)."
  ],
  "history": [
+  {
+   "version": "V22.458",
+   "date": "2026-12-07",
+   "notes": [
+    "Mọi tờ trình trong hồ sơ đều có dòng “Kính gửi” ngay dưới tên văn bản. Đã bổ sung cho các mẫu còn thiếu: Tờ trình phê duyệt dự toán và kế hoạch lựa chọn nhà thầu (hồ sơ giá thành) – Kính gửi Ban Tổng Giám đốc; Tờ trình thành lập Tổ chuyên gia (một gói và nhiều gói) – Kính gửi Tổng Giám đốc.",
+    "Chốt an toàn: tờ trình nào (kể cả mẫu bổ sung sau) thiếu “Kính gửi” thì chương trình tự thêm, lấy người nhận theo câu “kính trình …” trong nội dung (mặc định Tổng Giám đốc Công ty)."
+   ]
+  },
   {
    "version": "V22.457",
    "date": "2026-12-07",
