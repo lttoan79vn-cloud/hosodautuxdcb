@@ -1,11 +1,19 @@
 {
- "version": "V22.458",
- "date": "2026-12-07",
+ "version": "V22.459",
+ "date": "2026-12-08",
  "notes": [
-  "Mọi tờ trình trong hồ sơ đều có dòng “Kính gửi” ngay dưới tên văn bản. Đã bổ sung cho các mẫu còn thiếu: Tờ trình phê duyệt dự toán và kế hoạch lựa chọn nhà thầu (hồ sơ giá thành) – Kính gửi Ban Tổng Giám đốc; Tờ trình thành lập Tổ chuyên gia (một gói và nhiều gói) – Kính gửi Tổng Giám đốc.",
-  "Chốt an toàn: tờ trình nào (kể cả mẫu bổ sung sau) thiếu “Kính gửi” thì chương trình tự thêm, lấy người nhận theo câu “kính trình …” trong nội dung (mặc định Tổng Giám đốc Công ty)."
+  "Sửa lỗi thành tiền sai gấp 10 lần sau khi AI tổng hợp bảng so sánh: khối lượng có số lẻ (VD 50,4 m²) bị đọc thành 504. Hồ sơ đã tổng hợp trước đây: bấm lại 🤖 Tổng hợp bảng so sánh để lập lại đúng khối lượng.",
+  "Hồ sơ giá thành – chọn Giá đưa vào văn bản: Giá chi tiết (từng nội dung công việc / hàng hóa) hoặc Giá tổng (1 dòng trọn gói cho mỗi đơn vị báo giá). Chọn ngay khi quét / tổng hợp báo giá hàng loạt hoặc ở mục Danh mục và đơn giá. Bảng nhập luôn giữ chi tiết; giá dự toán, giá hợp đồng không đổi; áp dụng cho bảng so sánh, dự toán, tờ trình, quyết định, hợp đồng, biên bản."
  ],
  "history": [
+  {
+   "version": "V22.459",
+   "date": "2026-12-08",
+   "notes": [
+    "Sửa lỗi thành tiền sai gấp 10 lần sau khi AI tổng hợp bảng so sánh: khối lượng có số lẻ (VD 50,4 m²) bị đọc thành 504. Hồ sơ đã tổng hợp trước đây: bấm lại 🤖 Tổng hợp bảng so sánh để lập lại đúng khối lượng.",
+    "Hồ sơ giá thành – chọn Giá đưa vào văn bản: Giá chi tiết (từng nội dung công việc / hàng hóa) hoặc Giá tổng (1 dòng trọn gói cho mỗi đơn vị báo giá). Chọn ngay khi quét / tổng hợp báo giá hàng loạt hoặc ở mục Danh mục và đơn giá. Bảng nhập luôn giữ chi tiết; giá dự toán, giá hợp đồng không đổi; áp dụng cho bảng so sánh, dự toán, tờ trình, quyết định, hợp đồng, biên bản."
+   ]
+  },
   {
    "version": "V22.458",
    "date": "2026-12-07",
