@@ -1,11 +1,25 @@
 {
- "version": "V22.459",
- "date": "2026-12-08",
+ "version": "V22.460",
+ "date": "2026-12-10",
  "notes": [
-  "Sửa lỗi thành tiền sai gấp 10 lần sau khi AI tổng hợp bảng so sánh: khối lượng có số lẻ (VD 50,4 m²) bị đọc thành 504. Hồ sơ đã tổng hợp trước đây: bấm lại 🤖 Tổng hợp bảng so sánh để lập lại đúng khối lượng.",
-  "Hồ sơ giá thành – chọn Giá đưa vào văn bản: Giá chi tiết (từng nội dung công việc / hàng hóa) hoặc Giá tổng (1 dòng trọn gói cho mỗi đơn vị báo giá). Chọn ngay khi quét / tổng hợp báo giá hàng loạt hoặc ở mục Danh mục và đơn giá. Bảng nhập luôn giữ chi tiết; giá dự toán, giá hợp đồng không đổi; áp dụng cho bảng so sánh, dự toán, tờ trình, quyết định, hợp đồng, biên bản."
+  "Menu mới 📓 Sổ công tác (trước Kho lưu trữ) – chuyển ứng dụng Sổ công tác vào chương trình: Biên bản họp theo mẫu (thời gian, địa điểm, chủ trì, thành phần, chuẩn bị, nội dung, ý kiến, kết luận, việc cần làm), Nhật ký công việc mỗi ngày một trang, trang tự do theo phân mục (thêm / đổi tên / màu), Ghi chú dán nhiều màu, Tìm kiếm có dấu / không dấu.",
+  "Soạn thảo: đậm, nghiêng, gạch chân, tô sáng, đề mục, gạch đầu dòng, đánh số, ô việc cần làm (bấm để đánh dấu xong, Ctrl+1), chèn giờ / ngày, 🎤 đọc để ghi tiếng Việt (Chrome / Edge), xuất Word, sao chép văn bản thuần.",
+  "Sổ cá nhân: dùng chung đăng nhập của chương trình, lưu trên máy (ghi được khi mất mạng) và tự đồng bộ lên máy chủ theo tài khoản – chỉ chủ tài khoản xem được; tài khoản Chỉ xem vẫn ghi sổ của mình. Không cần tạo dự án Firebase như ứng dụng cũ.",
+  "⇅ Sao lưu / Nhập: tải tệp sao lưu .json; nhập dữ liệu xuất từ ứng dụng Sổ công tác cũ (bản Firebase hoặc sổ trong Claude, kể cả dạng họp / ngày đời đầu).",
+  "Cần cập nhật Code.gs (máy chủ) bản V22.460 để đồng bộ sổ giữa các thiết bị; chưa cập nhật thì sổ lưu trên máy đang dùng."
  ],
  "history": [
+  {
+   "version": "V22.460",
+   "date": "2026-12-10",
+   "notes": [
+    "Menu mới 📓 Sổ công tác (trước Kho lưu trữ) – chuyển ứng dụng Sổ công tác vào chương trình: Biên bản họp theo mẫu (thời gian, địa điểm, chủ trì, thành phần, chuẩn bị, nội dung, ý kiến, kết luận, việc cần làm), Nhật ký công việc mỗi ngày một trang, trang tự do theo phân mục (thêm / đổi tên / màu), Ghi chú dán nhiều màu, Tìm kiếm có dấu / không dấu.",
+    "Soạn thảo: đậm, nghiêng, gạch chân, tô sáng, đề mục, gạch đầu dòng, đánh số, ô việc cần làm (bấm để đánh dấu xong, Ctrl+1), chèn giờ / ngày, 🎤 đọc để ghi tiếng Việt (Chrome / Edge), xuất Word, sao chép văn bản thuần.",
+    "Sổ cá nhân: dùng chung đăng nhập của chương trình, lưu trên máy (ghi được khi mất mạng) và tự đồng bộ lên máy chủ theo tài khoản – chỉ chủ tài khoản xem được; tài khoản Chỉ xem vẫn ghi sổ của mình. Không cần tạo dự án Firebase như ứng dụng cũ.",
+    "⇅ Sao lưu / Nhập: tải tệp sao lưu .json; nhập dữ liệu xuất từ ứng dụng Sổ công tác cũ (bản Firebase hoặc sổ trong Claude, kể cả dạng họp / ngày đời đầu).",
+    "Cần cập nhật Code.gs (máy chủ) bản V22.460 để đồng bộ sổ giữa các thiết bị; chưa cập nhật thì sổ lưu trên máy đang dùng."
+   ]
+  },
   {
    "version": "V22.459",
    "date": "2026-12-08",
