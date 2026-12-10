@@ -1,14 +1,19 @@
 {
- "version": "V22.460",
+ "version": "V22.461",
  "date": "2026-12-10",
  "notes": [
-  "Menu mới 📓 Sổ công tác (trước Kho lưu trữ) – chuyển ứng dụng Sổ công tác vào chương trình: Biên bản họp theo mẫu (thời gian, địa điểm, chủ trì, thành phần, chuẩn bị, nội dung, ý kiến, kết luận, việc cần làm), Nhật ký công việc mỗi ngày một trang, trang tự do theo phân mục (thêm / đổi tên / màu), Ghi chú dán nhiều màu, Tìm kiếm có dấu / không dấu.",
-  "Soạn thảo: đậm, nghiêng, gạch chân, tô sáng, đề mục, gạch đầu dòng, đánh số, ô việc cần làm (bấm để đánh dấu xong, Ctrl+1), chèn giờ / ngày, 🎤 đọc để ghi tiếng Việt (Chrome / Edge), xuất Word, sao chép văn bản thuần.",
-  "Sổ cá nhân: dùng chung đăng nhập của chương trình, lưu trên máy (ghi được khi mất mạng) và tự đồng bộ lên máy chủ theo tài khoản – chỉ chủ tài khoản xem được; tài khoản Chỉ xem vẫn ghi sổ của mình. Không cần tạo dự án Firebase như ứng dụng cũ.",
-  "⇅ Sao lưu / Nhập: tải tệp sao lưu .json; nhập dữ liệu xuất từ ứng dụng Sổ công tác cũ (bản Firebase hoặc sổ trong Claude, kể cả dạng họp / ngày đời đầu).",
-  "Cần cập nhật Code.gs (máy chủ) bản V22.460 để đồng bộ sổ giữa các thiết bị; chưa cập nhật thì sổ lưu trên máy đang dùng."
+  "Màn hình đăng nhập: thêm ô “Ghi nhớ mật khẩu trên thiết bị này”. Đăng nhập thành công khi có chọn → lần sau tự điền sẵn tên đăng nhập và mật khẩu, chỉ cần bấm Đăng nhập. Áp dụng cho cả chương trình chính và ứng dụng Điều hành sản xuất.",
+  "An toàn: mật khẩu được mã hóa AES-256 bằng khóa riêng của trình duyệt (không trích xuất được), không lưu dạng chữ thường; mật khẩu đã ghi nhớ không hiện bằng nút 👁; bỏ dấu chọn là xóa ngay; đổi mật khẩu ở máy khác → lần đầu báo sai sẽ tự xóa bản ghi nhớ. Không nên chọn trên máy tính dùng chung."
  ],
  "history": [
+  {
+   "version": "V22.461",
+   "date": "2026-12-10",
+   "notes": [
+    "Màn hình đăng nhập: thêm ô “Ghi nhớ mật khẩu trên thiết bị này”. Đăng nhập thành công khi có chọn → lần sau tự điền sẵn tên đăng nhập và mật khẩu, chỉ cần bấm Đăng nhập. Áp dụng cho cả chương trình chính và ứng dụng Điều hành sản xuất.",
+    "An toàn: mật khẩu được mã hóa AES-256 bằng khóa riêng của trình duyệt (không trích xuất được), không lưu dạng chữ thường; mật khẩu đã ghi nhớ không hiện bằng nút 👁; bỏ dấu chọn là xóa ngay; đổi mật khẩu ở máy khác → lần đầu báo sai sẽ tự xóa bản ghi nhớ. Không nên chọn trên máy tính dùng chung."
+   ]
+  },
   {
    "version": "V22.460",
    "date": "2026-12-10",
