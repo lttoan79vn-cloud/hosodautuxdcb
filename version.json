@@ -1,12 +1,21 @@
 {
- "version": "V22.463",
+ "version": "V22.464",
  "date": "2026-12-12",
  "notes": [
-  "Hồ sơ giá thành – Đơn vị báo giá: mỗi báo giá có nút 🗑 Xóa báo giá (tải nhầm): gỡ file đã tải, xóa thông tin đơn vị và cột đơn giá; tùy chọn bỏ hẳn ô báo giá (các báo giá sau dồn lên) và xóa các dòng danh mục chỉ có giá của đơn vị đó. Sau đó bấm 📷 Quét file báo giá để tải file đúng; quét lại thì file mới thay file cũ.",
-  "Quét báo giá hàng loạt: đọc từng file rồi gộp các file / trang của cùng một đơn vị (cùng mã số thuế hoặc tên), điền RIÊNG từng đơn vị vào Báo giá 1, 2, 3…; file báo giá được lưu vào tệp đính kèm của hồ sơ và hiện tên file dưới từng báo giá.",
-  "Các ô tải file khác trong soạn hồ sơ (văn bản căn cứ, mốc quy trình, thư mời báo giá, báo giá chỉ định thầu rút gọn, văn bản báo cáo thẩm định / thẩm tra / nghị quyết, thuyết minh BC KTKT, file dự toán Excel): thêm nút × gỡ file tải nhầm, có tùy chọn xóa cả số, ngày, nội dung đã đọc từ file. Xóa báo giá ở biên bản xét chọn cũng xóa file đã lưu."
+  "Quét báo giá – sửa lỗi đọc khối lượng: dấu phẩy là dấu thập phân, dấu chấm phân cách hàng nghìn theo cách viết Việt Nam (50,4 = 50,4 chứ không phải 504; 1.250,5 = 1.250,5). AI được yêu cầu giữ phần lẻ của khối lượng.",
+  "Tự kiểm tra: khối lượng được đối chiếu Thành tiền ÷ Đơn giá trong báo giá; lệch đúng 10 / 100 / 1000 lần (mất dấu phẩy) thì tự sửa theo thành tiền, tô màu cam và cảnh báo trong cửa sổ quét. Bảng quét có thêm cột Thành tiền (báo giá) để so.",
+  "Hồ sơ đã quét trước đây bị sai khối lượng: chương trình tự sửa theo khối lượng trong báo giá đã quét (nếu có); nếu vẫn sai, bấm 🗑 Xóa báo giá rồi 📷 Quét lại file báo giá. Ô Số lượng hiển thị dấu phẩy thập phân (50,4)."
  ],
  "history": [
+  {
+   "version": "V22.464",
+   "date": "2026-12-12",
+   "notes": [
+    "Quét báo giá – sửa lỗi đọc khối lượng: dấu phẩy là dấu thập phân, dấu chấm phân cách hàng nghìn theo cách viết Việt Nam (50,4 = 50,4 chứ không phải 504; 1.250,5 = 1.250,5). AI được yêu cầu giữ phần lẻ của khối lượng.",
+    "Tự kiểm tra: khối lượng được đối chiếu Thành tiền ÷ Đơn giá trong báo giá; lệch đúng 10 / 100 / 1000 lần (mất dấu phẩy) thì tự sửa theo thành tiền, tô màu cam và cảnh báo trong cửa sổ quét. Bảng quét có thêm cột Thành tiền (báo giá) để so.",
+    "Hồ sơ đã quét trước đây bị sai khối lượng: chương trình tự sửa theo khối lượng trong báo giá đã quét (nếu có); nếu vẫn sai, bấm 🗑 Xóa báo giá rồi 📷 Quét lại file báo giá. Ô Số lượng hiển thị dấu phẩy thập phân (50,4)."
+   ]
+  },
   {
    "version": "V22.463",
    "date": "2026-12-12",
