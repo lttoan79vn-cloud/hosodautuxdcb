@@ -1,11 +1,21 @@
 {
- "version": "V22.461",
- "date": "2026-12-10",
+ "version": "V22.462",
+ "date": "2026-12-12",
  "notes": [
-  "Màn hình đăng nhập: thêm ô “Ghi nhớ mật khẩu trên thiết bị này”. Đăng nhập thành công khi có chọn → lần sau tự điền sẵn tên đăng nhập và mật khẩu, chỉ cần bấm Đăng nhập. Áp dụng cho cả chương trình chính và ứng dụng Điều hành sản xuất.",
-  "An toàn: mật khẩu được mã hóa AES-256 bằng khóa riêng của trình duyệt (không trích xuất được), không lưu dạng chữ thường; mật khẩu đã ghi nhớ không hiện bằng nút 👁; bỏ dấu chọn là xóa ngay; đổi mật khẩu ở máy khác → lần đầu báo sai sẽ tự xóa bản ghi nhớ. Không nên chọn trên máy tính dùng chung."
+  "Sổ công tác – trang họp có thanh “Sau cuộc họp” với 2 nút: 📝 Soạn Biên bản họp và 📢 Soạn Thông báo kết luận (cũng có trên thanh công cụ của mọi trang).",
+  "Chọn 🤖 AI soạn: AI diễn đạt ghi chép (thời gian, thành phần, nội dung, ý kiến, kết luận, việc cần làm) thành văn bản hoàn chỉnh đúng thể thức NĐ 30, không thêm thông tin ngoài ghi chép (chỗ thiếu để “……”); có ô yêu cầu thêm cho AI. Hoặc chọn Theo nội dung đã ghi để chuyển thẳng các mục vào mẫu.",
+  "Văn bản mở ngay trong Soạn thảo văn bản: Biên bản có đủ Thời gian, Địa điểm, Thành phần, Chủ trì, Thư ký, nội dung theo đề mục, giờ kết thúc, ký Thư ký – Chủ trì; Thông báo kết luận có đoạn mở đầu, các kết luận / việc giao đánh số, nơi nhận. Chỉnh sửa, chọn người ký, lấy số, xuất Word như văn bản thường."
  ],
  "history": [
+  {
+   "version": "V22.462",
+   "date": "2026-12-12",
+   "notes": [
+    "Sổ công tác – trang họp có thanh “Sau cuộc họp” với 2 nút: 📝 Soạn Biên bản họp và 📢 Soạn Thông báo kết luận (cũng có trên thanh công cụ của mọi trang).",
+    "Chọn 🤖 AI soạn: AI diễn đạt ghi chép (thời gian, thành phần, nội dung, ý kiến, kết luận, việc cần làm) thành văn bản hoàn chỉnh đúng thể thức NĐ 30, không thêm thông tin ngoài ghi chép (chỗ thiếu để “……”); có ô yêu cầu thêm cho AI. Hoặc chọn Theo nội dung đã ghi để chuyển thẳng các mục vào mẫu.",
+    "Văn bản mở ngay trong Soạn thảo văn bản: Biên bản có đủ Thời gian, Địa điểm, Thành phần, Chủ trì, Thư ký, nội dung theo đề mục, giờ kết thúc, ký Thư ký – Chủ trì; Thông báo kết luận có đoạn mở đầu, các kết luận / việc giao đánh số, nơi nhận. Chỉnh sửa, chọn người ký, lấy số, xuất Word như văn bản thường."
+   ]
+  },
   {
    "version": "V22.461",
    "date": "2026-12-10",
