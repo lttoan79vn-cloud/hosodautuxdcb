@@ -1,12 +1,19 @@
 {
- "version": "V22.464",
- "date": "2026-12-12",
+ "version": "V22.465",
+ "date": "2026-12-13",
  "notes": [
-  "Quét báo giá – sửa lỗi đọc khối lượng: dấu phẩy là dấu thập phân, dấu chấm phân cách hàng nghìn theo cách viết Việt Nam (50,4 = 50,4 chứ không phải 504; 1.250,5 = 1.250,5). AI được yêu cầu giữ phần lẻ của khối lượng.",
-  "Tự kiểm tra: khối lượng được đối chiếu Thành tiền ÷ Đơn giá trong báo giá; lệch đúng 10 / 100 / 1000 lần (mất dấu phẩy) thì tự sửa theo thành tiền, tô màu cam và cảnh báo trong cửa sổ quét. Bảng quét có thêm cột Thành tiền (báo giá) để so.",
-  "Hồ sơ đã quét trước đây bị sai khối lượng: chương trình tự sửa theo khối lượng trong báo giá đã quét (nếu có); nếu vẫn sai, bấm 🗑 Xóa báo giá rồi 📷 Quét lại file báo giá. Ô Số lượng hiển thị dấu phẩy thập phân (50,4)."
+  "Lập kế hoạch – bảng bước của gói thầu: cột Kết quả thiết kế lại, ngoài giá trị (đồng) / ghi kết quả có thêm ô Số văn bản và Ngày văn bản kết quả của từng bước (quyết định phê duyệt, tờ trình, hợp đồng, biên bản…).",
+  "Gói đã liên kết hồ sơ PHR: bấm Lấy ngày từ hồ sơ sẽ tự điền số, ngày văn bản đã ban hành vào bước tương ứng (ghi chú “từ hồ sơ PHR”); ô Số VB gợi ý sẵn số văn bản trong hồ sơ. Số, ngày VB đưa vào cột kết quả khi xuất Excel bảng tiến độ."
  ],
  "history": [
+  {
+   "version": "V22.465",
+   "date": "2026-12-13",
+   "notes": [
+    "Lập kế hoạch – bảng bước của gói thầu: cột Kết quả thiết kế lại, ngoài giá trị (đồng) / ghi kết quả có thêm ô Số văn bản và Ngày văn bản kết quả của từng bước (quyết định phê duyệt, tờ trình, hợp đồng, biên bản…).",
+    "Gói đã liên kết hồ sơ PHR: bấm Lấy ngày từ hồ sơ sẽ tự điền số, ngày văn bản đã ban hành vào bước tương ứng (ghi chú “từ hồ sơ PHR”); ô Số VB gợi ý sẵn số văn bản trong hồ sơ. Số, ngày VB đưa vào cột kết quả khi xuất Excel bảng tiến độ."
+   ]
+  },
   {
    "version": "V22.464",
    "date": "2026-12-12",
