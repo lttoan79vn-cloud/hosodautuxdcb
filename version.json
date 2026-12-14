@@ -1,11 +1,19 @@
 {
- "version": "V22.470",
+ "version": "V22.471",
  "date": "2026-12-14",
  "notes": [
-  "Lập kế hoạch – mỗi bước của gói thầu có nút ＋PS để ghi các nội dung phát sinh trong bước (văn bản bổ sung, trình lại, điều chỉnh theo ý kiến thẩm định…) mà không cần tạo bước mới: số văn bản, ngày văn bản, nội dung phát sinh, giá trị tăng / giảm, số ngày thêm; thêm nhiều dòng, xóa từng dòng.",
-  "Số ngày thêm của các phát sinh tự cộng vào thời gian thực hiện bước (Kết thúc KH, đánh giá chậm / đúng tiến độ tính lại, ghi chú “gồm phát sinh +N ngày”). Bước Thực hiện hợp đồng vẫn là ＋PL – phụ lục hợp đồng. Phát sinh đưa vào cột kết quả khi xuất Excel."
+  "Soạn hồ sơ – mỗi bước soạn văn bản có thẻ 🧩 Nội dung phát sinh của bước (ở cuối khung nhập), ĐỒNG BỘ 2 chiều với nút ＋PS / ＋PL trong Lập kế hoạch: tờ trình / quyết định dự toán ↔ bước dự toán, KHLCNT, HSMT, đánh giá, KQLCNT, hợp đồng / nghiệm thu ↔ Phụ lục hợp đồng của bước Thực hiện hợp đồng.",
+  "Thêm, sửa, xóa ở Soạn hồ sơ thì Lập kế hoạch cập nhật ngay (và ngược lại): số văn bản, ngày, nội dung phát sinh, giá trị tăng / giảm, số ngày thêm / gia hạn – số ngày tự cộng vào tiến độ bước. Hồ sơ chưa liên kết gói kế hoạch thì thẻ hướng dẫn cách liên kết."
  ],
  "history": [
+  {
+   "version": "V22.471",
+   "date": "2026-12-14",
+   "notes": [
+    "Soạn hồ sơ – mỗi bước soạn văn bản có thẻ 🧩 Nội dung phát sinh của bước (ở cuối khung nhập), ĐỒNG BỘ 2 chiều với nút ＋PS / ＋PL trong Lập kế hoạch: tờ trình / quyết định dự toán ↔ bước dự toán, KHLCNT, HSMT, đánh giá, KQLCNT, hợp đồng / nghiệm thu ↔ Phụ lục hợp đồng của bước Thực hiện hợp đồng.",
+    "Thêm, sửa, xóa ở Soạn hồ sơ thì Lập kế hoạch cập nhật ngay (và ngược lại): số văn bản, ngày, nội dung phát sinh, giá trị tăng / giảm, số ngày thêm / gia hạn – số ngày tự cộng vào tiến độ bước. Hồ sơ chưa liên kết gói kế hoạch thì thẻ hướng dẫn cách liên kết."
+   ]
+  },
   {
    "version": "V22.470",
    "date": "2026-12-14",
