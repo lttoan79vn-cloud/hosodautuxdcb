@@ -1,11 +1,19 @@
 {
- "version": "V22.471",
+ "version": "V22.472",
  "date": "2026-12-14",
  "notes": [
-  "Soạn hồ sơ – mỗi bước soạn văn bản có thẻ 🧩 Nội dung phát sinh của bước (ở cuối khung nhập), ĐỒNG BỘ 2 chiều với nút ＋PS / ＋PL trong Lập kế hoạch: tờ trình / quyết định dự toán ↔ bước dự toán, KHLCNT, HSMT, đánh giá, KQLCNT, hợp đồng / nghiệm thu ↔ Phụ lục hợp đồng của bước Thực hiện hợp đồng.",
-  "Thêm, sửa, xóa ở Soạn hồ sơ thì Lập kế hoạch cập nhật ngay (và ngược lại): số văn bản, ngày, nội dung phát sinh, giá trị tăng / giảm, số ngày thêm / gia hạn – số ngày tự cộng vào tiến độ bước. Hồ sơ chưa liên kết gói kế hoạch thì thẻ hướng dẫn cách liên kết."
+  "Lập kế hoạch – Biểu đồ tiến độ: hiện đầy đủ tên gói thầu (tự xuống dòng, cột rộng hơn).",
+  "Theo dõi hợp đồng – Nhà thầu: lấy đúng đơn vị được chọn (báo giá được chọn ở hồ sơ giá thành, biên bản xét chọn, nhà thầu trong hồ sơ, file theo dõi); rê chuột xem nguồn; nhập tay khi chưa có."
  ],
  "history": [
+  {
+   "version": "V22.472",
+   "date": "2026-12-14",
+   "notes": [
+    "Lập kế hoạch – Biểu đồ tiến độ: hiện đầy đủ tên gói thầu (tự xuống dòng, cột rộng hơn).",
+    "Theo dõi hợp đồng – Nhà thầu: lấy đúng đơn vị được chọn (báo giá được chọn ở hồ sơ giá thành, biên bản xét chọn, nhà thầu trong hồ sơ, file theo dõi); rê chuột xem nguồn; nhập tay khi chưa có."
+   ]
+  },
   {
    "version": "V22.471",
    "date": "2026-12-14",
