@@ -1,11 +1,19 @@
 {
- "version": "V22.466",
- "date": "2026-12-13",
+ "version": "V22.467",
+ "date": "2026-12-14",
  "notes": [
-  "Lập kế hoạch – bước Thực hiện hợp đồng có nút ＋PL để thêm phụ lục hợp đồng phát sinh: số phụ lục, ngày ký, nội dung điều chỉnh, giá trị tăng (+) / giảm (−), số ngày gia hạn; thêm nhiều phụ lục, xóa từng phụ lục.",
-  "Gia hạn theo phụ lục tự cộng vào thời gian thực hiện (Kết thúc KH, trạng thái quá hạn tính lại, có ghi chú “gồm gia hạn PL +N ngày”); dưới bảng phụ lục hiện Giá trị hợp đồng · Tổng điều chỉnh · Giá trị sau điều chỉnh. Phụ lục đưa vào cột kết quả khi xuất Excel bảng tiến độ."
+  "Điều hành sản xuất – giải nghĩa ký hiệu chấm công: dưới bảng chấm công theo tổ và dưới lịch Chấm công có dòng Ký hiệu (Đi làm = 1 công · ½ công = 0,5 công · P = nghỉ phép năm · Ô = nghỉ ốm · R = nghỉ việc riêng có lương · K = nghỉ không lương · L = nghỉ lễ, tết · ✕ = xóa).",
+  "Rê chuột (máy tính) hoặc giữ lâu (điện thoại) vào từng nút để xem giải nghĩa đầy đủ, kể cả cách tính lương (P, R hưởng lương theo hệ số; Ô do BHXH chi trả; L hưởng lương ngày lễ). Hướng dẫn nhập liệu có thêm mục đầu tiên “Ký hiệu chấm công”, gồm cả nút Sửa chữa / Hỗ trợ NM của tổ Cơ khí."
  ],
  "history": [
+  {
+   "version": "V22.467",
+   "date": "2026-12-14",
+   "notes": [
+    "Điều hành sản xuất – giải nghĩa ký hiệu chấm công: dưới bảng chấm công theo tổ và dưới lịch Chấm công có dòng Ký hiệu (Đi làm = 1 công · ½ công = 0,5 công · P = nghỉ phép năm · Ô = nghỉ ốm · R = nghỉ việc riêng có lương · K = nghỉ không lương · L = nghỉ lễ, tết · ✕ = xóa).",
+    "Rê chuột (máy tính) hoặc giữ lâu (điện thoại) vào từng nút để xem giải nghĩa đầy đủ, kể cả cách tính lương (P, R hưởng lương theo hệ số; Ô do BHXH chi trả; L hưởng lương ngày lễ). Hướng dẫn nhập liệu có thêm mục đầu tiên “Ký hiệu chấm công”, gồm cả nút Sửa chữa / Hỗ trợ NM của tổ Cơ khí."
+   ]
+  },
   {
    "version": "V22.466",
    "date": "2026-12-13",
