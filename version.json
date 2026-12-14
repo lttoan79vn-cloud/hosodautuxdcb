@@ -1,11 +1,21 @@
 {
- "version": "V22.467",
+ "version": "V22.468",
  "date": "2026-12-14",
  "notes": [
-  "Điều hành sản xuất – giải nghĩa ký hiệu chấm công: dưới bảng chấm công theo tổ và dưới lịch Chấm công có dòng Ký hiệu (Đi làm = 1 công · ½ công = 0,5 công · P = nghỉ phép năm · Ô = nghỉ ốm · R = nghỉ việc riêng có lương · K = nghỉ không lương · L = nghỉ lễ, tết · ✕ = xóa).",
-  "Rê chuột (máy tính) hoặc giữ lâu (điện thoại) vào từng nút để xem giải nghĩa đầy đủ, kể cả cách tính lương (P, R hưởng lương theo hệ số; Ô do BHXH chi trả; L hưởng lương ngày lễ). Hướng dẫn nhập liệu có thêm mục đầu tiên “Ký hiệu chấm công”, gồm cả nút Sửa chữa / Hỗ trợ NM của tổ Cơ khí."
+  "Điều hành sản xuất – tài khoản quản trị (Phòng PT&QLKCN): mục Xác nhận có thêm thẻ 🛠 Sửa / xóa sản lượng, liệt kê toàn bộ chuyến xe, phát sinh / khối lượng công việc, sản lượng PE của kỳ (kể cả đã xác nhận); lọc theo ngày, tìm theo tên, MSNV, số phiếu, xe, công việc, sản phẩm; tùy chọn hiện cả mục đã hủy.",
+  "Mỗi mục có: Sửa số liệu (lưu lịch sử giá trị cũ → mới), Hủy (giữ bản ghi, không tính lương), Xóa hẳn (bắt buộc ghi lý do, ghi lại ở Lịch sử). Kỳ đã khóa tính lương vẫn sửa / xóa được sau khi xác nhận cảnh báo – nhớ tính lại lương.",
+  "Ở Nhập liệu, danh sách mục trong ngày của tài khoản quản trị cũng có nút Sửa và Xóa cho mục đã xác nhận."
  ],
  "history": [
+  {
+   "version": "V22.468",
+   "date": "2026-12-14",
+   "notes": [
+    "Điều hành sản xuất – tài khoản quản trị (Phòng PT&QLKCN): mục Xác nhận có thêm thẻ 🛠 Sửa / xóa sản lượng, liệt kê toàn bộ chuyến xe, phát sinh / khối lượng công việc, sản lượng PE của kỳ (kể cả đã xác nhận); lọc theo ngày, tìm theo tên, MSNV, số phiếu, xe, công việc, sản phẩm; tùy chọn hiện cả mục đã hủy.",
+    "Mỗi mục có: Sửa số liệu (lưu lịch sử giá trị cũ → mới), Hủy (giữ bản ghi, không tính lương), Xóa hẳn (bắt buộc ghi lý do, ghi lại ở Lịch sử). Kỳ đã khóa tính lương vẫn sửa / xóa được sau khi xác nhận cảnh báo – nhớ tính lại lương.",
+    "Ở Nhập liệu, danh sách mục trong ngày của tài khoản quản trị cũng có nút Sửa và Xóa cho mục đã xác nhận."
+   ]
+  },
   {
    "version": "V22.467",
    "date": "2026-12-14",
