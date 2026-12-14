@@ -1,11 +1,17 @@
 {
- "version": "V22.472",
+ "version": "V22.473",
  "date": "2026-12-14",
  "notes": [
-  "Lập kế hoạch – Biểu đồ tiến độ: hiện đầy đủ tên gói thầu (tự xuống dòng, cột rộng hơn).",
-  "Theo dõi hợp đồng – Nhà thầu: lấy đúng đơn vị được chọn (báo giá được chọn ở hồ sơ giá thành, biên bản xét chọn, nhà thầu trong hồ sơ, file theo dõi); rê chuột xem nguồn; nhập tay khi chưa có."
+  "Soạn hồ sơ – thu gọn khung hồ sơ: 4 nút Mới / Nhân bản / Lưu trữ / Xóa trên 1 hàng; Việc được giao và Kho hồ sơ đã ký thành 2 nút cạnh nhau; gói kế hoạch hiện gọn 2 dòng – nhường chỗ cho danh sách bước phía dưới."
  ],
  "history": [
+  {
+   "version": "V22.473",
+   "date": "2026-12-14",
+   "notes": [
+    "Soạn hồ sơ – thu gọn khung hồ sơ: 4 nút Mới / Nhân bản / Lưu trữ / Xóa trên 1 hàng; Việc được giao và Kho hồ sơ đã ký thành 2 nút cạnh nhau; gói kế hoạch hiện gọn 2 dòng – nhường chỗ cho danh sách bước phía dưới."
+   ]
+  },
   {
    "version": "V22.472",
    "date": "2026-12-14",
