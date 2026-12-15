@@ -1,10 +1,17 @@
 {
- "version": "V22.473",
- "date": "2026-12-14",
+ "version": "V22.474",
+ "date": "2026-12-15",
  "notes": [
-  "Soạn hồ sơ – thu gọn khung hồ sơ: 4 nút Mới / Nhân bản / Lưu trữ / Xóa trên 1 hàng; Việc được giao và Kho hồ sơ đã ký thành 2 nút cạnh nhau; gói kế hoạch hiện gọn 2 dòng – nhường chỗ cho danh sách bước phía dưới."
+  "Soạn thảo văn bản – thể thức NĐ 30: trích yếu dưới tên loại của tờ trình, quyết định, giấy đề nghị, thông báo, phương án, kế hoạch tự thêm “Về việc …” (thông báo kết luận giữ nguyên); các đoạn căn cứ ở đầu nội dung (Căn cứ …; Xét …;) tự in nghiêng – cả khi xem trước và xuất Word."
  ],
  "history": [
+  {
+   "version": "V22.474",
+   "date": "2026-12-15",
+   "notes": [
+    "Soạn thảo văn bản – thể thức NĐ 30: trích yếu dưới tên loại của tờ trình, quyết định, giấy đề nghị, thông báo, phương án, kế hoạch tự thêm “Về việc …” (thông báo kết luận giữ nguyên); các đoạn căn cứ ở đầu nội dung (Căn cứ …; Xét …;) tự in nghiêng – cả khi xem trước và xuất Word."
+   ]
+  },
   {
    "version": "V22.473",
    "date": "2026-12-14",
