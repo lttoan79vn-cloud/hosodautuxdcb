@@ -1,10 +1,17 @@
 {
- "version": "V22.476",
+ "version": "V22.477",
  "date": "2026-12-15",
  "notes": [
-  "Soạn thảo văn bản – “Kính gửi:” một nơi nhận: tên dài tự giảm khoảng lùi đầu dòng để nằm trọn trên 1 dòng (VD: Ban Tổng Giám đốc Công ty Cổ phần Cao su Phước Hòa); tên ngắn giữ vị trí lùi 2 tab như cũ."
+  "Soạn thảo văn bản – trình bày chuẩn (cỡ 14, giãn dòng 1,1) mà vùng ký vẫn nằm cùng trang với nội dung: tự đặt lề trên, lề dưới 2,5 cm (xem trước, in, xuất Word); nếu tăng lề làm vùng ký rớt trang thì giữ lề 2 cm và tự thu gọn như trước."
  ],
  "history": [
+  {
+   "version": "V22.477",
+   "date": "2026-12-15",
+   "notes": [
+    "Soạn thảo văn bản – trình bày chuẩn (cỡ 14, giãn dòng 1,1) mà vùng ký vẫn nằm cùng trang với nội dung: tự đặt lề trên, lề dưới 2,5 cm (xem trước, in, xuất Word); nếu tăng lề làm vùng ký rớt trang thì giữ lề 2 cm và tự thu gọn như trước."
+   ]
+  },
   {
    "version": "V22.476",
    "date": "2026-12-15",
