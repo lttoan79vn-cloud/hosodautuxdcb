@@ -1,10 +1,17 @@
 {
- "version": "V22.474",
+ "version": "V22.475",
  "date": "2026-12-15",
  "notes": [
-  "Soạn thảo văn bản – thể thức NĐ 30: trích yếu dưới tên loại của tờ trình, quyết định, giấy đề nghị, thông báo, phương án, kế hoạch tự thêm “Về việc …” (thông báo kết luận giữ nguyên); các đoạn căn cứ ở đầu nội dung (Căn cứ …; Xét …;) tự in nghiêng – cả khi xem trước và xuất Word."
+  "Soạn thảo văn bản – thêm mục “Duyệt của lãnh đạo” dưới Thành phần ký: chọn Tổng Giám đốc / Phó Tổng Giám đốc (lãnh đạo khối) / Chủ tịch HĐQT / Khác – tự điền dòng DUYỆT, chức vụ, họ tên theo danh sách nhân sự; khối DUYỆT in canh giữa dưới vùng ký (xem trước và xuất Word)."
  ],
  "history": [
+  {
+   "version": "V22.475",
+   "date": "2026-12-15",
+   "notes": [
+    "Soạn thảo văn bản – thêm mục “Duyệt của lãnh đạo” dưới Thành phần ký: chọn Tổng Giám đốc / Phó Tổng Giám đốc (lãnh đạo khối) / Chủ tịch HĐQT / Khác – tự điền dòng DUYỆT, chức vụ, họ tên theo danh sách nhân sự; khối DUYỆT in canh giữa dưới vùng ký (xem trước và xuất Word)."
+   ]
+  },
   {
    "version": "V22.474",
    "date": "2026-12-15",
