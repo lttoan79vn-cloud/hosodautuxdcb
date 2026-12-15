@@ -1,10 +1,17 @@
 {
- "version": "V22.475",
+ "version": "V22.476",
  "date": "2026-12-15",
  "notes": [
-  "Soạn thảo văn bản – thêm mục “Duyệt của lãnh đạo” dưới Thành phần ký: chọn Tổng Giám đốc / Phó Tổng Giám đốc (lãnh đạo khối) / Chủ tịch HĐQT / Khác – tự điền dòng DUYỆT, chức vụ, họ tên theo danh sách nhân sự; khối DUYỆT in canh giữa dưới vùng ký (xem trước và xuất Word)."
+  "Soạn thảo văn bản – “Kính gửi:” một nơi nhận: tên dài tự giảm khoảng lùi đầu dòng để nằm trọn trên 1 dòng (VD: Ban Tổng Giám đốc Công ty Cổ phần Cao su Phước Hòa); tên ngắn giữ vị trí lùi 2 tab như cũ."
  ],
  "history": [
+  {
+   "version": "V22.476",
+   "date": "2026-12-15",
+   "notes": [
+    "Soạn thảo văn bản – “Kính gửi:” một nơi nhận: tên dài tự giảm khoảng lùi đầu dòng để nằm trọn trên 1 dòng (VD: Ban Tổng Giám đốc Công ty Cổ phần Cao su Phước Hòa); tên ngắn giữ vị trí lùi 2 tab như cũ."
+   ]
+  },
   {
    "version": "V22.475",
    "date": "2026-12-15",
