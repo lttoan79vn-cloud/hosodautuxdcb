@@ -1,10 +1,17 @@
 {
- "version": "V22.491",
+ "version": "V22.492",
  "date": "2026-12-16",
  "notes": [
-  "Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."
+  "Hồ sơ giá thành – Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu: “Chi tiết giá trúng thầu” lấy theo bảng giá chi tiết của biên bản thương thảo (có phụ lục bảng giá đính kèm biên bản thương thảo → in thành Phụ lục kèm theo tờ trình / quyết định; không có → bảng giá chào của nhà thầu được chọn kèm dòng hạng mục, bằng chữ)."
  ],
  "history": [
+  {
+   "version": "V22.492",
+   "date": "2026-12-16",
+   "notes": [
+    "Hồ sơ giá thành – Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu: “Chi tiết giá trúng thầu” lấy theo bảng giá chi tiết của biên bản thương thảo (có phụ lục bảng giá đính kèm biên bản thương thảo → in thành Phụ lục kèm theo tờ trình / quyết định; không có → bảng giá chào của nhà thầu được chọn kèm dòng hạng mục, bằng chữ)."
+   ]
+  },
   {
    "version": "V22.491",
    "date": "2026-12-16",
