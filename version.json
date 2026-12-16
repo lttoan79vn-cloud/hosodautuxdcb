@@ -1,10 +1,19 @@
 {
- "version": "V22.487",
+ "version": "V22.488",
  "date": "2026-12-16",
  "notes": [
-  "Phụ lục 01 dự thảo hợp đồng / hợp đồng: luôn tự cập nhật theo Bảng khối lượng dự thầu nạp ở bước dự toán (tên công tác, đơn vị, khối lượng; đơn giá theo giá chào nhà thầu được chọn) – bảng cũ lấy từ vật tư chủ yếu được thay; chỉ giữ nguyên khi bạn sửa tay / tải file riêng (bấm “↺ Lấy lại từ dự toán” để tự cập nhật lại). Khung nhập ghi rõ trạng thái tự cập nhật."
+  "Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.",
+  "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."
  ],
  "history": [
+  {
+   "version": "V22.488",
+   "date": "2026-12-16",
+   "notes": [
+    "Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.",
+    "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."
+   ]
+  },
   {
    "version": "V22.487",
    "date": "2026-12-16",
