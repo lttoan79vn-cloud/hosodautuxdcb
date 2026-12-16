@@ -1,11 +1,17 @@
 {
- "version": "V22.490",
+ "version": "V22.491",
  "date": "2026-12-16",
  "notes": [
-  "Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.",
-  "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."
+  "Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."
  ],
  "history": [
+  {
+   "version": "V22.491",
+   "date": "2026-12-16",
+   "notes": [
+    "Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."
+   ]
+  },
   {
    "version": "V22.490",
    "date": "2026-12-16",
