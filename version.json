@@ -1,11 +1,19 @@
 {
- "version": "V22.488",
+ "version": "V22.489",
  "date": "2026-12-16",
  "notes": [
-  "Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.",
-  "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."
+  "Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.",
+  "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."
  ],
  "history": [
+  {
+   "version": "V22.489",
+   "date": "2026-12-16",
+   "notes": [
+    "Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.",
+    "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."
+   ]
+  },
   {
    "version": "V22.488",
    "date": "2026-12-16",
