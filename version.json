@@ -1,10 +1,21 @@
 {
- "version": "V22.481",
+ "version": "V22.482",
  "date": "2026-12-16",
  "notes": [
-  "Số chèn viết hoa ở cả hồ sơ dự án: hộp “Lấy số văn bản từ Sổ đăng ký” (Số sẽ cấp: 232A/…), số ghi vào văn bản của hồ sơ (tờ trình, quyết định…), danh mục hồ sơ, kho lưu trữ văn bản – số đã lấy trước đây cũng tự hiện chữ hoa."
+  "Hồ sơ giá thành XDCB – nạp file Excel dự toán: tự tìm sheet “Dự thầu / Mời thầu / Bảng khối lượng” lấy tên công việc, ĐVT, khối lượng làm danh mục công việc (phụ lục thư mời, dự thảo hợp đồng, biên bản, văn bản sau); bỏ dòng nhóm, dòng tổng.",
+  "Dự toán theo định mức: chưa có giá chào thì hiện “Danh mục khối lượng mời thầu” thay cho bảng giá chào trống; dự toán theo báo giá vẫn lấy giá bình quân.",
+  "Thời gian thực hiện hợp đồng: một nguồn duy nhất (thời gian thực hiện gói thầu / thời gian thi công đã nhập) – tự điền ô còn trống, dùng thống nhất trong tờ trình, quyết định, HSMT, hợp đồng; bỏ lỗi hai dấu chấm “..” sau địa điểm."
  ],
  "history": [
+  {
+   "version": "V22.482",
+   "date": "2026-12-16",
+   "notes": [
+    "Hồ sơ giá thành XDCB – nạp file Excel dự toán: tự tìm sheet “Dự thầu / Mời thầu / Bảng khối lượng” lấy tên công việc, ĐVT, khối lượng làm danh mục công việc (phụ lục thư mời, dự thảo hợp đồng, biên bản, văn bản sau); bỏ dòng nhóm, dòng tổng.",
+    "Dự toán theo định mức: chưa có giá chào thì hiện “Danh mục khối lượng mời thầu” thay cho bảng giá chào trống; dự toán theo báo giá vẫn lấy giá bình quân.",
+    "Thời gian thực hiện hợp đồng: một nguồn duy nhất (thời gian thực hiện gói thầu / thời gian thi công đã nhập) – tự điền ô còn trống, dùng thống nhất trong tờ trình, quyết định, HSMT, hợp đồng; bỏ lỗi hai dấu chấm “..” sau địa điểm."
+   ]
+  },
   {
    "version": "V22.481",
    "date": "2026-12-16",
