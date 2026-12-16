@@ -1,10 +1,17 @@
 {
- "version": "V22.480",
+ "version": "V22.481",
  "date": "2026-12-16",
  "notes": [
-  "Sổ đăng ký văn bản – chữ của số chèn luôn viết hoa (VD 232A/TTr-PT&QLKCN): trong hộp chèn số, sổ đăng ký, văn bản xem trước, bản in và Word; số đã chèn trước đây cũng tự hiện chữ hoa."
+  "Số chèn viết hoa ở cả hồ sơ dự án: hộp “Lấy số văn bản từ Sổ đăng ký” (Số sẽ cấp: 232A/…), số ghi vào văn bản của hồ sơ (tờ trình, quyết định…), danh mục hồ sơ, kho lưu trữ văn bản – số đã lấy trước đây cũng tự hiện chữ hoa."
  ],
  "history": [
+  {
+   "version": "V22.481",
+   "date": "2026-12-16",
+   "notes": [
+    "Số chèn viết hoa ở cả hồ sơ dự án: hộp “Lấy số văn bản từ Sổ đăng ký” (Số sẽ cấp: 232A/…), số ghi vào văn bản của hồ sơ (tờ trình, quyết định…), danh mục hồ sơ, kho lưu trữ văn bản – số đã lấy trước đây cũng tự hiện chữ hoa."
+   ]
+  },
   {
    "version": "V22.480",
    "date": "2026-12-16",
