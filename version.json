@@ -1,12 +1,17 @@
 {
- "version": "V22.483",
+ "version": "V22.484",
  "date": "2026-12-16",
  "notes": [
-  "Phụ lục 01 hợp đồng: khối lượng tự lấy theo danh mục công việc của hồ sơ / sheet “Dự thầu” của file dự toán (kèm đơn giá nhà thầu được chọn nếu có); nút “↺ Lấy lại từ dự toán” cũng lấy theo sheet này.",
-  "Biên bản thương thảo, hợp đồng (hồ sơ giá thành): chưa có giá chào của nhà thầu → bảng nội dung lấy theo Bảng tổng hợp dự toán được duyệt (giá trị, bằng chữ), ghi chú khối lượng chi tiết theo Phụ lục 01; có giá chào → bảng theo giá nhà thầu như cũ.",
-  "Bỏ lỗi hai dấu chấm “..” sau tên công trình / hạng mục, địa điểm."
+  "Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."
  ],
  "history": [
+  {
+   "version": "V22.484",
+   "date": "2026-12-16",
+   "notes": [
+    "Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."
+   ]
+  },
   {
    "version": "V22.483",
    "date": "2026-12-16",
