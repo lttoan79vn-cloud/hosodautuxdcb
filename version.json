@@ -1,10 +1,19 @@
 {
- "version": "V22.484",
+ "version": "V22.485",
  "date": "2026-12-16",
  "notes": [
-  "Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."
+  "Hồ sơ giá thành XDCB – mục Dự toán xây dựng (định mức): 2 chức năng lọc file Excel dự toán: 📊 Lọc bảng tổng hợp dự toán (khoản mục, tổng giá trị) và 📋 Lọc bảng khối lượng dự thầu (chọn sheet, dòng tiêu đề, cột tên công tác / ĐVT / khối lượng, bỏ chọn dòng không cần) → danh mục công việc cho phụ lục thư mời, dự thảo hợp đồng, hợp đồng.",
+  "Lập dự toán bằng báo giá: thêm Bảng nhập báo giá dạng bảng (dòng = nội dung, cột = từng đơn vị báo giá) – đơn giá bình quân, thành tiền, tổng từng báo giá và tổng dự toán tự tính khi rời ô."
  ],
  "history": [
+  {
+   "version": "V22.485",
+   "date": "2026-12-16",
+   "notes": [
+    "Hồ sơ giá thành XDCB – mục Dự toán xây dựng (định mức): 2 chức năng lọc file Excel dự toán: 📊 Lọc bảng tổng hợp dự toán (khoản mục, tổng giá trị) và 📋 Lọc bảng khối lượng dự thầu (chọn sheet, dòng tiêu đề, cột tên công tác / ĐVT / khối lượng, bỏ chọn dòng không cần) → danh mục công việc cho phụ lục thư mời, dự thảo hợp đồng, hợp đồng.",
+    "Lập dự toán bằng báo giá: thêm Bảng nhập báo giá dạng bảng (dòng = nội dung, cột = từng đơn vị báo giá) – đơn giá bình quân, thành tiền, tổng từng báo giá và tổng dự toán tự tính khi rời ô."
+   ]
+  },
   {
    "version": "V22.484",
    "date": "2026-12-16",
