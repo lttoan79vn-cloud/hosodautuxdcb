@@ -1,10 +1,17 @@
 {
- "version": "V22.478",
- "date": "2026-12-15",
+ "version": "V22.479",
+ "date": "2026-12-16",
  "notes": [
-  "Soạn thảo văn bản – in / lưu PDF theo đúng các trang của “Xem trước bản in”: cùng chỗ ngắt trang, cùng lề trên, dưới (2,5 cm khi trình bày chuẩn vừa trang), số trang từ trang 2; bỏ kiểu giãn đều nội dung trong bản xem trước để khớp với bản in và Word."
+  "Bảng tổng hợp dự toán – tự phân tích khoản mục khi quét/nạp: bỏ dòng tiêu đề (“Khoản mục chi phí” giá trị 0); dòng có ký hiệu “1. / a) / -” nằm dưới một khoản mục mà tổng khớp giá trị dòng cha → khoản mục con, đánh số 1.1, 1.2… (in nghiêng), dòng cha in đậm; khoản mục con và dòng “… sau thuế” không cộng trùng vào tổng."
  ],
  "history": [
+  {
+   "version": "V22.479",
+   "date": "2026-12-16",
+   "notes": [
+    "Bảng tổng hợp dự toán – tự phân tích khoản mục khi quét/nạp: bỏ dòng tiêu đề (“Khoản mục chi phí” giá trị 0); dòng có ký hiệu “1. / a) / -” nằm dưới một khoản mục mà tổng khớp giá trị dòng cha → khoản mục con, đánh số 1.1, 1.2… (in nghiêng), dòng cha in đậm; khoản mục con và dòng “… sau thuế” không cộng trùng vào tổng."
+   ]
+  },
   {
    "version": "V22.478",
    "date": "2026-12-15",
