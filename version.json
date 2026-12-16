@@ -1,10 +1,17 @@
 {
- "version": "V22.479",
+ "version": "V22.480",
  "date": "2026-12-16",
  "notes": [
-  "Bảng tổng hợp dự toán – tự phân tích khoản mục khi quét/nạp: bỏ dòng tiêu đề (“Khoản mục chi phí” giá trị 0); dòng có ký hiệu “1. / a) / -” nằm dưới một khoản mục mà tổng khớp giá trị dòng cha → khoản mục con, đánh số 1.1, 1.2… (in nghiêng), dòng cha in đậm; khoản mục con và dòng “… sau thuế” không cộng trùng vào tổng."
+  "Sổ đăng ký văn bản – chữ của số chèn luôn viết hoa (VD 232A/TTr-PT&QLKCN): trong hộp chèn số, sổ đăng ký, văn bản xem trước, bản in và Word; số đã chèn trước đây cũng tự hiện chữ hoa."
  ],
  "history": [
+  {
+   "version": "V22.480",
+   "date": "2026-12-16",
+   "notes": [
+    "Sổ đăng ký văn bản – chữ của số chèn luôn viết hoa (VD 232A/TTr-PT&QLKCN): trong hộp chèn số, sổ đăng ký, văn bản xem trước, bản in và Word; số đã chèn trước đây cũng tự hiện chữ hoa."
+   ]
+  },
   {
    "version": "V22.479",
    "date": "2026-12-16",
