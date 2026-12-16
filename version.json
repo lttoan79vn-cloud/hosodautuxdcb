@@ -1,11 +1,19 @@
 {
- "version": "V22.489",
+ "version": "V22.490",
  "date": "2026-12-16",
  "notes": [
-  "Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.",
-  "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."
+  "Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.",
+  "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."
  ],
  "history": [
+  {
+   "version": "V22.490",
+   "date": "2026-12-16",
+   "notes": [
+    "Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.",
+    "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."
+   ]
+  },
   {
    "version": "V22.489",
    "date": "2026-12-16",
