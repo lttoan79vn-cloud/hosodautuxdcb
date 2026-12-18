@@ -1,10 +1,17 @@
 {
- "version": "V22.500",
+ "version": "V22.501",
  "date": "2026-12-18",
  "notes": [
-  "Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."
+  "Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."
  ],
  "history": [
+  {
+   "version": "V22.501",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."
+   ]
+  },
   {
    "version": "V22.500",
    "date": "2026-12-18",
