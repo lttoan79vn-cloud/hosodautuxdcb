@@ -1,11 +1,19 @@
 {
- "version": "V22.507",
+ "version": "V22.508",
  "date": "2026-12-18",
  "notes": [
-  "Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.",
-  "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."
+  "Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.",
+  "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."
  ],
  "history": [
+  {
+   "version": "V22.508",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.",
+    "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."
+   ]
+  },
   {
    "version": "V22.507",
    "date": "2026-12-18",
@@ -225,13 +233,6 @@
    "date": "2026-12-16",
    "notes": [
     "Bảng tổng hợp dự toán – tự phân tích khoản mục khi quét/nạp: bỏ dòng tiêu đề (“Khoản mục chi phí” giá trị 0); dòng có ký hiệu “1. / a) / -” nằm dưới một khoản mục mà tổng khớp giá trị dòng cha → khoản mục con, đánh số 1.1, 1.2… (in nghiêng), dòng cha in đậm; khoản mục con và dòng “… sau thuế” không cộng trùng vào tổng."
-   ]
-  },
-  {
-   "version": "V22.478",
-   "date": "2026-12-15",
-   "notes": [
-    "Soạn thảo văn bản – in / lưu PDF theo đúng các trang của “Xem trước bản in”: cùng chỗ ngắt trang, cùng lề trên, dưới (2,5 cm khi trình bày chuẩn vừa trang), số trang từ trang 2; bỏ kiểu giãn đều nội dung trong bản xem trước để khớp với bản in và Word."
    ]
   }
  ]
