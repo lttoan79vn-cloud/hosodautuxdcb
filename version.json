@@ -1,10 +1,17 @@
 {
- "version": "V22.497",
+ "version": "V22.498",
  "date": "2026-12-18",
  "notes": [
-  "Rà soát căn cứ toàn bộ hồ sơ (mọi loại văn bản, xem trước – in – xuất Word): bỏ dòng căn cứ chưa có số hiệu như “Căn cứ Nghị định của Chính phủ;” dù đến từ Thư viện PL, căn cứ bổ sung hay ô căn cứ định mức; hồ sơ giá thành bỏ thêm căn cứ quản lý đầu tư xây dựng (QĐ 501, QĐ 535…) ở mọi nguồn."
+  "Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."
  ],
  "history": [
+  {
+   "version": "V22.498",
+   "date": "2026-12-18",
+   "notes": [
+    "Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."
+   ]
+  },
   {
    "version": "V22.497",
    "date": "2026-12-18",
