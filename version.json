@@ -1,10 +1,17 @@
 {
- "version": "V22.509",
+ "version": "V22.510",
  "date": "2026-12-18",
  "notes": [
-  "Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."
+  "Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."
  ],
  "history": [
+  {
+   "version": "V22.510",
+   "date": "2026-12-18",
+   "notes": [
+    "Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."
+   ]
+  },
   {
    "version": "V22.509",
    "date": "2026-12-18",
@@ -225,13 +232,6 @@
    "date": "2026-12-16",
    "notes": [
     "Số chèn viết hoa ở cả hồ sơ dự án: hộp “Lấy số văn bản từ Sổ đăng ký” (Số sẽ cấp: 232A/…), số ghi vào văn bản của hồ sơ (tờ trình, quyết định…), danh mục hồ sơ, kho lưu trữ văn bản – số đã lấy trước đây cũng tự hiện chữ hoa."
-   ]
-  },
-  {
-   "version": "V22.480",
-   "date": "2026-12-16",
-   "notes": [
-    "Sổ đăng ký văn bản – chữ của số chèn luôn viết hoa (VD 232A/TTr-PT&QLKCN): trong hộp chèn số, sổ đăng ký, văn bản xem trước, bản in và Word; số đã chèn trước đây cũng tự hiện chữ hoa."
    ]
   }
  ]
