@@ -1,11 +1,19 @@
 {
- "version": "V22.503",
+ "version": "V22.504",
  "date": "2026-12-18",
  "notes": [
-  "Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).",
-  "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."
+  "Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).",
+  "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."
  ],
  "history": [
+  {
+   "version": "V22.504",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).",
+    "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."
+   ]
+  },
   {
    "version": "V22.503",
    "date": "2026-12-18",
