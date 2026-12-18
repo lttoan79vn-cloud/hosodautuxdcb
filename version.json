@@ -1,10 +1,17 @@
 {
- "version": "V22.498",
+ "version": "V22.499",
  "date": "2026-12-18",
  "notes": [
-  "Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."
+  "Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."
  ],
  "history": [
+  {
+   "version": "V22.499",
+   "date": "2026-12-18",
+   "notes": [
+    "Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."
+   ]
+  },
   {
    "version": "V22.498",
    "date": "2026-12-18",
