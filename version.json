@@ -1,10 +1,17 @@
 {
- "version": "V22.499",
+ "version": "V22.500",
  "date": "2026-12-18",
  "notes": [
-  "Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."
+  "Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."
  ],
  "history": [
+  {
+   "version": "V22.500",
+   "date": "2026-12-18",
+   "notes": [
+    "Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."
+   ]
+  },
   {
    "version": "V22.499",
    "date": "2026-12-18",
