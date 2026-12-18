@@ -1,10 +1,19 @@
 {
- "version": "V22.495",
+ "version": "V22.496",
  "date": "2026-12-18",
  "notes": [
-  "Hồ sơ giá thành: căn cứ bổ sung của hồ sơ (Thư viện PL – văn bản tự thêm như QĐ 858 phê duyệt kế hoạch mua sắm, đã chọn dùng cho từng loại văn bản) nay được đưa vào đúng các văn bản đã chọn: Biên bản kiểm tra, Tờ trình / Quyết định dự toán, thư mời, biên bản thương thảo, TTr / QĐ kết quả, hợp đồng…; không lặp nếu văn bản đó đã có căn cứ cùng số hiệu."
+  "Hồ sơ giá thành – căn cứ: QĐ phê duyệt kế hoạch mua sắm năm (VD QĐ 858/QĐ-CSPH, lấy ở Căn cứ dùng chung hoặc Thư viện PL) tự đưa vào mọi văn bản có phần căn cứ; bỏ các căn cứ của quản lý đầu tư xây dựng (QĐ 501 kế hoạch tổng hợp, QĐ 535 / Quy chế quản lý đầu tư xây dựng…).",
+  "Bỏ dòng căn cứ chưa có số hiệu (VD “Căn cứ Nghị định của Chính phủ”) ở mọi văn bản."
  ],
  "history": [
+  {
+   "version": "V22.496",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành – căn cứ: QĐ phê duyệt kế hoạch mua sắm năm (VD QĐ 858/QĐ-CSPH, lấy ở Căn cứ dùng chung hoặc Thư viện PL) tự đưa vào mọi văn bản có phần căn cứ; bỏ các căn cứ của quản lý đầu tư xây dựng (QĐ 501 kế hoạch tổng hợp, QĐ 535 / Quy chế quản lý đầu tư xây dựng…).",
+    "Bỏ dòng căn cứ chưa có số hiệu (VD “Căn cứ Nghị định của Chính phủ”) ở mọi văn bản."
+   ]
+  },
   {
    "version": "V22.495",
    "date": "2026-12-18",
