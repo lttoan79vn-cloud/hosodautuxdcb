@@ -1,10 +1,19 @@
 {
- "version": "V22.502",
+ "version": "V22.503",
  "date": "2026-12-18",
  "notes": [
-  "Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."
+  "Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).",
+  "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."
  ],
  "history": [
+  {
+   "version": "V22.503",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).",
+    "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."
+   ]
+  },
   {
    "version": "V22.502",
    "date": "2026-12-18",
