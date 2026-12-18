@@ -1,10 +1,17 @@
 {
- "version": "V22.501",
+ "version": "V22.502",
  "date": "2026-12-18",
  "notes": [
-  "Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."
+  "Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."
  ],
  "history": [
+  {
+   "version": "V22.502",
+   "date": "2026-12-18",
+   "notes": [
+    "Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."
+   ]
+  },
   {
    "version": "V22.501",
    "date": "2026-12-18",
