@@ -1,11 +1,17 @@
 {
- "version": "V22.508",
+ "version": "V22.509",
  "date": "2026-12-18",
  "notes": [
-  "Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.",
-  "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."
+  "Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."
  ],
  "history": [
+  {
+   "version": "V22.509",
+   "date": "2026-12-18",
+   "notes": [
+    "Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."
+   ]
+  },
   {
    "version": "V22.508",
    "date": "2026-12-18",
@@ -226,13 +232,6 @@
    "date": "2026-12-16",
    "notes": [
     "Sổ đăng ký văn bản – chữ của số chèn luôn viết hoa (VD 232A/TTr-PT&QLKCN): trong hộp chèn số, sổ đăng ký, văn bản xem trước, bản in và Word; số đã chèn trước đây cũng tự hiện chữ hoa."
-   ]
-  },
-  {
-   "version": "V22.479",
-   "date": "2026-12-16",
-   "notes": [
-    "Bảng tổng hợp dự toán – tự phân tích khoản mục khi quét/nạp: bỏ dòng tiêu đề (“Khoản mục chi phí” giá trị 0); dòng có ký hiệu “1. / a) / -” nằm dưới một khoản mục mà tổng khớp giá trị dòng cha → khoản mục con, đánh số 1.1, 1.2… (in nghiêng), dòng cha in đậm; khoản mục con và dòng “… sau thuế” không cộng trùng vào tổng."
    ]
   }
  ]
