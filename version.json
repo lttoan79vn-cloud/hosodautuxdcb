@@ -1,12 +1,21 @@
 {
- "version": "V22.505",
+ "version": "V22.506",
  "date": "2026-12-18",
  "notes": [
-  "Tăng tốc tải chương trình: Nhật ký công trình và Điều hành sản xuất tách thành tệp riêng, chỉ tải khi mở mục; lịch sử phiên bản rút gọn – trang chính nhẹ hơn khoảng 1/3 (6,3 MB → 4,3 MB), tệp kiểm tra cập nhật mỗi 30 phút giảm từ 300 KB còn 17 KB.",
-  "Tăng tốc đồng bộ với máy chủ (cần thêm tệp PHR_TangToc.gs vào Apps Script): hồ sơ, danh mục, kế hoạch, tệp nén gzip trước khi gửi; phản hồi lớn nhận ở dạng nén; danh mục dùng chung chỉ tải lại khi có thay đổi (trước đây tải lại toàn bộ mỗi 3 phút).",
-  "Lưu hồ sơ / tệp lớn: chờ máy chủ tới 2 phút thay vì hủy sau 30 giây rồi gửi lặp (tránh gửi trùng, xung đột phiên bản khi mạng chậm)."
+  "Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.",
+  "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.",
+  "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."
  ],
  "history": [
+  {
+   "version": "V22.506",
+   "date": "2026-12-18",
+   "notes": [
+    "Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.",
+    "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.",
+    "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."
+   ]
+  },
   {
    "version": "V22.505",
    "date": "2026-12-18",
@@ -223,13 +232,6 @@
    "date": "2026-12-15",
    "notes": [
     "Soạn thảo văn bản – trình bày chuẩn (cỡ 14, giãn dòng 1,1) mà vùng ký vẫn nằm cùng trang với nội dung: tự đặt lề trên, lề dưới 2,5 cm (xem trước, in, xuất Word); nếu tăng lề làm vùng ký rớt trang thì giữ lề 2 cm và tự thu gọn như trước."
-   ]
-  },
-  {
-   "version": "V22.476",
-   "date": "2026-12-15",
-   "notes": [
-    "Soạn thảo văn bản – “Kính gửi:” một nơi nhận: tên dài tự giảm khoảng lùi đầu dòng để nằm trọn trên 1 dòng (VD: Ban Tổng Giám đốc Công ty Cổ phần Cao su Phước Hòa); tên ngắn giữ vị trí lùi 2 tab như cũ."
    ]
   }
  ]
