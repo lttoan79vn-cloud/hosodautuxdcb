@@ -1,12 +1,19 @@
 {
- "version": "V22.506",
+ "version": "V22.507",
  "date": "2026-12-18",
  "notes": [
-  "Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.",
-  "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.",
-  "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."
+  "Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.",
+  "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."
  ],
  "history": [
+  {
+   "version": "V22.507",
+   "date": "2026-12-18",
+   "notes": [
+    "Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.",
+    "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."
+   ]
+  },
   {
    "version": "V22.506",
    "date": "2026-12-18",
@@ -225,13 +232,6 @@
    "date": "2026-12-15",
    "notes": [
     "Soạn thảo văn bản – in / lưu PDF theo đúng các trang của “Xem trước bản in”: cùng chỗ ngắt trang, cùng lề trên, dưới (2,5 cm khi trình bày chuẩn vừa trang), số trang từ trang 2; bỏ kiểu giãn đều nội dung trong bản xem trước để khớp với bản in và Word."
-   ]
-  },
-  {
-   "version": "V22.477",
-   "date": "2026-12-15",
-   "notes": [
-    "Soạn thảo văn bản – trình bày chuẩn (cỡ 14, giãn dòng 1,1) mà vùng ký vẫn nằm cùng trang với nội dung: tự đặt lề trên, lề dưới 2,5 cm (xem trước, in, xuất Word); nếu tăng lề làm vùng ký rớt trang thì giữ lề 2 cm và tự thu gọn như trước."
    ]
   }
  ]
