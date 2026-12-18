@@ -1,10 +1,19 @@
 {
- "version": "V22.493",
+ "version": "V22.494",
  "date": "2026-12-18",
  "notes": [
-  "Bấm “[Chưa nhập: Thành phần đoàn kiểm tra]” trên Biên bản kiểm tra: chuyển đúng bảng Thành phần đoàn kiểm tra của bước Biên bản kiểm tra hiện trạng (trước đây nhảy nhầm sang ô “Thành phần” của Thư mời thương thảo)."
+  "Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).",
+  "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."
  ],
  "history": [
+  {
+   "version": "V22.494",
+   "date": "2026-12-18",
+   "notes": [
+    "Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).",
+    "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."
+   ]
+  },
   {
    "version": "V22.493",
    "date": "2026-12-18",
