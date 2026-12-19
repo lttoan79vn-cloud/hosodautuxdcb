@@ -1,12 +1,21 @@
 {
- "version": "V22.522",
+ "version": "V22.523",
  "date": "2026-12-19",
  "notes": [
-  "Quét báo giá / đơn nhận thầu: đọc thêm 2 trang cuối để lấy tổng giá (ưu tiên số đã làm tròn) và thời gian thi công",
-  "Nhận đúng tên đơn vị khi tên công ty và Quốc hiệu nằm cùng dòng tiêu đề; nối địa chỉ bị xuống dòng; lấy người đại diện, chức vụ từ khối ký cuối văn bản",
-  "PDF có bảng khối lượng (M200, PCB40, 1x2, 8x8x19cm…) không còn bị nhận nhầm là bản scan phải OCR"
+  "Biên bản xét chọn: thêm bảng “📊 Phân tích giá chào” – xếp hạng giá từ thấp đến cao, chênh lệch so với giá thấp nhất (đồng, %), so với giá gói thầu, cảnh báo (thiếu giá, vượt giá gói, ngày báo giá trước thư mời, trùng đơn vị, chưa lưu file) và dòng đề xuất đơn vị chọn",
+  "Mặc định đề xuất đơn vị giá chào thấp nhất (hồ sơ giá thành tự đặt làm nhà thầu của gói); chọn tay đơn vị khác thì có cảnh báo và nút “Chọn đơn vị giá thấp nhất”",
+  "Quét báo giá đọc thêm giá theo từng hạng mục (HẠNG MỤC / Tổng cộng / Làm tròn) và % VAT; bảng so sánh trong biên bản chia theo hạng mục khi các báo giá cùng cấu trúc"
  ],
  "history": [
+  {
+   "version": "V22.523",
+   "date": "2026-12-19",
+   "notes": [
+    "Biên bản xét chọn: thêm bảng “📊 Phân tích giá chào” – xếp hạng giá từ thấp đến cao, chênh lệch so với giá thấp nhất (đồng, %), so với giá gói thầu, cảnh báo (thiếu giá, vượt giá gói, ngày báo giá trước thư mời, trùng đơn vị, chưa lưu file) và dòng đề xuất đơn vị chọn",
+    "Mặc định đề xuất đơn vị giá chào thấp nhất (hồ sơ giá thành tự đặt làm nhà thầu của gói); chọn tay đơn vị khác thì có cảnh báo và nút “Chọn đơn vị giá thấp nhất”",
+    "Quét báo giá đọc thêm giá theo từng hạng mục (HẠNG MỤC / Tổng cộng / Làm tròn) và % VAT; bảng so sánh trong biên bản chia theo hạng mục khi các báo giá cùng cấu trúc"
+   ]
+  },
   {
    "version": "V22.522",
    "date": "2026-12-19",
@@ -230,13 +239,6 @@
    "notes": [
     "Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).",
     "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."
-   ]
-  },
-  {
-   "version": "V22.493",
-   "date": "2026-12-18",
-   "notes": [
-    "Bấm “[Chưa nhập: Thành phần đoàn kiểm tra]” trên Biên bản kiểm tra: chuyển đúng bảng Thành phần đoàn kiểm tra của bước Biên bản kiểm tra hiện trạng (trước đây nhảy nhầm sang ô “Thành phần” của Thư mời thương thảo)."
    ]
   }
  ]
