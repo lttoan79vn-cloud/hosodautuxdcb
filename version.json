@@ -1,10 +1,19 @@
 {
- "version": "V22.526",
+ "version": "V22.527",
  "date": "2026-12-19",
  "notes": [
-  "Biên bản xét chọn (hồ sơ giá thành): nút “+ Thêm báo giá” hoạt động – thêm ô báo giá mới (dùng ô Đơn vị báo giá còn trống hoặc thêm mới), giữ lại để nhập tay hoặc tải file"
+  "Biên bản xét chọn và các văn bản sau: Thư mời báo giá chọn “không lấy số” hoặc để trống số thì phần căn cứ bỏ hẳn cụm “số ……”, chỉ ghi ngày (VD: “Căn cứ Thư mời báo giá ngày 03 tháng 11 năm 2026 …”)",
+  "Số / ngày thư mời nhập ở Biên bản xét chọn nay kết hợp đúng với văn bản Thư mời báo giá của gói (thiếu số thì lấy theo thư mời, thư mời không số thì không in số)"
  ],
  "history": [
+  {
+   "version": "V22.527",
+   "date": "2026-12-19",
+   "notes": [
+    "Biên bản xét chọn và các văn bản sau: Thư mời báo giá chọn “không lấy số” hoặc để trống số thì phần căn cứ bỏ hẳn cụm “số ……”, chỉ ghi ngày (VD: “Căn cứ Thư mời báo giá ngày 03 tháng 11 năm 2026 …”)",
+    "Số / ngày thư mời nhập ở Biên bản xét chọn nay kết hợp đúng với văn bản Thư mời báo giá của gói (thiếu số thì lấy theo thư mời, thư mời không số thì không in số)"
+   ]
+  },
   {
    "version": "V22.526",
    "date": "2026-12-19",
@@ -232,13 +241,6 @@
    "date": "2026-12-18",
    "notes": [
     "Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."
-   ]
-  },
-  {
-   "version": "V22.497",
-   "date": "2026-12-18",
-   "notes": [
-    "Rà soát căn cứ toàn bộ hồ sơ (mọi loại văn bản, xem trước – in – xuất Word): bỏ dòng căn cứ chưa có số hiệu như “Căn cứ Nghị định của Chính phủ;” dù đến từ Thư viện PL, căn cứ bổ sung hay ô căn cứ định mức; hồ sơ giá thành bỏ thêm căn cứ quản lý đầu tư xây dựng (QĐ 501, QĐ 535…) ở mọi nguồn."
    ]
   }
  ]
