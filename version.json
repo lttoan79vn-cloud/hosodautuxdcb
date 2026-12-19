@@ -1,11 +1,19 @@
 {
- "version": "V22.517",
+ "version": "V22.518",
  "date": "2026-12-19",
  "notes": [
-  "Văn bản sau lấy văn bản trước làm căn cứ – áp dụng cho mọi loại hồ sơ: văn bản trước trong quy trình của gói (Thư mời báo giá, Biên bản xét chọn, Thư mời thương thảo, Biên bản thương thảo, Tờ trình / Quyết định kết quả, Hợp đồng, Biên bản nghiệm thu…) đã có số hoặc ngày mà phần căn cứ của văn bản sau chưa nhắc tới → tự thêm “Căn cứ … số … ngày … về việc …;”, xếp theo ngày ban hành, trước dòng “Căn cứ khả năng và nhu cầu của hai bên”; không lặp lại văn bản đã có (kể cả khi bản mẫu gọi thư mời là “Công văn” hoặc ghi biên bản không kèm số).",
-  "Hồ sơ giá thành – chỉ định thầu: Biên bản xét chọn báo giá nay là căn cứ của Thư mời thương thảo, Biên bản thương thảo, Tờ trình và Quyết định kết quả; Hợp đồng căn cứ Quyết định kết quả và Biên bản thương thảo; Biên bản nghiệm thu, Bảng KL hoàn thành, Thanh lý căn cứ các văn bản trước đó."
+  "Đồng bộ dữ liệu – văn bản đã ban hành: khi dữ liệu dùng chung thay đổi (tên công trình, địa điểm, giá trị, thời gian, số – ngày văn bản căn cứ…), mọi văn bản kể cả văn bản đã ban hành đều cập nhật theo; Kiểm tra hồ sơ chuyển từ “Lỗi” thành “Cảnh báo”: “… đã ban hành – nội dung đã cập nhật theo dữ liệu mới: … Kiểm tra lại, in / ký lại nếu cần” để người soạn biết; bấm “Ghi nhận” ở bước Đồng bộ để hết cảnh báo. Ô “Lệch … dữ liệu so với bản đã ban hành” đổi sang màu cảnh báo.",
+  "Căn cứ pháp lý của văn bản đã ban hành cũng tự cập nhật theo Thư viện pháp luật (trước đây bị khóa theo bản chốt) – chỉ cảnh báo kèm danh sách căn cứ thêm / bỏ; chọn “✔ Xác nhận theo thư viện” hoặc “Giữ nguyên (văn bản đã ký)” nếu muốn giữ căn cứ như lúc ký."
  ],
  "history": [
+  {
+   "version": "V22.518",
+   "date": "2026-12-19",
+   "notes": [
+    "Đồng bộ dữ liệu – văn bản đã ban hành: khi dữ liệu dùng chung thay đổi (tên công trình, địa điểm, giá trị, thời gian, số – ngày văn bản căn cứ…), mọi văn bản kể cả văn bản đã ban hành đều cập nhật theo; Kiểm tra hồ sơ chuyển từ “Lỗi” thành “Cảnh báo”: “… đã ban hành – nội dung đã cập nhật theo dữ liệu mới: … Kiểm tra lại, in / ký lại nếu cần” để người soạn biết; bấm “Ghi nhận” ở bước Đồng bộ để hết cảnh báo. Ô “Lệch … dữ liệu so với bản đã ban hành” đổi sang màu cảnh báo.",
+    "Căn cứ pháp lý của văn bản đã ban hành cũng tự cập nhật theo Thư viện pháp luật (trước đây bị khóa theo bản chốt) – chỉ cảnh báo kèm danh sách căn cứ thêm / bỏ; chọn “✔ Xác nhận theo thư viện” hoặc “Giữ nguyên (văn bản đã ký)” nếu muốn giữ căn cứ như lúc ký."
+   ]
+  },
   {
    "version": "V22.517",
    "date": "2026-12-19",
@@ -224,14 +232,6 @@
    "notes": [
     "Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.",
     "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."
-   ]
-  },
-  {
-   "version": "V22.488",
-   "date": "2026-12-16",
-   "notes": [
-    "Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.",
-    "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."
    ]
   }
  ]
