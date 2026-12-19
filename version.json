@@ -1,11 +1,17 @@
 {
- "version": "V22.529",
+ "version": "V22.530",
  "date": "2026-12-19",
  "notes": [
-  "Biên bản thương thảo, hoàn thiện hợp đồng (hồ sơ giá thành): mục 1. Nội dung hợp đồng chỉ nêu tóm tắt giá trị từng hạng mục (giá trị trước thuế, thuế VAT, giá trị sau thuế, tổng cộng, bằng chữ); bảng khối lượng – đơn giá chi tiết chuyển sang Phụ lục cuối biên bản (trang mới)",
-  "Có ô chọn “Đặt bảng khối lượng – đơn giá chi tiết ngay trong nội dung biên bản” để dùng lại cách cũ"
+  "Thư mời thương thảo: thêm dòng “Trân trọng./.” khóa văn bản sau dòng Địa điểm"
  ],
  "history": [
+  {
+   "version": "V22.530",
+   "date": "2026-12-19",
+   "notes": [
+    "Thư mời thương thảo: thêm dòng “Trân trọng./.” khóa văn bản sau dòng Địa điểm"
+   ]
+  },
   {
    "version": "V22.529",
    "date": "2026-12-19",
@@ -236,13 +242,6 @@
    "date": "2026-12-18",
    "notes": [
     "Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."
-   ]
-  },
-  {
-   "version": "V22.500",
-   "date": "2026-12-18",
-   "notes": [
-    "Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."
    ]
   }
  ]
