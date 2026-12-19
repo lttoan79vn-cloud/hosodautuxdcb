@@ -1,11 +1,19 @@
 {
- "version": "V22.533",
+ "version": "V22.534",
  "date": "2026-12-19",
  "notes": [
-  "Áp dụng chung cho các văn bản có bảng khối lượng – đơn giá (hồ sơ giá thành XD và thiết bị): Tờ trình / Quyết định phê duyệt dự toán (dự toán theo báo giá), Biên bản thương thảo, Tờ trình / Quyết định kết quả (cả mua sắm nhỏ lẻ), Hợp đồng – nội dung chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế); bảng chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo … số … ngày …)",
-  "Bảng ngắn (≤ 8 dòng, 1 hạng mục) vẫn để nguyên trong nội dung; dự toán theo định mức giữ bảng tổng hợp chi phí như cũ"
+  "Rà soát, chuẩn lại giá trị giữa Biên bản xét chọn và Biên bản thương thảo (hồ sơ giá thành): nút “🔄 Chuẩn lại đơn giá theo các file báo giá đã lưu” – đọc lại các file báo giá đã lưu trong hồ sơ, điền lại toàn bộ đơn giá từng công việc, giá theo hạng mục, % VAT; báo kết quả từng đơn vị và còn lệch bao nhiêu",
+  "Khi mở Biên bản thương thảo / Biên bản xét chọn mà giá trị hợp đồng lệch giá chào của đơn vị được chọn → tự chuẩn lại một lần từ file báo giá đã lưu"
  ],
  "history": [
+  {
+   "version": "V22.534",
+   "date": "2026-12-19",
+   "notes": [
+    "Rà soát, chuẩn lại giá trị giữa Biên bản xét chọn và Biên bản thương thảo (hồ sơ giá thành): nút “🔄 Chuẩn lại đơn giá theo các file báo giá đã lưu” – đọc lại các file báo giá đã lưu trong hồ sơ, điền lại toàn bộ đơn giá từng công việc, giá theo hạng mục, % VAT; báo kết quả từng đơn vị và còn lệch bao nhiêu",
+    "Khi mở Biên bản thương thảo / Biên bản xét chọn mà giá trị hợp đồng lệch giá chào của đơn vị được chọn → tự chuẩn lại một lần từ file báo giá đã lưu"
+   ]
+  },
   {
    "version": "V22.533",
    "date": "2026-12-19",
@@ -238,14 +246,6 @@
     "Tăng tốc tải chương trình: Nhật ký công trình và Điều hành sản xuất tách thành tệp riêng, chỉ tải khi mở mục; lịch sử phiên bản rút gọn – trang chính nhẹ hơn khoảng 1/3 (6,3 MB → 4,3 MB), tệp kiểm tra cập nhật mỗi 30 phút giảm từ 300 KB còn 17 KB.",
     "Tăng tốc đồng bộ với máy chủ (cần thêm tệp PHR_TangToc.gs vào Apps Script): hồ sơ, danh mục, kế hoạch, tệp nén gzip trước khi gửi; phản hồi lớn nhận ở dạng nén; danh mục dùng chung chỉ tải lại khi có thay đổi (trước đây tải lại toàn bộ mỗi 3 phút).",
     "Lưu hồ sơ / tệp lớn: chờ máy chủ tới 2 phút thay vì hủy sau 30 giây rồi gửi lặp (tránh gửi trùng, xung đột phiên bản khi mạng chậm)."
-   ]
-  },
-  {
-   "version": "V22.504",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).",
-    "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."
    ]
   }
  ]
