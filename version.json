@@ -1,11 +1,19 @@
 {
- "version": "V22.528",
+ "version": "V22.529",
  "date": "2026-12-19",
  "notes": [
-  "Thư mời thương thảo hoàn thiện hợp đồng: cập nhật theo mẫu Thư mời 15/9/2026 – tiêu đề “V/v: Thương thảo hoàn thiện Hợp đồng thi công xây dựng. Công trình: …”, Kính gửi, Địa chỉ nhà thầu, Căn cứ Đơn nhận thầu, lời mời đến Phòng PT&QLKCN, Thời gian (từ ngày – đến ngày), Địa điểm; nơi nhận: Như trên, Lưu phòng; không bắt buộc số văn bản",
-  "Thẻ nhập mới: Thương thảo từ ngày / đến ngày, địa điểm, loại hợp đồng, dòng căn cứ; vẫn có thể chọn “Dùng mẫu cũ”"
+  "Biên bản thương thảo, hoàn thiện hợp đồng (hồ sơ giá thành): mục 1. Nội dung hợp đồng chỉ nêu tóm tắt giá trị từng hạng mục (giá trị trước thuế, thuế VAT, giá trị sau thuế, tổng cộng, bằng chữ); bảng khối lượng – đơn giá chi tiết chuyển sang Phụ lục cuối biên bản (trang mới)",
+  "Có ô chọn “Đặt bảng khối lượng – đơn giá chi tiết ngay trong nội dung biên bản” để dùng lại cách cũ"
  ],
  "history": [
+  {
+   "version": "V22.529",
+   "date": "2026-12-19",
+   "notes": [
+    "Biên bản thương thảo, hoàn thiện hợp đồng (hồ sơ giá thành): mục 1. Nội dung hợp đồng chỉ nêu tóm tắt giá trị từng hạng mục (giá trị trước thuế, thuế VAT, giá trị sau thuế, tổng cộng, bằng chữ); bảng khối lượng – đơn giá chi tiết chuyển sang Phụ lục cuối biên bản (trang mới)",
+    "Có ô chọn “Đặt bảng khối lượng – đơn giá chi tiết ngay trong nội dung biên bản” để dùng lại cách cũ"
+   ]
+  },
   {
    "version": "V22.528",
    "date": "2026-12-19",
@@ -235,13 +243,6 @@
    "date": "2026-12-18",
    "notes": [
     "Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."
-   ]
-  },
-  {
-   "version": "V22.499",
-   "date": "2026-12-18",
-   "notes": [
-    "Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."
    ]
   }
  ]
