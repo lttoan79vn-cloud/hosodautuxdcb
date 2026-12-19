@@ -1406,15 +1406,19 @@ body.nk-ld .nk-ld-hide{display:none!important}
       if (!el || !projectConfig) return;
       const c = phrLinkedContract();
       if (c) {
-        el.value = c.contractNum || ''; el.readOnly = true; el.classList.add('bg-slate-100');
-        const dt = document.getElementById('prof-contract-date');
-        if (dt) { dt.value = c.contractDate || ''; dt.readOnly = true; dt.classList.add('bg-slate-100'); }
-        if ((projectConfig.contractDate || '') !== (c.contractDate || '')) { projectConfig.contractDate = c.contractDate || ''; touchProject(projectConfig); savedProjectsLibrary[currentProjectIndex] = projectConfig; saveLibrary(); }
-        if (hint) hint.textContent = c.contractNum ? `Số và ngày hợp đồng tự động theo hồ sơ PHR ${c.id}` : `Hồ sơ PHR ${c.id} chưa có số hợp đồng – để trống`;
-        if ((projectConfig.contractNum || '') !== (c.contractNum || '')) {
-          projectConfig.contractNum = c.contractNum || ''; touchProject(projectConfig);
-          savedProjectsLibrary[currentProjectIndex] = projectConfig; saveLibrary(); updateProjectHeaders();
+        /* V22.519: chỉ khóa ô khi hồ sơ PHR đã có số / ngày hợp đồng; hồ sơ PHR chưa có → cho nhập tay (trước đây khóa ô trống → không nhập được) */
+        const hasN = !!String(c.contractNum || '').trim(), hasD = !!String(c.contractDate || '').trim(), dt = document.getElementById('prof-contract-date');
+        let ch = false;
+        if (hasN) { el.value = c.contractNum; el.readOnly = true; el.classList.add('bg-slate-100'); if ((projectConfig.contractNum || '') !== c.contractNum) { projectConfig.contractNum = c.contractNum; ch = true; } }
+        else { el.readOnly = false; el.classList.remove('bg-slate-100'); el.value = projectConfig.contractNum || ''; }
+        if (dt) {
+          if (hasD) { dt.value = c.contractDate; dt.readOnly = true; dt.classList.add('bg-slate-100'); if ((projectConfig.contractDate || '') !== c.contractDate) { projectConfig.contractDate = c.contractDate; ch = true; } }
+          else { dt.readOnly = false; dt.classList.remove('bg-slate-100'); dt.value = projectConfig.contractDate || ''; }
         }
+        if (ch) { touchProject(projectConfig); savedProjectsLibrary[currentProjectIndex] = projectConfig; saveLibrary(); updateProjectHeaders(); }
+        if (hint) hint.textContent = hasN && hasD ? `Số và ngày hợp đồng tự động theo hồ sơ PHR ${c.id}`
+          : hasN ? `Số hợp đồng theo hồ sơ PHR ${c.id}; hồ sơ PHR chưa có ngày hợp đồng – nhập tay ngày`
+          : `Hồ sơ PHR ${c.id} chưa có số hợp đồng – nhập tay tại đây (khi hồ sơ PHR có số hợp đồng sẽ tự cập nhật theo)`;
       } else {
         el.readOnly = false; el.classList.remove('bg-slate-100');
         const dt = document.getElementById('prof-contract-date'); if (dt) { dt.readOnly = false; dt.classList.remove('bg-slate-100'); }

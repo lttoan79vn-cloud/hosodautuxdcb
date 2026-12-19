@@ -1,11 +1,17 @@
 {
- "version": "V22.518",
+ "version": "V22.519",
  "date": "2026-12-19",
  "notes": [
-  "Đồng bộ dữ liệu – văn bản đã ban hành: khi dữ liệu dùng chung thay đổi (tên công trình, địa điểm, giá trị, thời gian, số – ngày văn bản căn cứ…), mọi văn bản kể cả văn bản đã ban hành đều cập nhật theo; Kiểm tra hồ sơ chuyển từ “Lỗi” thành “Cảnh báo”: “… đã ban hành – nội dung đã cập nhật theo dữ liệu mới: … Kiểm tra lại, in / ký lại nếu cần” để người soạn biết; bấm “Ghi nhận” ở bước Đồng bộ để hết cảnh báo. Ô “Lệch … dữ liệu so với bản đã ban hành” đổi sang màu cảnh báo.",
-  "Căn cứ pháp lý của văn bản đã ban hành cũng tự cập nhật theo Thư viện pháp luật (trước đây bị khóa theo bản chốt) – chỉ cảnh báo kèm danh sách căn cứ thêm / bỏ; chọn “✔ Xác nhận theo thư viện” hoặc “Giữ nguyên (văn bản đã ký)” nếu muốn giữ căn cứ như lúc ký."
+  "Nhật ký CT – Hồ sơ CT: ô Số hiệu hợp đồng và Ngày hợp đồng chỉ khóa (lấy tự động) khi hồ sơ PHR liên kết đã có số / ngày hợp đồng; hồ sơ PHR chưa có thì cho nhập tay (trước đây khóa cả ô trống → không nhập được). Khi hồ sơ PHR có số hợp đồng sẽ tự cập nhật theo."
  ],
  "history": [
+  {
+   "version": "V22.519",
+   "date": "2026-12-19",
+   "notes": [
+    "Nhật ký CT – Hồ sơ CT: ô Số hiệu hợp đồng và Ngày hợp đồng chỉ khóa (lấy tự động) khi hồ sơ PHR liên kết đã có số / ngày hợp đồng; hồ sơ PHR chưa có thì cho nhập tay (trước đây khóa cả ô trống → không nhập được). Khi hồ sơ PHR có số hợp đồng sẽ tự cập nhật theo."
+   ]
+  },
   {
    "version": "V22.518",
    "date": "2026-12-19",
@@ -224,14 +230,6 @@
    "notes": [
     "Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.",
     "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."
-   ]
-  },
-  {
-   "version": "V22.489",
-   "date": "2026-12-16",
-   "notes": [
-    "Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.",
-    "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."
    ]
   }
  ]
