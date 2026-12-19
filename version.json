@@ -1,11 +1,17 @@
 {
- "version": "V22.515",
+ "version": "V22.516",
  "date": "2026-12-19",
  "notes": [
-  "Rà soát toàn bộ liên kết “[Chưa nhập …]” trong văn bản xem trước (Hồ sơ đầu tư XDCB, thiết bị, giá thành XDCB, giá thành thiết bị – 182 liên kết): bấm vào chữ đỏ nay đi thẳng đến ô dữ liệu gốc dùng chung, sửa các chỗ nhảy sai – giờ BB thương thảo / BB kiểm tra (trước nhảy sang BB nghiệm thu), nhà thầu ở hồ sơ giá thành (trước vào ô bị đồng bộ đè → nay vào Đơn vị báo giá), Nhà thầu trúng thầu / Giá trúng thầu (→ ô chọn nhà thầu của gói), Số – ngày hợp đồng, Số – ngày biên bản nghiệm thu, ngày Bảng KL hoàn thành, Địa điểm, Kiến nghị – giải pháp, Hiện trạng, thành phần Bên A / đơn vị sử dụng; dữ liệu lấy theo bước khác (giá dự toán, khối lượng, danh mục thiết bị theo hợp đồng) → mở đúng bước đó. Ô nằm trong mục thu gọn tự mở ra.",
-  "Địa điểm: chưa nhập ô Địa điểm ở Thông tin chung thì Tờ trình, Quyết định, Biên bản… tự lấy theo địa điểm trong Biên bản kiểm tra, rồi theo phần “tại …” trong tên công trình / gói thầu (VD “Sửa chữa … tại nhà máy chế biến và HT XLNT Cuaparis” → Địa điểm: Nhà máy chế biến và HT XLNT Cuaparis)."
+  "Thư mời chọn “Thư mời không ghi số”: mọi văn bản căn cứ / dẫn chiếu thư mời đó bỏ cụm “số …” và chỉ ghi theo ngày – VD “Căn cứ Thư mời báo giá ngày 18 tháng 11 năm 2026 của Công ty…”, “theo Thư mời báo giá ngày 18/11/2026” (Biên bản xét chọn, Tờ trình / Quyết định kết quả, Thư mời thương thảo, Hợp đồng, Tờ trình – QĐ dự toán theo báo giá…); kể cả khi ô số đã lỡ nhập. Bỏ chọn thì số hiện lại như cũ."
  ],
  "history": [
+  {
+   "version": "V22.516",
+   "date": "2026-12-19",
+   "notes": [
+    "Thư mời chọn “Thư mời không ghi số”: mọi văn bản căn cứ / dẫn chiếu thư mời đó bỏ cụm “số …” và chỉ ghi theo ngày – VD “Căn cứ Thư mời báo giá ngày 18 tháng 11 năm 2026 của Công ty…”, “theo Thư mời báo giá ngày 18/11/2026” (Biên bản xét chọn, Tờ trình / Quyết định kết quả, Thư mời thương thảo, Hợp đồng, Tờ trình – QĐ dự toán theo báo giá…); kể cả khi ô số đã lỡ nhập. Bỏ chọn thì số hiện lại như cũ."
+   ]
+  },
   {
    "version": "V22.515",
    "date": "2026-12-19",
@@ -224,14 +230,6 @@
    "date": "2026-12-16",
    "notes": [
     "Phụ lục 01 dự thảo hợp đồng / hợp đồng: luôn tự cập nhật theo Bảng khối lượng dự thầu nạp ở bước dự toán (tên công tác, đơn vị, khối lượng; đơn giá theo giá chào nhà thầu được chọn) – bảng cũ lấy từ vật tư chủ yếu được thay; chỉ giữ nguyên khi bạn sửa tay / tải file riêng (bấm “↺ Lấy lại từ dự toán” để tự cập nhật lại). Khung nhập ghi rõ trạng thái tự cập nhật."
-   ]
-  },
-  {
-   "version": "V22.486",
-   "date": "2026-12-16",
-   "notes": [
-    "Chọn dữ liệu từ bảng dự toán: bảng xem trước tự nhận diện khoản mục con (1.1, 1.2…) và dòng “… sau thuế” – không cộng trùng, Cộng các khoản mục khớp Tổng cộng theo file.",
-    "Mỗi sheet có thanh “Dùng sheet này cho”: 📊 Tờ trình, quyết định – Bảng tổng hợp dự toán, hoặc 📋 Bảng khối lượng mời thầu (mở hộp lọc khối lượng ngay với sheet đó); gợi ý sheet Dự thầu nếu có."
    ]
   }
  ]
