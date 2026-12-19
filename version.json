@@ -1,11 +1,19 @@
 {
- "version": "V22.527",
+ "version": "V22.528",
  "date": "2026-12-19",
  "notes": [
-  "Biên bản xét chọn và các văn bản sau: Thư mời báo giá chọn “không lấy số” hoặc để trống số thì phần căn cứ bỏ hẳn cụm “số ……”, chỉ ghi ngày (VD: “Căn cứ Thư mời báo giá ngày 03 tháng 11 năm 2026 …”)",
-  "Số / ngày thư mời nhập ở Biên bản xét chọn nay kết hợp đúng với văn bản Thư mời báo giá của gói (thiếu số thì lấy theo thư mời, thư mời không số thì không in số)"
+  "Thư mời thương thảo hoàn thiện hợp đồng: cập nhật theo mẫu Thư mời 15/9/2026 – tiêu đề “V/v: Thương thảo hoàn thiện Hợp đồng thi công xây dựng. Công trình: …”, Kính gửi, Địa chỉ nhà thầu, Căn cứ Đơn nhận thầu, lời mời đến Phòng PT&QLKCN, Thời gian (từ ngày – đến ngày), Địa điểm; nơi nhận: Như trên, Lưu phòng; không bắt buộc số văn bản",
+  "Thẻ nhập mới: Thương thảo từ ngày / đến ngày, địa điểm, loại hợp đồng, dòng căn cứ; vẫn có thể chọn “Dùng mẫu cũ”"
  ],
  "history": [
+  {
+   "version": "V22.528",
+   "date": "2026-12-19",
+   "notes": [
+    "Thư mời thương thảo hoàn thiện hợp đồng: cập nhật theo mẫu Thư mời 15/9/2026 – tiêu đề “V/v: Thương thảo hoàn thiện Hợp đồng thi công xây dựng. Công trình: …”, Kính gửi, Địa chỉ nhà thầu, Căn cứ Đơn nhận thầu, lời mời đến Phòng PT&QLKCN, Thời gian (từ ngày – đến ngày), Địa điểm; nơi nhận: Như trên, Lưu phòng; không bắt buộc số văn bản",
+    "Thẻ nhập mới: Thương thảo từ ngày / đến ngày, địa điểm, loại hợp đồng, dòng căn cứ; vẫn có thể chọn “Dùng mẫu cũ”"
+   ]
+  },
   {
    "version": "V22.527",
    "date": "2026-12-19",
@@ -234,13 +242,6 @@
    "date": "2026-12-18",
    "notes": [
     "Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."
-   ]
-  },
-  {
-   "version": "V22.498",
-   "date": "2026-12-18",
-   "notes": [
-    "Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."
    ]
   }
  ]
