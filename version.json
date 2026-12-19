@@ -1,12 +1,21 @@
 {
- "version": "V22.523",
+ "version": "V22.524",
  "date": "2026-12-19",
  "notes": [
-  "Biên bản xét chọn: thêm bảng “📊 Phân tích giá chào” – xếp hạng giá từ thấp đến cao, chênh lệch so với giá thấp nhất (đồng, %), so với giá gói thầu, cảnh báo (thiếu giá, vượt giá gói, ngày báo giá trước thư mời, trùng đơn vị, chưa lưu file) và dòng đề xuất đơn vị chọn",
-  "Mặc định đề xuất đơn vị giá chào thấp nhất (hồ sơ giá thành tự đặt làm nhà thầu của gói); chọn tay đơn vị khác thì có cảnh báo và nút “Chọn đơn vị giá thấp nhất”",
-  "Quét báo giá đọc thêm giá theo từng hạng mục (HẠNG MỤC / Tổng cộng / Làm tròn) và % VAT; bảng so sánh trong biên bản chia theo hạng mục khi các báo giá cùng cấu trúc"
+  "Mỗi báo giá ở Biên bản xét chọn có thêm mục “📄 Nội dung báo giá theo hạng mục”: từng hạng mục với giá trước thuế, thuế VAT, giá sau thuế và dòng tổng cộng; nhập trước thuế tự tính thuế và sau thuế, nhập sau thuế tự tách trước thuế và thuế; ô % VAT riêng từng báo giá",
+  "Giá chào gồm VAT của báo giá tự lấy bằng tổng giá sau thuế các hạng mục; quét file tự lọc trước thuế / thuế / sau thuế theo hạng mục (hoặc của cả báo giá) và % VAT",
+  "Bảng so sánh trong biên bản thêm dòng Cộng giá trước thuế, Thuế GTGT (%) và Tổng cộng (sau thuế)"
  ],
  "history": [
+  {
+   "version": "V22.524",
+   "date": "2026-12-19",
+   "notes": [
+    "Mỗi báo giá ở Biên bản xét chọn có thêm mục “📄 Nội dung báo giá theo hạng mục”: từng hạng mục với giá trước thuế, thuế VAT, giá sau thuế và dòng tổng cộng; nhập trước thuế tự tính thuế và sau thuế, nhập sau thuế tự tách trước thuế và thuế; ô % VAT riêng từng báo giá",
+    "Giá chào gồm VAT của báo giá tự lấy bằng tổng giá sau thuế các hạng mục; quét file tự lọc trước thuế / thuế / sau thuế theo hạng mục (hoặc của cả báo giá) và % VAT",
+    "Bảng so sánh trong biên bản thêm dòng Cộng giá trước thuế, Thuế GTGT (%) và Tổng cộng (sau thuế)"
+   ]
+  },
   {
    "version": "V22.523",
    "date": "2026-12-19",
@@ -231,14 +240,6 @@
    "date": "2026-12-18",
    "notes": [
     "Hồ sơ giá thành: căn cứ bổ sung của hồ sơ (Thư viện PL – văn bản tự thêm như QĐ 858 phê duyệt kế hoạch mua sắm, đã chọn dùng cho từng loại văn bản) nay được đưa vào đúng các văn bản đã chọn: Biên bản kiểm tra, Tờ trình / Quyết định dự toán, thư mời, biên bản thương thảo, TTr / QĐ kết quả, hợp đồng…; không lặp nếu văn bản đó đã có căn cứ cùng số hiệu."
-   ]
-  },
-  {
-   "version": "V22.494",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).",
-    "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."
    ]
   }
  ]
