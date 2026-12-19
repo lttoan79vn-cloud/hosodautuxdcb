@@ -1,12 +1,17 @@
 {
- "version": "V22.525",
+ "version": "V22.526",
  "date": "2026-12-19",
  "notes": [
-  "Quét báo giá ở Biên bản xét chọn (hồ sơ giá thành): lọc từng dòng công việc (khối lượng, đơn giá, thành tiền) và điền đơn giá vào “Giá chào của nhà thầu” – ghép theo tên công tác và khối lượng; đơn giá đã gồm VAT tự quy về giá chưa VAT",
-  "Giá chào của đơn vị ưu tiên tổng giá trong file báo giá (không bị thay bằng giá tính lại từ bảng đơn giá); giá hợp đồng, thương thảo, kết quả lấy theo đơn giá đã điền",
-  "Bảng “Thông tin quét từ … file báo giá”: mở rộng cột Giá chào gồm VAT để xem đủ số"
+  "Biên bản xét chọn (hồ sơ giá thành): nút “+ Thêm báo giá” hoạt động – thêm ô báo giá mới (dùng ô Đơn vị báo giá còn trống hoặc thêm mới), giữ lại để nhập tay hoặc tải file"
  ],
  "history": [
+  {
+   "version": "V22.526",
+   "date": "2026-12-19",
+   "notes": [
+    "Biên bản xét chọn (hồ sơ giá thành): nút “+ Thêm báo giá” hoạt động – thêm ô báo giá mới (dùng ô Đơn vị báo giá còn trống hoặc thêm mới), giữ lại để nhập tay hoặc tải file"
+   ]
+  },
   {
    "version": "V22.525",
    "date": "2026-12-19",
@@ -234,14 +239,6 @@
    "date": "2026-12-18",
    "notes": [
     "Rà soát căn cứ toàn bộ hồ sơ (mọi loại văn bản, xem trước – in – xuất Word): bỏ dòng căn cứ chưa có số hiệu như “Căn cứ Nghị định của Chính phủ;” dù đến từ Thư viện PL, căn cứ bổ sung hay ô căn cứ định mức; hồ sơ giá thành bỏ thêm căn cứ quản lý đầu tư xây dựng (QĐ 501, QĐ 535…) ở mọi nguồn."
-   ]
-  },
-  {
-   "version": "V22.496",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành – căn cứ: QĐ phê duyệt kế hoạch mua sắm năm (VD QĐ 858/QĐ-CSPH, lấy ở Căn cứ dùng chung hoặc Thư viện PL) tự đưa vào mọi văn bản có phần căn cứ; bỏ các căn cứ của quản lý đầu tư xây dựng (QĐ 501 kế hoạch tổng hợp, QĐ 535 / Quy chế quản lý đầu tư xây dựng…).",
-    "Bỏ dòng căn cứ chưa có số hiệu (VD “Căn cứ Nghị định của Chính phủ”) ở mọi văn bản."
    ]
   }
  ]
