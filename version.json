@@ -1,10 +1,21 @@
 {
- "version": "V22.530",
+ "version": "V22.531",
  "date": "2026-12-19",
  "notes": [
-  "Thư mời thương thảo: thêm dòng “Trân trọng./.” khóa văn bản sau dòng Địa điểm"
+  "Quét báo giá → bảng giá chào của nhà thầu: ghép đơn giá theo đúng từng hạng mục và thứ tự dòng (không ghép nhầm công việc trùng tên ở hạng mục khác); xóa đơn giá cũ của đơn vị trước khi điền lại",
+  "Giá trị hợp đồng (BB thương thảo, tờ trình, quyết định, hợp đồng): lệch nhỏ do quy đơn giá gồm VAT → thêm dòng “Làm tròn” bằng đúng giá chào của đơn vị được chọn",
+  "Cảnh báo ở BB thương thảo và bảng phân tích giá chào khi giá trị hợp đồng lệch giá chào của đơn vị được chọn: bảng so sánh theo từng hạng mục và số dòng chưa có đơn giá"
  ],
  "history": [
+  {
+   "version": "V22.531",
+   "date": "2026-12-19",
+   "notes": [
+    "Quét báo giá → bảng giá chào của nhà thầu: ghép đơn giá theo đúng từng hạng mục và thứ tự dòng (không ghép nhầm công việc trùng tên ở hạng mục khác); xóa đơn giá cũ của đơn vị trước khi điền lại",
+    "Giá trị hợp đồng (BB thương thảo, tờ trình, quyết định, hợp đồng): lệch nhỏ do quy đơn giá gồm VAT → thêm dòng “Làm tròn” bằng đúng giá chào của đơn vị được chọn",
+    "Cảnh báo ở BB thương thảo và bảng phân tích giá chào khi giá trị hợp đồng lệch giá chào của đơn vị được chọn: bảng so sánh theo từng hạng mục và số dòng chưa có đơn giá"
+   ]
+  },
   {
    "version": "V22.530",
    "date": "2026-12-19",
@@ -235,13 +246,6 @@
    "date": "2026-12-18",
    "notes": [
     "Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."
-   ]
-  },
-  {
-   "version": "V22.501",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."
    ]
   }
  ]
