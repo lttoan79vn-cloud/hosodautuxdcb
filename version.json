@@ -1,10 +1,19 @@
 {
- "version": "V22.535",
+ "version": "V22.536",
  "date": "2026-12-19",
  "notes": [
-  "Biên bản xét chọn: hàng tiêu đề mỗi báo giá (Báo giá N, Chọn, Thấp nhất, Tải file / Tải lại, ✓ File ×, 🗑 xóa) gọn lại, nằm trên cùng 1 hàng"
+  "Sửa lệch giá trị hợp đồng so với giá chào của đơn vị được chọn: nguyên nhân là danh mục / khối lượng dự toán khác bảng đơn nhận thầu của nhà thầu (dòng nhà thầu có mà dự toán không có, khối lượng khác) → giá trị hợp đồng, bảng khối lượng – đơn giá (BB thương thảo, tờ trình, quyết định, hợp đồng) nay lấy theo đúng bảng đơn nhận thầu / báo giá đã quét của đơn vị được chọn",
+  "Quét báo giá: tách đúng cột ĐVT; khối lượng đọc lệch tự sửa theo thành tiền ÷ đơn giá; có ô chọn quay lại cách tính theo danh mục dự toán × đơn giá"
  ],
  "history": [
+  {
+   "version": "V22.536",
+   "date": "2026-12-19",
+   "notes": [
+    "Sửa lệch giá trị hợp đồng so với giá chào của đơn vị được chọn: nguyên nhân là danh mục / khối lượng dự toán khác bảng đơn nhận thầu của nhà thầu (dòng nhà thầu có mà dự toán không có, khối lượng khác) → giá trị hợp đồng, bảng khối lượng – đơn giá (BB thương thảo, tờ trình, quyết định, hợp đồng) nay lấy theo đúng bảng đơn nhận thầu / báo giá đã quét của đơn vị được chọn",
+    "Quét báo giá: tách đúng cột ĐVT; khối lượng đọc lệch tự sửa theo thành tiền ÷ đơn giá; có ô chọn quay lại cách tính theo danh mục dự toán × đơn giá"
+   ]
+  },
   {
    "version": "V22.535",
    "date": "2026-12-19",
@@ -234,15 +243,6 @@
    "notes": [
     "Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.",
     "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."
-   ]
-  },
-  {
-   "version": "V22.506",
-   "date": "2026-12-18",
-   "notes": [
-    "Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.",
-    "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.",
-    "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."
    ]
   }
  ]
