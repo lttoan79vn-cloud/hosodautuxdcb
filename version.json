@@ -1,12 +1,21 @@
 {
- "version": "V22.520",
+ "version": "V22.521",
  "date": "2026-12-19",
  "notes": [
-  "Hồ sơ giá thành – Biên bản xét chọn: sửa lỗi “Không lưu được file: Cannot set properties of undefined (setting 'file')” khi tải file báo giá lúc mục Đơn vị báo giá còn trống (ô Báo giá 1 chỉ là ô hiển thị) – nay tự tạo báo giá và lưu file.",
-  "Báo giá ở Biên bản xét chọn đồng bộ 2 chiều với “Đơn vị báo giá” của hồ sơ giá thành: tải file / sửa tay tên, địa chỉ, MST, số – ngày báo giá, giá chào ngay tại biên bản → ghi về Đơn vị báo giá (dùng chung cho Dự toán theo báo giá, Thư mời, Hợp đồng…), không còn bị dựng lại đè mất; ô Đơn vị báo giá còn trống được dùng trước.",
-  "Sửa lỗi 3 ô Đơn vị báo giá dùng chung 1 bản ghi (sửa 1 đơn vị đổi cả 3) khi danh sách được bù lại."
+  "Biên bản xét chọn (hồ sơ giá thành): sửa lỗi quét báo giá gán sai đơn vị (tất cả hiện “Đơn vị báo giá 6”), không còn tự đặt tên tạm cho đơn vị chưa đọc được tên",
+  "Nút × xóa báo giá xóa hẳn đơn vị đó trong “Đơn vị báo giá”, không bị dựng lại; tự dọn dữ liệu báo giá bị trùng đã lưu trước đó",
+  "Quét lại cùng file hoặc cùng đơn vị thì cập nhật báo giá đó, không thêm báo giá mới mỗi lần quét; thông tin sửa trong bảng quét được ghi đúng báo giá theo file"
  ],
  "history": [
+  {
+   "version": "V22.521",
+   "date": "2026-12-19",
+   "notes": [
+    "Biên bản xét chọn (hồ sơ giá thành): sửa lỗi quét báo giá gán sai đơn vị (tất cả hiện “Đơn vị báo giá 6”), không còn tự đặt tên tạm cho đơn vị chưa đọc được tên",
+    "Nút × xóa báo giá xóa hẳn đơn vị đó trong “Đơn vị báo giá”, không bị dựng lại; tự dọn dữ liệu báo giá bị trùng đã lưu trước đó",
+    "Quét lại cùng file hoặc cùng đơn vị thì cập nhật báo giá đó, không thêm báo giá mới mỗi lần quét; thông tin sửa trong bảng quét được ghi đúng báo giá theo file"
+   ]
+  },
   {
    "version": "V22.520",
    "date": "2026-12-19",
@@ -226,13 +235,6 @@
    "date": "2026-12-16",
    "notes": [
     "Hồ sơ giá thành – Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu: “Chi tiết giá trúng thầu” lấy theo bảng giá chi tiết của biên bản thương thảo (có phụ lục bảng giá đính kèm biên bản thương thảo → in thành Phụ lục kèm theo tờ trình / quyết định; không có → bảng giá chào của nhà thầu được chọn kèm dòng hạng mục, bằng chữ)."
-   ]
-  },
-  {
-   "version": "V22.491",
-   "date": "2026-12-16",
-   "notes": [
-    "Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."
    ]
   }
  ]
