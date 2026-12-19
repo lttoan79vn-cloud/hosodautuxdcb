@@ -1300,8 +1300,15 @@ function valLabel(p) { return p.info.loaiPD !== 'DT' ? 'Tổng mức đầu tư'
 /* Tất cả bước văn bản áp dụng cho dự án (theo hình thức LCNT từng gói) */
 function applicableDocs(p) {
   const out = ['BBKT', 'BC_KTKT', 'BC_TT', 'BC_TDCM', 'TTR_DT', 'BC_TD', 'NQ_HDQT', 'QD_DT', 'TTR_KH', 'QD_KH', 'TTR_TCG', 'QD_TCG'];
-  goisByProc(p).forEach(gr => gr.gois.forEach(g => goiDocTypes(g).forEach(t => out.push(docKey(t, g.id)))));
+  goisByProc(p).forEach(gr => gr.gois.forEach(g => phrPostHD(p, goiDocTypes(g)).forEach(t => out.push(docKey(t, g.id)))));
   return out.filter(k => !isSkipped(p, k));
+}
+/* V22.512: các bước sau Hợp đồng – Biên bản nghiệm thu hoàn thành & bàn giao, Bảng giá trị KL hoàn thành, Thanh lý hợp đồng
+   (Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB; mẫu HĐ 478/2026/HĐ-CSPH – BB 244/BB-CSPH – TLHĐ 1969) */
+function phrPostHD(p, types) {
+  const L = (p && p.loaiHS) || 'XDCB'; if ((L !== 'XDCB' && L !== 'GT_XDCB') || !types.includes('HD')) return types;
+  const t = types.filter(x => x !== 'BB_NT' && x !== 'KL_HT' && x !== 'TL_HD'), i = t.indexOf('HD');
+  t.splice(i + 1, 0, 'BB_NT', 'KL_HT', 'TL_HD'); return t;
 }
 function goisByProc(p) {
   return PROC_ORDER.map(h => ({ h, gois: p.goiThau.filter(g => (PROC[g.hinhThuc] ? g.hinhThuc : 'CDT_RG') === h) })).filter(x => x.gois.length);
@@ -1386,6 +1393,8 @@ function kyHieuOf(p, cfg, key) {
   const { type } = splitKey(key);
   if (DOCS[type] && (DOCS[type].mile || DOCS[type].noNum || DOCS[type].up)) return '';
   if (type === 'BBKT' || type === 'BB_HT' || type === 'BB_XC') return cfg.kyHieu.BB;
+  if (type === 'BB_NT') return cfg.kyHieu.BB_NT || 'BB-CSPH';   // V22.512: BB nghiệm thu hoàn thành (mẫu 244/BB-CSPH)
+  if (type === 'TL_HD') return cfg.kyHieu.TLHD || 'TLHĐ-CSPH';   // V22.512: Thanh lý hợp đồng (mẫu 1969/TLHĐ-CSPH)
   if (type === 'TTR_DT' && authorityOf(p, cfg, key) === 'TGD') return cfg.kyHieu.TTR_CTY || 'TTr-CSPH';
   if (type === 'TTR_KQ' && kqKieu(p, getGoi(p, splitKey(key).gid)) === 'TCG') return cfg.kyHieu.TTR_TCG || 'TTr-TCG';
   if (type.startsWith('TTR_')) return cfg.kyHieu.TTR;
@@ -3737,7 +3746,7 @@ function renderNav() {
     gr.gois.forEach(g => {
       const i = p.goiThau.indexOf(g);
       h += `<div class="nav-sub">Gói ${i + 1}: ${esc(g.ten.slice(0, 40))}</div>`;
-      goiDocTypes(g).forEach((t, k) => h += item(docKey(t, g.id), `${k + 1}. ${docName(p, docKey(t, g.id))}`));
+      phrPostHD(p, goiDocTypes(g)).forEach((t, k) => h += item(docKey(t, g.id), `${k + 1}. ${docName(p, docKey(t, g.id))}`));
     });
   });
   h += tail;
@@ -3834,7 +3843,7 @@ const MILE_NOTE = {
 };
 function mileHTML(p, key) {
   const { type, gid } = splitKey(key); const g = getGoi(p, gid); const m = docMeta(p, key);
-  const pr = PROC[g.hinhThuc] || PROC.CDT_RG; const steps = goiDocTypes(g);
+  const pr = PROC[g.hinhThuc] || PROC.CDT_RG; const steps = phrPostHD(p, goiDocTypes(g));
   return `<h2 style="color:#0b4f8a;margin-top:0">${esc(docName(p, key))}</h2><p>${esc(MILE_NOTE[type] || '')}</p>
     <p><b>Gói thầu:</b> ${esc(g.ten)} · <b>Hình thức:</b> ${esc(pr.nhom)}<br><b>Căn cứ quy trình:</b> ${esc(pr.cc)}</p>
     <p><b>Trạng thái:</b> ${isIssued(p, key) ? `<span class="pill ok">Đã thực hiện ${ngaySo(m.ngay)}</span>` : '<span class="pill gray">Chưa thực hiện</span>'}${m.so ? ' · Số: <b>' + esc(m.so) + '</b>' : ''}</p>
@@ -9423,7 +9432,7 @@ async function phrEslOpen(force) {
      (lưu hồ sơ đang mở trước rồi tải lại). Dữ liệu (trình duyệt / thư mục / Drive) giữ nguyên.
    - Mở từ tệp HTML trên máy: báo có bản mới, tải tệp mới về để lưu đè tệp cũ.
    - Sau khi cập nhật: hiện "Có gì mới". */
-const PHR_VERSION = 'V22.511', PHR_VERSION_DATE = '2026-12-19', PHR_VERSION_HIST = [{"version": "V22.511", "date": "2026-12-19", "notes": ["Thành phần tham gia “- Ông (Bà): Họ tên ⇥ Chức vụ: …” (Biên bản kiểm tra, BB thương thảo, BB nghiệm thu, Tổ chuyên gia…): khi chức vụ dài không vừa 1 dòng, chương trình tự dời cột tên sát lề trái và đặt lại cột Chức vụ theo độ dài thực tế để mỗi dòng chức vụ nằm trọn trên 1 hàng, các cột vẫn thẳng hàng; áp dụng cả xem trước, in/PDF và Word.", "Điện thoại / máy tính bảng: tỷ lệ phóng to khung xem trước lưu riêng với máy tính (trước đây chỉnh 70% trên máy tính làm điện thoại tràn trang, mất chữ bên phải); sang bước khác tự về Vừa khung."]}, {"version": "V22.510", "date": "2026-12-18", "notes": ["Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."]}, {"version": "V22.509", "date": "2026-12-18", "notes": ["Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."]}, {"version": "V22.508", "date": "2026-12-18", "notes": ["Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.", "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."]}, {"version": "V22.507", "date": "2026-12-18", "notes": ["Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.", "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."]}, {"version": "V22.506", "date": "2026-12-18", "notes": ["Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.", "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.", "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."]}, {"version": "V22.505", "date": "2026-12-18", "notes": ["Tăng tốc tải chương trình: Nhật ký công trình và Điều hành sản xuất tách thành tệp riêng, chỉ tải khi mở mục; lịch sử phiên bản rút gọn – trang chính nhẹ hơn khoảng 1/3 (6,3 MB → 4,3 MB), tệp kiểm tra cập nhật mỗi 30 phút giảm từ 300 KB còn 17 KB.", "Tăng tốc đồng bộ với máy chủ (cần thêm tệp PHR_TangToc.gs vào Apps Script): hồ sơ, danh mục, kế hoạch, tệp nén gzip trước khi gửi; phản hồi lớn nhận ở dạng nén; danh mục dùng chung chỉ tải lại khi có thay đổi (trước đây tải lại toàn bộ mỗi 3 phút).", "Lưu hồ sơ / tệp lớn: chờ máy chủ tới 2 phút thay vì hủy sau 30 giây rồi gửi lặp (tránh gửi trùng, xung đột phiên bản khi mạng chậm)."]}, {"version": "V22.504", "date": "2026-12-18", "notes": ["Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).", "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."]}, {"version": "V22.503", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).", "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."]}, {"version": "V22.502", "date": "2026-12-18", "notes": ["Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."]}, {"version": "V22.501", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."]}, {"version": "V22.500", "date": "2026-12-18", "notes": ["Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."]}, {"version": "V22.499", "date": "2026-12-18", "notes": ["Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."]}, {"version": "V22.498", "date": "2026-12-18", "notes": ["Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."]}, {"version": "V22.497", "date": "2026-12-18", "notes": ["Rà soát căn cứ toàn bộ hồ sơ (mọi loại văn bản, xem trước – in – xuất Word): bỏ dòng căn cứ chưa có số hiệu như “Căn cứ Nghị định của Chính phủ;” dù đến từ Thư viện PL, căn cứ bổ sung hay ô căn cứ định mức; hồ sơ giá thành bỏ thêm căn cứ quản lý đầu tư xây dựng (QĐ 501, QĐ 535…) ở mọi nguồn."]}, {"version": "V22.496", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ: QĐ phê duyệt kế hoạch mua sắm năm (VD QĐ 858/QĐ-CSPH, lấy ở Căn cứ dùng chung hoặc Thư viện PL) tự đưa vào mọi văn bản có phần căn cứ; bỏ các căn cứ của quản lý đầu tư xây dựng (QĐ 501 kế hoạch tổng hợp, QĐ 535 / Quy chế quản lý đầu tư xây dựng…).", "Bỏ dòng căn cứ chưa có số hiệu (VD “Căn cứ Nghị định của Chính phủ”) ở mọi văn bản."]}, {"version": "V22.495", "date": "2026-12-18", "notes": ["Hồ sơ giá thành: căn cứ bổ sung của hồ sơ (Thư viện PL – văn bản tự thêm như QĐ 858 phê duyệt kế hoạch mua sắm, đã chọn dùng cho từng loại văn bản) nay được đưa vào đúng các văn bản đã chọn: Biên bản kiểm tra, Tờ trình / Quyết định dự toán, thư mời, biên bản thương thảo, TTr / QĐ kết quả, hợp đồng…; không lặp nếu văn bản đó đã có căn cứ cùng số hiệu."]}, {"version": "V22.494", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).", "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."]}, {"version": "V22.493", "date": "2026-12-18", "notes": ["Bấm “[Chưa nhập: Thành phần đoàn kiểm tra]” trên Biên bản kiểm tra: chuyển đúng bảng Thành phần đoàn kiểm tra của bước Biên bản kiểm tra hiện trạng (trước đây nhảy nhầm sang ô “Thành phần” của Thư mời thương thảo)."]}, {"version": "V22.492", "date": "2026-12-16", "notes": ["Hồ sơ giá thành – Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu: “Chi tiết giá trúng thầu” lấy theo bảng giá chi tiết của biên bản thương thảo (có phụ lục bảng giá đính kèm biên bản thương thảo → in thành Phụ lục kèm theo tờ trình / quyết định; không có → bảng giá chào của nhà thầu được chọn kèm dòng hạng mục, bằng chữ)."]}, {"version": "V22.491", "date": "2026-12-16", "notes": ["Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."]}, {"version": "V22.490", "date": "2026-12-16", "notes": ["Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.", "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."]}, {"version": "V22.489", "date": "2026-12-16", "notes": ["Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.", "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."]}, {"version": "V22.488", "date": "2026-12-16", "notes": ["Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.", "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."]}, {"version": "V22.487", "date": "2026-12-16", "notes": ["Phụ lục 01 dự thảo hợp đồng / hợp đồng: luôn tự cập nhật theo Bảng khối lượng dự thầu nạp ở bước dự toán (tên công tác, đơn vị, khối lượng; đơn giá theo giá chào nhà thầu được chọn) – bảng cũ lấy từ vật tư chủ yếu được thay; chỉ giữ nguyên khi bạn sửa tay / tải file riêng (bấm “↺ Lấy lại từ dự toán” để tự cập nhật lại). Khung nhập ghi rõ trạng thái tự cập nhật."]}, {"version": "V22.486", "date": "2026-12-16", "notes": ["Chọn dữ liệu từ bảng dự toán: bảng xem trước tự nhận diện khoản mục con (1.1, 1.2…) và dòng “… sau thuế” – không cộng trùng, Cộng các khoản mục khớp Tổng cộng theo file.", "Mỗi sheet có thanh “Dùng sheet này cho”: 📊 Tờ trình, quyết định – Bảng tổng hợp dự toán, hoặc 📋 Bảng khối lượng mời thầu (mở hộp lọc khối lượng ngay với sheet đó); gợi ý sheet Dự thầu nếu có."]}, {"version": "V22.485", "date": "2026-12-16", "notes": ["Hồ sơ giá thành XDCB – mục Dự toán xây dựng (định mức): 2 chức năng lọc file Excel dự toán: 📊 Lọc bảng tổng hợp dự toán (khoản mục, tổng giá trị) và 📋 Lọc bảng khối lượng dự thầu (chọn sheet, dòng tiêu đề, cột tên công tác / ĐVT / khối lượng, bỏ chọn dòng không cần) → danh mục công việc cho phụ lục thư mời, dự thảo hợp đồng, hợp đồng.", "Lập dự toán bằng báo giá: thêm Bảng nhập báo giá dạng bảng (dòng = nội dung, cột = từng đơn vị báo giá) – đơn giá bình quân, thành tiền, tổng từng báo giá và tổng dự toán tự tính khi rời ô."]}, {"version": "V22.484", "date": "2026-12-16", "notes": ["Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."]}, {"version": "V22.483", "date": "2026-12-16", "notes": ["Phụ lục 01 hợp đồng: khối lượng tự lấy theo danh mục công việc của hồ sơ / sheet “Dự thầu” của file dự toán (kèm đơn giá nhà thầu được chọn nếu có); nút “↺ Lấy lại từ dự toán” cũng lấy theo sheet này.", "Biên bản thương thảo, hợp đồng (hồ sơ giá thành): chưa có giá chào của nhà thầu → bảng nội dung lấy theo Bảng tổng hợp dự toán được duyệt (giá trị, bằng chữ), ghi chú khối lượng chi tiết theo Phụ lục 01; có giá chào → bảng theo giá nhà thầu như cũ.", "Bỏ lỗi hai dấu chấm “..” sau tên công trình / hạng mục, địa điểm."]}, {"version": "V22.482", "date": "2026-12-16", "notes": ["Hồ sơ giá thành XDCB – nạp file Excel dự toán: tự tìm sheet “Dự thầu / Mời thầu / Bảng khối lượng” lấy tên công việc, ĐVT, khối lượng làm danh mục công việc (phụ lục thư mời, dự thảo hợp đồng, biên bản, văn bản sau); bỏ dòng nhóm, dòng tổng.", "Dự toán theo định mức: chưa có giá chào thì hiện “Danh mục khối lượng mời thầu” thay cho bảng giá chào trống; dự toán theo báo giá vẫn lấy giá bình quân.", "Thời gian thực hiện hợp đồng: một nguồn duy nhất (thời gian thực hiện gói thầu / thời gian thi công đã nhập) – tự điền ô còn trống, dùng thống nhất trong tờ trình, quyết định, HSMT, hợp đồng; bỏ lỗi hai dấu chấm “..” sau địa điểm."]}];
+const PHR_VERSION = 'V22.512', PHR_VERSION_DATE = '2026-12-19', PHR_VERSION_HIST = [{"version": "V22.512", "date": "2026-12-19", "notes": ["Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB – thêm 3 bước sau Hợp đồng theo bộ mẫu HĐ 478/2026/HĐ-CSPH: (1) Biên bản nghiệm thu hoàn thành và bàn giao đưa vào sử dụng (…/BB-CSPH, mẫu 244); (2) Bảng giá trị khối lượng công việc hoàn thành theo hợp đồng (chia theo hạng mục, tổng cộng – làm tròn từng hạng mục, tổng hợp chi phí: giá trị HĐ, chi phí xây dựng, VAT, tạm ứng, bảo hành 5%, thanh toán đợt này, bằng chữ); (3) Thanh lý hợp đồng (…/TLHĐ-CSPH, bảng chỉ tiêu quyết toán).", "Dữ liệu nhập 1 lần: nhà thầu, số – ngày, giá và phụ lục khối lượng lấy từ bước Hợp đồng; số – ngày biên bản nghiệm thu, bảng KL hoàn thành tự dẫn vào các văn bản sau; giá trị hoàn thành, phát sinh, tạm ứng, % bảo hành nhập ở bước Bảng giá trị KL hoàn thành dùng chung cho Thanh lý. Thành phần nghiệm thu mặc định: Lãnh đạo khối + các phòng ký; đơn vị sử dụng và người đại diện nhập ở bước Biên bản nghiệm thu. Hồ sơ giá thành thiết bị giữ mẫu nghiệm thu cũ."]}, {"version": "V22.511", "date": "2026-12-19", "notes": ["Thành phần tham gia “- Ông (Bà): Họ tên ⇥ Chức vụ: …” (Biên bản kiểm tra, BB thương thảo, BB nghiệm thu, Tổ chuyên gia…): khi chức vụ dài không vừa 1 dòng, chương trình tự dời cột tên sát lề trái và đặt lại cột Chức vụ theo độ dài thực tế để mỗi dòng chức vụ nằm trọn trên 1 hàng, các cột vẫn thẳng hàng; áp dụng cả xem trước, in/PDF và Word.", "Điện thoại / máy tính bảng: tỷ lệ phóng to khung xem trước lưu riêng với máy tính (trước đây chỉnh 70% trên máy tính làm điện thoại tràn trang, mất chữ bên phải); sang bước khác tự về Vừa khung."]}, {"version": "V22.510", "date": "2026-12-18", "notes": ["Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."]}, {"version": "V22.509", "date": "2026-12-18", "notes": ["Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."]}, {"version": "V22.508", "date": "2026-12-18", "notes": ["Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.", "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."]}, {"version": "V22.507", "date": "2026-12-18", "notes": ["Soạn hồ sơ – bước Văn bản căn cứ của đơn vị (và các chỗ xem tệp đính kèm, bản đã ký): file PDF / ảnh / Word đã có trên máy mở ngay, không tải lại từ máy chủ mỗi lần (trước đây mất khoảng 3 giây mỗi lần mở bước); chương trình tự kiểm tra bản mới trên máy chủ ở nền, tối đa 10 phút / lần.", "⏱ Đo tốc độ: tính đủ thời gian chờ của phần xem trước (tải tệp, dựng văn bản)."]}, {"version": "V22.506", "date": "2026-12-18", "notes": ["Soạn hồ sơ – chuyển bước nhanh hơn: kết quả kiểm tra hồ sơ (lỗi / cảnh báo của từng bước, dựng căn cứ mọi văn bản) được nhớ lại, chỉ tính lại khi hồ sơ hoặc danh mục thay đổi – trước đây chạy lại 2 lần mỗi lần bấm sang bước khác; rà soát căn cứ trùng nhớ từ khóa đã chuẩn hóa.", "Giảm việc ép trình duyệt dàn trang khi mở bước: các ô nội dung dài giãn chiều cao một lượt; thanh nhóm hồ sơ không vẽ lại khi không đổi; số cảnh báo lịch công tác và nút Trợ lý AI cập nhật sau khi vẽ xong.", "Thêm nút ⏱ Đo tốc độ trên thanh công cụ khung xem trước (cạnh Lịch sử): đo thời gian chuyển từng bước của hồ sơ đang mở, kích thước dữ liệu, thời gian phản hồi máy chủ – sao chép kết quả gửi người phát triển."]}, {"version": "V22.505", "date": "2026-12-18", "notes": ["Tăng tốc tải chương trình: Nhật ký công trình và Điều hành sản xuất tách thành tệp riêng, chỉ tải khi mở mục; lịch sử phiên bản rút gọn – trang chính nhẹ hơn khoảng 1/3 (6,3 MB → 4,3 MB), tệp kiểm tra cập nhật mỗi 30 phút giảm từ 300 KB còn 17 KB.", "Tăng tốc đồng bộ với máy chủ (cần thêm tệp PHR_TangToc.gs vào Apps Script): hồ sơ, danh mục, kế hoạch, tệp nén gzip trước khi gửi; phản hồi lớn nhận ở dạng nén; danh mục dùng chung chỉ tải lại khi có thay đổi (trước đây tải lại toàn bộ mỗi 3 phút).", "Lưu hồ sơ / tệp lớn: chờ máy chủ tới 2 phút thay vì hủy sau 30 giây rồi gửi lặp (tránh gửi trùng, xung đột phiên bản khi mạng chậm)."]}, {"version": "V22.504", "date": "2026-12-18", "notes": ["Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).", "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."]}, {"version": "V22.503", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).", "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."]}, {"version": "V22.502", "date": "2026-12-18", "notes": ["Danh sách hồ sơ (ô chọn hồ sơ ở khung trái): hiện đầy đủ tên hạng mục / công trình, không còn cắt ở 48 ký tự; rê chuột lên ô chọn để xem tên đầy đủ."]}, {"version": "V22.501", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ văn bản nội bộ đồng bộ theo Biên bản kiểm tra: tờ trình / giấy đề nghị của các đội trong Tờ trình, Quyết định dự toán – KHLCNT… ghi đúng như phần căn cứ của biên bản (đủ đơn vị, ngày, trích yếu; không còn “số …… của ……”); văn bản sau luôn căn cứ Biên bản kiểm tra hiện trạng (kể cả khi chưa có số, ngày)."]}, {"version": "V22.500", "date": "2026-12-18", "notes": ["Biên bản kiểm tra (hồ sơ giá thành) – phần ký “Đại diện các đơn vị tham gia kiểm tra” lập đúng theo thành phần tham gia: mỗi người 1 ô, chức danh là đơn vị trong chức vụ (P.TCKT, P.KHVT, P.PT&QLKCN, ĐỘI SX NHÀ NAI…); lãnh đạo phê duyệt (Phó Tổng Giám đốc) ký ở khối KT. Tổng Giám đốc, không lặp ở hàng đơn vị; bỏ ô gộp “Các ĐSX …”."]}, {"version": "V22.499", "date": "2026-12-18", "notes": ["Biên bản kiểm tra – phần ký: bỏ ô ký trùng (cùng đơn vị như “P.TCKT” / “P. TCKT” hoặc cùng người ký); có ô ký riêng từng đội thì bỏ ô gộp “Các ĐSX …”; tên đơn vị lấy đúng phần cuối chức vụ (“Đội phó Đội SX Nhà Nai” → ĐỘI SX NHÀ NAI); tên người ký trong cùng hàng luôn thẳng hàng (cân dòng chức danh)."]}, {"version": "V22.498", "date": "2026-12-18", "notes": ["Biên bản kiểm tra – phần ký “Đại diện các đơn vị tham gia kiểm tra”: mỗi đơn vị 1 ô ký riêng (các phòng + từng đội / nhà máy có tờ trình hoặc ghi trong chức vụ người đại diện); tối đa 4 ô một hàng, nhiều hơn thì chia hàng đều – hàng trên nhiều hơn hàng dưới (5 → 3 + 2, 6 → 3 + 3, 7 → 4 + 3); áp dụng xem trước, in và Word."]}, {"version": "V22.497", "date": "2026-12-18", "notes": ["Rà soát căn cứ toàn bộ hồ sơ (mọi loại văn bản, xem trước – in – xuất Word): bỏ dòng căn cứ chưa có số hiệu như “Căn cứ Nghị định của Chính phủ;” dù đến từ Thư viện PL, căn cứ bổ sung hay ô căn cứ định mức; hồ sơ giá thành bỏ thêm căn cứ quản lý đầu tư xây dựng (QĐ 501, QĐ 535…) ở mọi nguồn."]}, {"version": "V22.496", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ: QĐ phê duyệt kế hoạch mua sắm năm (VD QĐ 858/QĐ-CSPH, lấy ở Căn cứ dùng chung hoặc Thư viện PL) tự đưa vào mọi văn bản có phần căn cứ; bỏ các căn cứ của quản lý đầu tư xây dựng (QĐ 501 kế hoạch tổng hợp, QĐ 535 / Quy chế quản lý đầu tư xây dựng…).", "Bỏ dòng căn cứ chưa có số hiệu (VD “Căn cứ Nghị định của Chính phủ”) ở mọi văn bản."]}, {"version": "V22.495", "date": "2026-12-18", "notes": ["Hồ sơ giá thành: căn cứ bổ sung của hồ sơ (Thư viện PL – văn bản tự thêm như QĐ 858 phê duyệt kế hoạch mua sắm, đã chọn dùng cho từng loại văn bản) nay được đưa vào đúng các văn bản đã chọn: Biên bản kiểm tra, Tờ trình / Quyết định dự toán, thư mời, biên bản thương thảo, TTr / QĐ kết quả, hợp đồng…; không lặp nếu văn bản đó đã có căn cứ cùng số hiệu."]}, {"version": "V22.494", "date": "2026-12-18", "notes": ["Hồ sơ giá thành – căn cứ pháp lý: Luật Đấu thầu số 22/2023/QH15 được sửa đổi, bổ sung bởi Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025/QH15; Nghị định 214/2025/NĐ-CP được sửa đổi, bổ sung bởi NĐ 165/2026, 170/2026, 349/2026/NĐ-CP. Hồ sơ đang để căn cứ theo mẫu cũ tự cập nhật (nội dung đã tự sửa giữ nguyên).", "Hợp đồng thi công xây dựng (hồ sơ giá thành XDCB) căn cứ Luật Xây dựng 135/2025/QH15 thay cho Luật Thương mại; thêm ô Luật Xây dựng ở Căn cứ dùng chung. Dự thảo hợp đồng thi công: sửa ngày Luật 57/2024/QH15 và bổ sung các luật sửa đổi."]}, {"version": "V22.493", "date": "2026-12-18", "notes": ["Bấm “[Chưa nhập: Thành phần đoàn kiểm tra]” trên Biên bản kiểm tra: chuyển đúng bảng Thành phần đoàn kiểm tra của bước Biên bản kiểm tra hiện trạng (trước đây nhảy nhầm sang ô “Thành phần” của Thư mời thương thảo)."]}, {"version": "V22.492", "date": "2026-12-16", "notes": ["Hồ sơ giá thành – Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu: “Chi tiết giá trúng thầu” lấy theo bảng giá chi tiết của biên bản thương thảo (có phụ lục bảng giá đính kèm biên bản thương thảo → in thành Phụ lục kèm theo tờ trình / quyết định; không có → bảng giá chào của nhà thầu được chọn kèm dòng hạng mục, bằng chữ)."]}, {"version": "V22.491", "date": "2026-12-16", "notes": ["Thời gian thi công / thực hiện – nhập 1 lần, dùng chung mọi văn bản: hồ sơ 1 gói thầu đồng bộ “Thời gian thực hiện” (thông tin chung) với thời gian thực hiện gói thầu (thư mời báo giá, biên bản xét chọn, dự thảo HĐ, hợp đồng, tiến độ…); ô còn trống tự lấy theo ô đã nhập. Hồ sơ giá thành: thời gian thi công = thời gian thực hiện gói thầu (KHLCNT)."]}, {"version": "V22.490", "date": "2026-12-16", "notes": ["Tải file dự toán: khi xem sheet Bảng khối lượng dự thầu (②), ô tích và bảng xem trước chuyển sang bảng khối lượng – tự tích dòng “HẠNG MỤC: …” cùng các công tác; tích/bỏ dòng hạng mục = chọn/bỏ cả nhóm; xem trước có dòng hạng mục, số công tác, số hạng mục. Bảng tổng hợp ① vẫn giữ theo sheet THDT đã chọn.", "Khối lượng giữ 4 số lẻ (VD 0,2198 tấn)."]}, {"version": "V22.489", "date": "2026-12-16", "notes": ["Tải file dự toán: Phụ lục dự toán ① mặc định lấy sheet “THDT công trình”.", "Bảng khối lượng dự thầu: tự nhận dòng “HẠNG MỤC: …” (công trình nhiều hạng mục) và gắn tên hạng mục vào từng công tác; dòng “Cộng hạng mục” không làm dừng đọc. Hộp lọc hiện dòng hạng mục (tích/bỏ cả nhóm); phụ lục thư mời, biên bản thương thảo, dự thảo HĐ, hợp đồng in dòng “I. HẠNG MỤC: …” trước nhóm công tác."]}, {"version": "V22.488", "date": "2026-12-16", "notes": ["Dự toán xây dựng – 📂 Tải file dự toán: một hộp thoại chọn 2 phụ lục từ cùng file: ① Phụ lục dự toán (sheet THDT – tờ trình, quyết định phê duyệt dự toán) và ② Bảng khối lượng dự thầu (sheet Dự thầu – thư mời báo giá, thương thảo, dự thảo HĐ, hợp đồng); tab sheet gắn nhãn ①②, đổi sheet cho từng phụ lục, lọc chi tiết bảng khối lượng.", "Áp dụng vào hồ sơ: lưu cả 2 phụ lục vào dự toán của hồ sơ; khung Dự toán xây dựng hiện riêng từng phụ lục kèm văn bản sử dụng."]}, {"version": "V22.487", "date": "2026-12-16", "notes": ["Phụ lục 01 dự thảo hợp đồng / hợp đồng: luôn tự cập nhật theo Bảng khối lượng dự thầu nạp ở bước dự toán (tên công tác, đơn vị, khối lượng; đơn giá theo giá chào nhà thầu được chọn) – bảng cũ lấy từ vật tư chủ yếu được thay; chỉ giữ nguyên khi bạn sửa tay / tải file riêng (bấm “↺ Lấy lại từ dự toán” để tự cập nhật lại). Khung nhập ghi rõ trạng thái tự cập nhật."]}, {"version": "V22.486", "date": "2026-12-16", "notes": ["Chọn dữ liệu từ bảng dự toán: bảng xem trước tự nhận diện khoản mục con (1.1, 1.2…) và dòng “… sau thuế” – không cộng trùng, Cộng các khoản mục khớp Tổng cộng theo file.", "Mỗi sheet có thanh “Dùng sheet này cho”: 📊 Tờ trình, quyết định – Bảng tổng hợp dự toán, hoặc 📋 Bảng khối lượng mời thầu (mở hộp lọc khối lượng ngay với sheet đó); gợi ý sheet Dự thầu nếu có."]}, {"version": "V22.485", "date": "2026-12-16", "notes": ["Hồ sơ giá thành XDCB – mục Dự toán xây dựng (định mức): 2 chức năng lọc file Excel dự toán: 📊 Lọc bảng tổng hợp dự toán (khoản mục, tổng giá trị) và 📋 Lọc bảng khối lượng dự thầu (chọn sheet, dòng tiêu đề, cột tên công tác / ĐVT / khối lượng, bỏ chọn dòng không cần) → danh mục công việc cho phụ lục thư mời, dự thảo hợp đồng, hợp đồng.", "Lập dự toán bằng báo giá: thêm Bảng nhập báo giá dạng bảng (dòng = nội dung, cột = từng đơn vị báo giá) – đơn giá bình quân, thành tiền, tổng từng báo giá và tổng dự toán tự tính khi rời ô."]}, {"version": "V22.484", "date": "2026-12-16", "notes": ["Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."]}, {"version": "V22.483", "date": "2026-12-16", "notes": ["Phụ lục 01 hợp đồng: khối lượng tự lấy theo danh mục công việc của hồ sơ / sheet “Dự thầu” của file dự toán (kèm đơn giá nhà thầu được chọn nếu có); nút “↺ Lấy lại từ dự toán” cũng lấy theo sheet này.", "Biên bản thương thảo, hợp đồng (hồ sơ giá thành): chưa có giá chào của nhà thầu → bảng nội dung lấy theo Bảng tổng hợp dự toán được duyệt (giá trị, bằng chữ), ghi chú khối lượng chi tiết theo Phụ lục 01; có giá chào → bảng theo giá nhà thầu như cũ.", "Bỏ lỗi hai dấu chấm “..” sau tên công trình / hạng mục, địa điểm."]}];
 const PHR_UPDATE_BASE_DEFAULT = 'https://lttoan79vn-cloud.github.io/hosodautuxdcb/';
 function phrUpdBase() { try { return localStorage.getItem('phr_update_base') || PHR_UPDATE_BASE_DEFAULT; } catch (_) { return PHR_UPDATE_BASE_DEFAULT; } }
 function phrVerNum(v) { return String(v || '').replace(/^V/i, '').split('.').map(n => parseInt(n, 10) || 0); }
@@ -12559,7 +12568,7 @@ html,body{max-width:100%}
   function gtSeq(p) {
     ensureGT(p); const nl = prjNL(p), g = p.gt;
     const out = ['TO_TRINH', ...(coBBKT(p) ? ['BBKT'] : []), ...(DM(p) ? [] : ['TM_BG']), 'DU_TOAN', 'TTR_DT', ...(nl ? [] : ['QD_DT', ...(cdtOnly(p) ? [] : ['TTR_TCG', 'QD_TCG'])])];
-    (g.gois || []).forEach(gs => { const go = (VIEW ? VIEW.sv.gt : p.goiThau).find(x => x.id === gs.id); if (go) goiDocTypes(Object.assign({}, go, { hinhThuc: htOf(gs), gtTB: true })).forEach(t => out.push(docKey(t, go.id))); });
+    (g.gois || []).forEach(gs => { const go = (VIEW ? VIEW.sv.gt : p.goiThau).find(x => x.id === gs.id); if (go) phrPostHD(p, goiDocTypes(Object.assign({}, go, { hinhThuc: htOf(gs), gtTB: true }))).forEach(t => out.push(docKey(t, go.id))); });
     return out;
   }
   window.phrGtSeq = gtSeq;
@@ -12620,6 +12629,7 @@ html,body{max-width:100%}
     const { type } = splitKey(key);
     if (DOCS[type] && (DOCS[type].mile || DOCS[type].noNum || DOCS[type].up)) return '';
     if (type === 'TTR_HS') return 'TTr-TCG';
+    if (type === 'BB_NT' && XD(p)) return cfg.kyHieu.BB_NT || 'BB-CSPH';
     if (type === 'BB_NT' || type === 'BB_HT' || type === 'BBKT' || type === 'BB_XC') return cfg.kyHieu.BB;
     if (type === 'YC_MS') return cfg.kyHieu.YC || ('YC-' + (cfg.phong.ma || 'PTQLKCN'));
     if (type === 'HD') return cfg.kyHieu.HD_MS || 'HĐ-CSPH';
@@ -22075,6 +22085,7 @@ document.addEventListener('change', e => {
     return L;
   }
   window.phrHdPlEditor = (step, g) => plEditor(step, g);
+  window.phrHdRows = (p, g, m) => (plKeep(m) ? m.pl : hdPlAuto(p, g, hdPhuLuc(p, m || {})));   // V22.512: phụ lục hợp đồng (KL, đơn giá) cho Bảng KL hoàn thành
   function hdThiCong(c, draft) {
     const p = c.p, g = c.goi, nt = g.nhaThau || {}, cy = c.cfg.congTy, m = c.meta, cfg = c.cfg;
     if (typeof syncNhaThauXC === 'function') try { syncNhaThauXC(g); } catch (_) { }
@@ -26628,6 +26639,214 @@ ${src}`;
 })();
 </script>
 
+<script id="phr-post-hd">
+/* ===================== V22.512 – SAU HỢP ĐỒNG: NGHIỆM THU – KHỐI LƯỢNG HOÀN THÀNH – THANH LÝ =====================
+   Mẫu theo bộ hồ sơ thực tế HĐ 478/2026/HĐ-CSPH (Sửa chữa các hạng mục ở Điểm 3 và Điểm 1 ĐSX Lai Uyên):
+   17. Biên bản 244/BB-CSPH nghiệm thu hoàn thành và bàn giao đưa vào sử dụng
+   18. Bảng giá trị khối lượng công việc hoàn thành theo hợp đồng (lần thanh toán: Quyết toán)
+   19. Thanh lý hợp đồng …/TLHĐ-CSPH
+   Áp dụng: Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB (Hồ sơ giá thành thiết bị giữ mẫu nghiệm thu cũ). */
+(function () {
+  if (typeof TEMPLATES === 'undefined') return;
+  DOCS.BB_NT = Object.assign(DOCS.BB_NT || {}, { ten: DOCS.BB_NT ? DOCS.BB_NT.ten : 'Biên bản nghiệm thu', lv: 'g' });
+  DOCS.KL_HT = { ten: 'Bảng giá trị KL hoàn thành', lv: 'g', noNum: true };
+  DOCS.TL_HD = { ten: 'Thanh lý hợp đồng', lv: 'g' };
+  const XDp = p => { const L = (p && p.loaiHS) || 'XDCB'; return L === 'XDCB' || L === 'GT_XDCB'; };
+  const isG = p => p && p.loaiHS === 'GT_XDCB' && !!p.gt;
+  const str = v => String(v == null ? '' : v).trim();
+  const lines = t => String(t || '').split('\n').map(str).filter(Boolean).map(l => { const [a, b] = l.split('|'); return { ten: str(a), chucVu: str(b) }; }).filter(x => x.ten || x.chucVu);
+  const up = t => str(t).toLocaleUpperCase('vi');
+  const dot = t => { t = str(t).replace(/[.;,\s]+$/, ''); return t; };
+  const ct = p => dot(p.info.congTrinh) || '……';
+  const cyOf = (p, cfg) => { const cy = Object.assign({}, cfg.congTy); if (isG(p) && p.gt.cty) ['diaChi', 'dienThoai', 'fax', 'taiKhoan', 'mst'].forEach(k => { if (str(p.gt.cty[k])) cy[k] = p.gt.cty[k]; }); return cy; };
+  const ns = cfg => cfg.nhanSu || [];
+  const ptgd = (cfg, s) => (s && s.vaiTro === 'PTGD' ? s : null) || ns(cfg).find(n => n.vaiTro === 'PTGD') || null;
+  const tgd = cfg => ns(cfg).find(n => n.vaiTro === 'TGD') || null;
+  const cvOf = (cfg, ten) => { const n = ns(cfg).find(x => x.ten === ten); return n ? n.chucVu || '' : ''; };
+  const phong = (p, cfg) => {
+    if (isG(p) && str(p.gt.kyPhong)) return lines(p.gt.kyPhong).map(x => ({ title: x.ten, name: x.chucVu }));
+    try { return (typeof khKyPhong === 'function' ? khKyPhong(p, cfg) : khKyPhongAuto(p, cfg)).filter(x => x.title); } catch (_) { return []; }
+  };
+  const k = (t, g) => docKey(t, g.id);
+  const M = (p, key) => (p.docs || {})[key] || {};
+  const ngayVN = iso => iso ? (typeof ngaySo === 'function' ? ngaySo(iso) : iso) : '……';
+  const hdRef = (p, cfg, g, cy) => { const kh = k('HD', g), nt = g.nhaThau || {};
+    return [R('Hợp đồng số: '), V(fullSo(p, cfg, kh), 'Số hợp đồng'), R(' ngày '), V(M(p, kh).ngay ? ngayVN(M(p, kh).ngay) : '', 'Ngày hợp đồng'), R(` giữa ${cy.tenDayDu} với `), V(nt.ten, 'Tên nhà thầu'), R(';')]; };
+  const ntRef = (p, cfg, g) => { const kb = k('BB_NT', g);
+    return [R('Biên bản nghiệm thu số: '), V(fullSo(p, cfg, kb), 'Số biên bản nghiệm thu'), R(', ngày '), V(M(p, kb).ngay ? ngayVN(M(p, kb).ngay) : '', 'Ngày nghiệm thu'), R(' về việc nghiệm thu hoàn thành và bàn giao công trình đưa vào sử dụng;')]; };
+  const person = (lab, x) => PRow([R(lab), V(x.ten, 'Họ tên')], [R('Chức vụ: '), V(x.chucVu, 'Chức vụ'), R(';')], { sa: 2 });
+
+  /* ---------- Thành phần nghiệm thu ---------- */
+  function tpCdt(p, cfg, m, s) {
+    if (str(m.tpCdt)) return lines(m.tpCdt);
+    if (isG(p) && p.gt.nt && str(p.gt.nt.cdt)) return lines(p.gt.nt.cdt);
+    const out = [], ld = ptgd(cfg, s); if (ld) out.push({ ten: ld.ten, chucVu: ld.chucVu || 'Phó Tổng Giám đốc' });
+    phong(p, cfg).forEach(x => { if (x.name && !out.some(o => o.ten === x.name)) out.push({ ten: x.name, chucVu: cvOf(cfg, x.name) || x.title }); });
+    return out;
+  }
+  const dvsdTen = (p, m) => str(m.dvsd) || str(((p.toTrinhList || []).find(t => str(t.donVi)) || {}).donVi);
+  const tpDvsd = (p, m) => str(m.tpDvsd) ? lines(m.tpDvsd) : (isG(p) && p.gt.nt && str(p.gt.nt.dvsd) ? lines(p.gt.nt.dvsd) : []);
+
+  /* ---------- Khối lượng – giá trị theo hợp đồng (chia theo hạng mục) ---------- */
+  function hdGroups(p, cfg, g) {
+    const kh = k('HD', g), mh = M(p, kh);
+    if (isG(p) && typeof window.phrGtCalc === 'function') {
+      const hd = window.phrGtCalc(p, 'HD');
+      if (hd.tong > 0) {
+        const G = []; let cur = null;
+        hd.rows.forEach(r => { const hm = str(r.x.hm); if (!cur || cur.hm !== hm) { cur = { hm, rows: [] }; G.push(cur); } cur.rows.push({ ten: r.x.ten, dvt: r.x.dvt || '', kl: r.sl, dg: r.dg, tt: r.tt }); });
+        const vp = Number(String(p.gt.vat).replace(',', '.')) || 0;
+        return { G, gia: hd.tong, cpxd: hd.cong, vat: hd.vat, vp, gomVat: false };
+      }
+    }
+    let pl = [];
+    try { pl = typeof window.phrHdRows === 'function' ? window.phrHdRows(p, g, mh) : (mh.pl || []); } catch (_) { pl = mh.pl || []; }
+    const G = []; let cur = null;
+    (pl || []).forEach(x => {
+      const ten = str(x.ten), isH = x.grp || (/^h[aạ]ng m[uụ]c\s*:?/i.test(ten) && !x.dvt && !x.kl);
+      if (isH) { cur = { hm: ten.replace(/^h[aạ]ng m[uụ]c\s*:?\s*/i, ''), rows: [] }; G.push(cur); return; }
+      if (!ten) return; if (!cur) { cur = { hm: '', rows: [] }; G.push(cur); }
+      const dg = parseMoney(x.dg), kl = typeof klNum === 'function' ? klNum(x.kl) : parseFloat(String(x.kl).replace(',', '.'));
+      cur.rows.push({ ten, dvt: x.dvt || '', kl: x.kl, dg, tt: dg && isFinite(kl) ? Math.round(dg * kl) : 0 });
+    });
+    const vp = (v => { const n = parseFloat(String(v == null || v === '' ? 8 : v).replace(',', '.')); return isFinite(n) ? n : 8; })(mh.vat);
+    const sum = G.reduce((a, x) => a + x.rows.reduce((b, r) => b + r.tt, 0), 0);
+    const gia = parseMoney(g.giaTrungThau) || parseMoney(g.giaTri) || sum;
+    const cpxd = Math.round(gia / (1 + vp / 100));
+    return { G: G.filter(x => x.rows.length), gia, cpxd, vat: gia - cpxd, vp, gomVat: true };
+  }
+  const fmtKl = v => { if (typeof v === 'number') return v.toLocaleString('vi-VN', { minimumFractionDigits: 4, maximumFractionDigits: 4 }); const t = str(v); return t; };
+  /* Giá trị quyết toán dùng chung cho Bảng KL hoàn thành và Thanh lý (nhập 1 lần ở bước Bảng giá trị KL hoàn thành) */
+  function qtOf(p, cfg, g) {
+    const m = M(p, k('KL_HT', g)), H = hdGroups(p, cfg, g);
+    const ht = str(m.giaTriHT) ? parseMoney(m.giaTriHT) : H.gia, ps = parseMoney(m.phatSinh) || 0, qt = ht + ps;
+    const tu = parseMoney(m.tamUng) || 0, bp = (v => { const n = parseFloat(String(v == null || v === '' ? 5 : v).replace(',', '.')); return isFinite(n) ? n : 5; })(m.bhPct);
+    const bh = Math.round(H.gia * bp / 100 * 10) / 10, tt = Math.round((qt - tu - bh) * 10) / 10;
+    return { H, hd: H.gia, ht, ps, qt, tu, bp, bh, tt, lan: str(m.lanTT) || 'Quyết toán' };
+  }
+  const mny = n => { const r = Math.round(n * 10) / 10; return Number.isInteger(r) ? fmtMoney(r) : r.toLocaleString('vi-VN', { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+  const chu = n => { const s = docSo(Math.round(n)); return s.charAt(0).toUpperCase() + s.slice(1); };
+
+  /* ---------- 17. BIÊN BẢN NGHIỆM THU HOÀN THÀNH VÀ BÀN GIAO ĐƯA VÀO SỬ DỤNG ---------- */
+  function bbNT(c) {
+    const p = c.p, cfg = c.cfg, g = c.goi, m = c.meta, nt = g.nhaThau || {}, cy = cyOf(p, cfg), gm = isG(p) ? M(p, c.key) : m;
+    const out = [blkHeader(c), blkTitle('BIÊN BẢN', 'Về việc: Nghiệm thu hoàn thành và bàn giao đưa vào sử dụng.'), PC([Bd('Công trình: ' + ct(p) + '.')], { sa: 8 })];
+    const dv = dvsdTen(p, m);
+    out.push(P(`Hôm nay, đại diện các phòng chuyên môn ${cy.tenDayDu}, đơn vị sử dụng và đơn vị thi công cùng tiến hành nghiệm thu công trình như sau:`));
+    out.push(P([Bd('1/ Đối tượng nghiệm thu: '), R(ct(p) + ';')], { sa: 2 }));
+    out.push(P([Bd('2/ Địa điểm xây dựng: '), V(dot(m.diaDiem || p.info.diaDiem), 'Địa điểm xây dựng'), R(';')], { sa: 2 }));
+    out.push(P([Bd('3/ Thành phần tham gia nghiệm thu:')], { sa: 2, keep: 1 }));
+    out.push(P([Bd('a/ ĐD Chủ đầu tư: '), R(cy.tenDayDu + '.')], { sa: 2 }));
+    const A = tpCdt(p, cfg, m, c.signer); (A.length ? A : [{}]).forEach(x => out.push(person('- Ông (Bà): ', x)));
+    out.push(P([Bd('b/ Đơn vị sử dụng: '), V(dv, 'Đơn vị sử dụng'), R(':')], { sa: 2 }));
+    const B = tpDvsd(p, m); (B.length ? B : [{}]).forEach(x => out.push(person('- Ông (Bà): ', x)));
+    out.push(P([Bd('c/ ĐD Đơn vị thi công: '), V(nt.ten, 'Tên nhà thầu')], { sa: 2 }));
+    out.push(person('- Ông (Bà): ', { ten: nt.daiDien, chucVu: nt.chucVu || 'Giám đốc' }));
+    out.push(P([Bd('4/ Thời gian và địa điểm nghiệm thu:')], { sa: 2, keep: 1 }));
+    out.push(P([R('- Bắt đầu: '), V(gm.gio || m.gio, 'Giờ bắt đầu'), R(' ' + ngayChu(m.ngay) + ';')], { sa: 2 }), P([R('- Kết thúc: '), V(gm.gioKT || m.gioKT, 'Giờ kết thúc'), R(' ' + ngayChu(m.ngay) + ';')], { sa: 2 }));
+    out.push(P([Bd('5/ Hồ sơ đính kèm:')], { sa: 2, keep: 1 }), P(hdRef(p, cfg, g, cy), { sa: 2 }));
+    out.push(P([Bd('6/ Đánh giá chất lượng hạng mục công trình xây dựng:')], { sa: 2, keep: 1 }));
+    out.push(P('- ' + (dot(m.danhGia) || 'Công việc được thực hiện đầy đủ theo hợp đồng, đạt yêu cầu chất lượng, kỹ thuật') + ';', { sa: 2 }));
+    out.push(P([Bd('7/ Kết luận nghiệm thu:')], { sa: 2, keep: 1 }));
+    out.push(P((dot(m.ketLuan) || 'Hội đồng nghiệm thu đồng ý nghiệm thu hoàn thành và bàn giao công trình đưa vào sử dụng') + ';', { sa: 2 }));
+    out.push(P([V(dv, 'Đơn vị sử dụng'), R(' đồng ý nhận bàn giao công trình để đưa vào quản lý, sử dụng;')], { sa: 2 }));
+    out.push(P([V(nt.ten, 'Tên nhà thầu'), R(' tập hợp hồ sơ, chứng từ để tiến hành thanh lý hợp đồng./.')]));
+    const ld = ptgd(cfg, c.signer);
+    out.push({ t: 'sigN', sz: 13, cols: [{ title: 'ĐD ĐƠN VỊ THI CÔNG\n' + up(nt.chucVu || 'Giám đốc'), name: nt.daiDien || '' }, { title: 'ĐD CHỦ ĐẦU TƯ\nLÃNH ĐẠO KHỐI\n' + up(ld && ld.chucVu || 'Phó Tổng Giám đốc'), name: ld ? ld.ten : '' }] });
+    const ph = phong(p, cfg), d0 = B[0];
+    out.push({ t: 'sigN', sz: 12, cols: [{ title: 'ĐD ĐƠN VỊ SỬ DỤNG\n' + up(dv || '……'), name: d0 ? d0.ten : '' }, ...ph.map(x => ({ title: x.title, name: x.name }))] });
+    return out;
+  }
+  /* ---------- 18. BẢNG GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH THEO HỢP ĐỒNG ---------- */
+  function klHT(c) {
+    const p = c.p, cfg = c.cfg, g = c.goi, nt = g.nhaThau || {}, cy = cyOf(p, cfg), Q = qtOf(p, cfg, g), H = Q.H;
+    const out = [blkHeader(c, true), blkTitle('BẢNG GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC\nHOÀN THÀNH THEO HỢP ĐỒNG', null), PC([Bd('Công trình: ' + ct(p) + '.')], { sa: 8 })];
+    out.push(PL([R('- Bên giao thầu: ' + cy.tenDayDu + ';')], { sa: 2 }), PL([R('- Bên nhận thầu: '), V(nt.ten, 'Tên nhà thầu'), R(';')], { sa: 2 }), PL([R('- Lần thanh toán: ' + Q.lan + ';')], { sa: 2 }), PL([R('- Căn cứ xác định:')], { sa: 2 }));
+    out.push(P([R('- '), ...hdRef(p, cfg, g, cy)], { sa: 2 }), P([R('- '), ...ntRef(p, cfg, g)]));
+    out.push(PL([Bd('I. Tổng hợp khối lượng, giá trị thực hiện:')], { keep: 1 }));
+    if (!H.G.length) out.push(P([{ miss: 'Khối lượng, đơn giá theo Phụ lục hợp đồng' }]));
+    H.G.forEach((gr, gi) => {
+      if (gr.hm || H.G.length > 1) out.push(PL([Bd('HẠNG MỤC: ' + (gr.hm || String(gi + 1)))], { keep: 1, sa: 2, noFix: 1 }));
+      let tong = 0;
+      const rows = gr.rows.map((x, i) => { tong += x.tt; return [{ r: [R(i + 1)], al: 'c' }, { r: [R(x.ten)] }, { r: [R(x.dvt)], al: 'c' }, { r: [R(fmtKl(x.kl))], al: 'r' }, { r: [R(x.dg ? fmtMoney(x.dg) : '')], al: 'r' }, { r: [R(x.tt ? fmtMoney(x.tt) : '')], al: 'r' }]; });
+      rows.push([{ r: [] }, { r: [Bd('Tổng cộng')] }, { r: [] }, { r: [] }, { r: [] }, { r: [Bd(fmtMoney(tong))], al: 'r' }]);
+      if (H.gomVat) rows.push([{ r: [] }, { r: [Bd('Làm tròn')] }, { r: [] }, { r: [] }, { r: [] }, { r: [Bd(fmtMoney(Math.round(tong / 1000) * 1000))], al: 'r' }]);
+      out.push({ t: 'tbl', w: [7, 41, 10, 13, 13, 16], head: ['STT', 'Tên công tác', 'Đơn vị', 'Khối lượng', 'Đơn giá', 'Thành tiền'], rows, sz: 12 });
+    });
+    const vs = String(H.vp).replace('.', ',');
+    out.push(P(H.gomVat ? `- Giá trên bao gồm các loại chi phí vật liệu, nhân công, máy thi công, thuế VAT ${vs}% và phí theo quy định của pháp luật.` : `- Giá trên chưa bao gồm thuế VAT ${vs}%; thuế VAT được tính tại mục II.`));
+    out.push(PL([Bd('II. Tổng hợp chi phí:')], { keep: 1, sa: 2 }));
+    out.push(PL([R(`1. Giá trị ${Q.qt === Q.hd ? 'hợp đồng' : 'quyết toán'}: `), Bd(mny(Q.qt) + ' đồng'), R(';')], { sa: 2 }));
+    if (Q.qt === Q.hd) out.push(PL([R('Trong đó:')], { sa: 2 }), PL([R('- Chi phí xây dựng: ' + mny(H.cpxd) + ' đồng;')], { sa: 2 }), PL([R(`- Chi phí thuế VAT ${vs}%: ${mny(H.vat)} đồng;`)], { sa: 2 }));
+    else out.push(PL([R(`(Giá trị hợp đồng: ${mny(Q.hd)} đồng; giá trị hoàn thành: ${mny(Q.ht)} đồng; phát sinh: ${mny(Q.ps)} đồng)`)], { sa: 2 }));
+    out.push(PL([R('2. Số tiền tạm ứng: ' + mny(Q.tu) + ' đồng;')], { sa: 2 }));
+    out.push(PL([R(`3. Số tiền bảo hành tương đương ${String(Q.bp).replace('.', ',')}% giá trị hợp đồng: ${mny(Q.bh)} đồng;`)], { sa: 2 }));
+    out.push(PL([R('4. Số tiền thanh toán đợt này là (1)-(2)-(3): '), Bd(mny(Q.tt) + ' đồng'), R(';')], { sa: 2 }));
+    out.push(P([R(`(Bằng chữ: ${chu(Q.tt).replace(/\s*đồng\s*$/i, '')} đồng)./.`, { i: 1 })]));
+    const ld = ptgd(cfg, c.signer);
+    out.push({ t: 'sigN', sz: 13, cols: [{ title: 'ĐD NHÀ THẦU\n' + up(nt.chucVu || 'Giám đốc'), name: nt.daiDien || '' }, { title: 'ĐD CHỦ ĐẦU TƯ\nLÃNH ĐẠO KHỐI\n' + up(ld && ld.chucVu || 'Phó Tổng Giám đốc'), name: ld ? ld.ten : '' }] });
+    const ph = phong(p, cfg); if (ph.length) out.push({ t: 'sigN', sz: 12, cols: ph.map(x => ({ title: x.title, name: x.name })) });
+    return out;
+  }
+  /* ---------- 19. THANH LÝ HỢP ĐỒNG ---------- */
+  function tlHD(c) {
+    const p = c.p, cfg = c.cfg, g = c.goi, nt = g.nhaThau || {}, cy = cyOf(p, cfg), Q = qtOf(p, cfg, g), a = (c.signer && c.signer.vaiTro === 'TGD' ? c.signer : null) || tgd(cfg), mk = M(p, k('KL_HT', g));
+    const out = [blkHeader(c), blkTitle('THANH LÝ HỢP ĐỒNG', null), PC([Bd('Công trình: ' + ct(p) + '.')], { sa: 8 })];
+    out.push(P(hdRef(p, cfg, g, cy), { sa: 2 }), P(ntRef(p, cfg, g), { sa: 2 }));
+    out.push(P([R('Căn cứ bảng xác định giá trị khối lượng công việc hoàn thành theo hợp đồng, ngày '), V(mk.ngay ? ngayVN(mk.ngay) : '', 'Ngày bảng giá trị KL hoàn thành'), R(' được hai bên thống nhất.')]));
+    out.push(P('Hôm nay, đại diện hai đơn vị gồm có:', { sa: 2 }));
+    const K = (lab, v, miss) => PL([R(lab), V(v, miss)], { sa: 2 });
+    out.push(PL([Bd('1. Đại diện Chủ đầu tư:')], { sa: 2, keep: 1 }), PL([R('- Tên giao dịch: '), Bd(up(cy.tenDayDu))], { sa: 2, noFix: 1 }));
+    out.push(PRow([R('- Đại diện là ông (bà): '), V(a && up(a.ten), 'Tổng Giám đốc', { b: 1 })], [R('Chức vụ: ' + ((a && a.chucVu) || 'Tổng Giám đốc') + ';')], { sa: 2, ind: false }));
+    out.push(K('- Địa chỉ: ', cy.diaChi && dot(cy.diaChi) + ';', 'Địa chỉ Công ty'), K('- Tài khoản: ', cy.taiKhoan, 'Tài khoản Công ty'), K('- Mã số thuế: ', cy.mst, 'Mã số thuế Công ty'));
+    out.push(cy.fax ? PRow([R('- Điện thoại: ' + (cy.dienThoai || '……'))], [R('Fax: ' + cy.fax)], { sa: 2, ind: false }) : K('- Điện thoại: ', cy.dienThoai, 'Điện thoại Công ty'));
+    out.push(PL([Bd('2. Đại diện Nhà thầu:')], { sa: 2, keep: 1 }), PL([R('- Tên giao dịch: '), V(up(nt.ten), 'Tên nhà thầu', { b: 1 })], { sa: 2, noFix: 1 }));
+    out.push(PRow([R('- Đại diện là ông (bà): '), V(up(nt.daiDien), 'Người đại diện nhà thầu', { b: 1 })], [R('Chức vụ: ' + (nt.chucVu || 'Giám đốc') + ';')], { sa: 2, ind: false }));
+    out.push(K('- Địa chỉ: ', nt.diaChi, 'Địa chỉ nhà thầu'), K('- Tài khoản: ', nt.taiKhoan, 'Tài khoản nhà thầu'), K('- Mã số thuế: ', nt.mst, 'Mã số thuế nhà thầu'), K('- Điện thoại: ', nt.dienThoai, 'Điện thoại nhà thầu'));
+    out.push(P('Cùng tiến hành nghiệm thu thanh toán Hợp đồng trên như sau:', { sa: 2 }));
+    out.push(P('Sau khi đối chiếu chứng từ, hai bên Chủ đầu tư và Nhà thầu thống nhất số liệu quyết toán hợp đồng trên với những nội dung sau:'));
+    const row = (n, t, v, b) => [{ r: [R(n)], al: 'c' }, { r: [b ? Bd(t) : R(t)] }, { r: [b ? Bd(mny(v)) : R(mny(v))], al: 'r' }];
+    out.push({ t: 'tbl', w: [10, 62, 28], head: ['Stt', 'Các chỉ tiêu', 'Giá trị (Đồng)'], sz: 13, rows: [
+      row('1', 'Giá trị khối lượng theo hợp đồng', Q.hd), row('2', 'Giá trị khối lượng hoàn thành theo hợp đồng', Q.ht), row('3', 'Giá trị khối lượng phát sinh', Q.ps),
+      row('4', 'Giá trị quyết toán', Q.qt), row('5', 'Giá trị tạm ứng', Q.tu), row('6', `Giá trị bảo hành công trình ${String(Q.bp).replace('.', ',')}% giá hợp đồng`, Q.bh),
+      row('', 'Giá trị thanh toán kỳ này (4)-(5)-(6)', Q.tt, true)] });
+    out.push(P([R(`(Bằng chữ: ${chu(Q.tt).replace(/\s*đồng\s*$/i, '')} đồng).`, { i: 1 })]));
+    out.push(PL([R('Các chứng từ kèm theo:')], { sa: 2, keep: 1 }), PL([R('- Biên bản nghiệm thu hoàn thành và bàn giao công trình đưa vào sử dụng;')], { sa: 2 }), PL([R('- Bảng giá trị khối lượng công việc hoàn thành theo Hợp đồng;')], { sa: 2 }), PL([R('- Hóa đơn giá trị gia tăng;')]));
+    out.push(P('Hợp đồng trên được thanh lý sau khi Chủ đầu tư thanh toán đủ cho Nhà thầu và Nhà thầu hoàn thành nghĩa vụ bảo hành công trình./.'));
+    out.push({ t: 'sigN', sz: 13, cols: [{ title: 'ĐD NHÀ THẦU\n' + up(nt.chucVu || 'Giám đốc'), name: nt.daiDien || '' }, { title: 'ĐD CHỦ ĐẦU TƯ\n' + up((a && a.chucVu) || 'Tổng Giám đốc'), name: a ? a.ten : '' }] });
+    return out;
+  }
+  const prevNT = TEMPLATES.BB_NT;
+  TEMPLATES.BB_NT = function (c) { return XDp(c.p) && c.goi ? bbNT(c) : (prevNT ? prevNT.call(this, c) : []); };
+  TEMPLATES.KL_HT = c => c.goi ? klHT(c) : [];
+  TEMPLATES.TL_HD = c => c.goi ? tlHD(c) : [];
+  window.phrPostHdQT = qtOf;
+
+  /* ---------- Ô nhập ---------- */
+  function formCard(p, key) {
+    const { type, gid } = splitKey(key), g = getGoi(p, gid); if (!g || !XDp(p)) return '';
+    const b = 'docs.' + key, Q = qtOf(p, App.cfg, g);
+    if (type === 'BB_NT') {
+      const G = isG(p);
+      return card('Nghiệm thu hoàn thành và bàn giao đưa vào sử dụng (mẫu 244/BB-CSPH)',
+        `${G ? '' : `<div class="grid2">${inp(b + '.gio', 'Bắt đầu (giờ)', { ph: '15h30' })}${inp(b + '.gioKT', 'Kết thúc (giờ)', { ph: '16h30' })}</div>`}
+        ${inp(b + '.diaDiem', 'Địa điểm xây dựng', { ph: p.info.diaDiem || 'VD: Điểm 3 và Điểm 1 Đội sản xuất Lai Uyên' })}
+        ${inp(b + '.tpCdt', 'ĐD Chủ đầu tư (mỗi dòng: Họ tên | Chức vụ; trống = Lãnh đạo khối + các phòng ký)', { rows: 4, ph: 'Võ Thanh Tùng | P. Tổng Giám đốc\nLê Thanh Toàn | PP. PTQLKCN' })}
+        <div class="grid2">${inp(b + '.dvsd', 'Đơn vị sử dụng', { ph: 'VD: Đội sản xuất Lai Uyên' })}${inp(b + '.tpDvsd', 'Đại diện đơn vị sử dụng (Họ tên | Chức vụ)', { rows: 2, ph: 'Thái Thanh Thủy | Đội trưởng' })}</div>
+        ${inp(b + '.danhGia', 'Đánh giá chất lượng', { ph: 'Công việc được thực hiện đầy đủ theo hợp đồng, đạt yêu cầu chất lượng, kỹ thuật' })}
+        ${inp(b + '.ketLuan', 'Kết luận nghiệm thu', { ph: 'Hội đồng nghiệm thu đồng ý nghiệm thu hoàn thành và bàn giao công trình đưa vào sử dụng' })}
+        <div class="hint">Nhà thầu, số – ngày hợp đồng lấy từ bước Hợp đồng. Số biên bản: chỉ gõ số – ký hiệu /${esc(kyHieuOf(p, App.cfg, key))} tự thêm.</div>`);
+    }
+    if (type === 'KL_HT') return card('Giá trị quyết toán (dùng chung cho Bảng KL hoàn thành và Thanh lý hợp đồng)',
+      `<div class="grid3">${inp(b + '.lanTT', 'Lần thanh toán', { ph: 'Quyết toán' })}${inp(b + '.giaTriHT', 'Giá trị hoàn thành (trống = giá hợp đồng)', { k: 'money' })}${inp(b + '.phatSinh', 'Giá trị phát sinh', { k: 'money' })}</div>
+      <div class="grid3">${inp(b + '.tamUng', 'Đã tạm ứng', { k: 'money' })}${inp(b + '.bhPct', 'Bảo hành (% giá HĐ)', { ph: '5' })}${isG(p) ? '' : inp('docs.' + docKey('HD', g.id) + '.vat', 'Thuế VAT (%)', { ph: '8' })}</div>
+      <div class="hint">Giá hợp đồng <b>${mny(Q.hd)}</b> đồng · quyết toán <b>${mny(Q.qt)}</b> · bảo hành <b>${mny(Q.bh)}</b> · thanh toán đợt này <b>${mny(Q.tt)}</b> đồng. Khối lượng, đơn giá theo Phụ lục hợp đồng (chia theo hạng mục).</div>`);
+    if (type === 'TL_HD') return card('Thanh lý hợp đồng', `<div class="hint">Số liệu quyết toán lấy từ bước <a href="#" data-a="go" data-s="${esc(docKey('KL_HT', g.id))}">Bảng giá trị KL hoàn thành</a>: thanh toán đợt này <b>${mny(Q.tt)}</b> đồng. Thông tin Chủ đầu tư theo Danh mục công ty; nhà thầu theo bước Hợp đồng. Người ký: Tổng Giám đốc.</div>`);
+    return '';
+  }
+  if (typeof renderForm === 'function') { const rf = renderForm; renderForm = function () { const r = rf.apply(this, arguments); try { const p = App.cur, f = document.getElementById('form'); if (f && App.view === 'work' && p && /^(BB_NT|KL_HT|TL_HD)@/.test(App.step || '') && !f.querySelector('#phr-posthd')) { const h = formCard(p, App.step); if (h) f.insertAdjacentHTML('beforeend', '<div id="phr-posthd">' + h + '</div>'); } } catch (e) { console.warn('posthd', e); } return r; }; }
+})();
+</script>
 <script id="phr-speed505">
 /* V22.505 – TĂNG TỐC CHUYỂN BƯỚC Ở SOẠN HỒ SƠ
    Kiểm tra hồ sơ (lỗi / cảnh báo – dựng căn cứ của mọi văn bản) trước đây chạy lại 2 lần mỗi lần bấm sang bước khác.

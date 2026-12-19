@@ -1,11 +1,19 @@
 {
- "version": "V22.511",
+ "version": "V22.512",
  "date": "2026-12-19",
  "notes": [
-  "Thành phần tham gia “- Ông (Bà): Họ tên ⇥ Chức vụ: …” (Biên bản kiểm tra, BB thương thảo, BB nghiệm thu, Tổ chuyên gia…): khi chức vụ dài không vừa 1 dòng, chương trình tự dời cột tên sát lề trái và đặt lại cột Chức vụ theo độ dài thực tế để mỗi dòng chức vụ nằm trọn trên 1 hàng, các cột vẫn thẳng hàng; áp dụng cả xem trước, in/PDF và Word.",
-  "Điện thoại / máy tính bảng: tỷ lệ phóng to khung xem trước lưu riêng với máy tính (trước đây chỉnh 70% trên máy tính làm điện thoại tràn trang, mất chữ bên phải); sang bước khác tự về Vừa khung."
+  "Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB – thêm 3 bước sau Hợp đồng theo bộ mẫu HĐ 478/2026/HĐ-CSPH: (1) Biên bản nghiệm thu hoàn thành và bàn giao đưa vào sử dụng (…/BB-CSPH, mẫu 244); (2) Bảng giá trị khối lượng công việc hoàn thành theo hợp đồng (chia theo hạng mục, tổng cộng – làm tròn từng hạng mục, tổng hợp chi phí: giá trị HĐ, chi phí xây dựng, VAT, tạm ứng, bảo hành 5%, thanh toán đợt này, bằng chữ); (3) Thanh lý hợp đồng (…/TLHĐ-CSPH, bảng chỉ tiêu quyết toán).",
+  "Dữ liệu nhập 1 lần: nhà thầu, số – ngày, giá và phụ lục khối lượng lấy từ bước Hợp đồng; số – ngày biên bản nghiệm thu, bảng KL hoàn thành tự dẫn vào các văn bản sau; giá trị hoàn thành, phát sinh, tạm ứng, % bảo hành nhập ở bước Bảng giá trị KL hoàn thành dùng chung cho Thanh lý. Thành phần nghiệm thu mặc định: Lãnh đạo khối + các phòng ký; đơn vị sử dụng và người đại diện nhập ở bước Biên bản nghiệm thu. Hồ sơ giá thành thiết bị giữ mẫu nghiệm thu cũ."
  ],
  "history": [
+  {
+   "version": "V22.512",
+   "date": "2026-12-19",
+   "notes": [
+    "Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB – thêm 3 bước sau Hợp đồng theo bộ mẫu HĐ 478/2026/HĐ-CSPH: (1) Biên bản nghiệm thu hoàn thành và bàn giao đưa vào sử dụng (…/BB-CSPH, mẫu 244); (2) Bảng giá trị khối lượng công việc hoàn thành theo hợp đồng (chia theo hạng mục, tổng cộng – làm tròn từng hạng mục, tổng hợp chi phí: giá trị HĐ, chi phí xây dựng, VAT, tạm ứng, bảo hành 5%, thanh toán đợt này, bằng chữ); (3) Thanh lý hợp đồng (…/TLHĐ-CSPH, bảng chỉ tiêu quyết toán).",
+    "Dữ liệu nhập 1 lần: nhà thầu, số – ngày, giá và phụ lục khối lượng lấy từ bước Hợp đồng; số – ngày biên bản nghiệm thu, bảng KL hoàn thành tự dẫn vào các văn bản sau; giá trị hoàn thành, phát sinh, tạm ứng, % bảo hành nhập ở bước Bảng giá trị KL hoàn thành dùng chung cho Thanh lý. Thành phần nghiệm thu mặc định: Lãnh đạo khối + các phòng ký; đơn vị sử dụng và người đại diện nhập ở bước Biên bản nghiệm thu. Hồ sơ giá thành thiết bị giữ mẫu nghiệm thu cũ."
+   ]
+  },
   {
    "version": "V22.511",
    "date": "2026-12-19",
@@ -225,15 +233,6 @@
     "Phụ lục 01 hợp đồng: khối lượng tự lấy theo danh mục công việc của hồ sơ / sheet “Dự thầu” của file dự toán (kèm đơn giá nhà thầu được chọn nếu có); nút “↺ Lấy lại từ dự toán” cũng lấy theo sheet này.",
     "Biên bản thương thảo, hợp đồng (hồ sơ giá thành): chưa có giá chào của nhà thầu → bảng nội dung lấy theo Bảng tổng hợp dự toán được duyệt (giá trị, bằng chữ), ghi chú khối lượng chi tiết theo Phụ lục 01; có giá chào → bảng theo giá nhà thầu như cũ.",
     "Bỏ lỗi hai dấu chấm “..” sau tên công trình / hạng mục, địa điểm."
-   ]
-  },
-  {
-   "version": "V22.482",
-   "date": "2026-12-16",
-   "notes": [
-    "Hồ sơ giá thành XDCB – nạp file Excel dự toán: tự tìm sheet “Dự thầu / Mời thầu / Bảng khối lượng” lấy tên công việc, ĐVT, khối lượng làm danh mục công việc (phụ lục thư mời, dự thảo hợp đồng, biên bản, văn bản sau); bỏ dòng nhóm, dòng tổng.",
-    "Dự toán theo định mức: chưa có giá chào thì hiện “Danh mục khối lượng mời thầu” thay cho bảng giá chào trống; dự toán theo báo giá vẫn lấy giá bình quân.",
-    "Thời gian thực hiện hợp đồng: một nguồn duy nhất (thời gian thực hiện gói thầu / thời gian thi công đã nhập) – tự điền ô còn trống, dùng thống nhất trong tờ trình, quyết định, HSMT, hợp đồng; bỏ lỗi hai dấu chấm “..” sau địa điểm."
    ]
   }
  ]
