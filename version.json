@@ -1,11 +1,19 @@
 {
- "version": "V22.532",
+ "version": "V22.533",
  "date": "2026-12-19",
  "notes": [
-  "Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu (hồ sơ giá thành): mục “Chi tiết giá trúng thầu” chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế) giống Biên bản thương thảo; bảng khối lượng – đơn giá chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo Tờ trình / Quyết định số … ngày …)",
-  "Bảng khối lượng – đơn giá: nới rộng cột ĐVT và SL, không còn bị mất / chồng chữ, số (VD 106,893; 100m3/1km)"
+  "Áp dụng chung cho các văn bản có bảng khối lượng – đơn giá (hồ sơ giá thành XD và thiết bị): Tờ trình / Quyết định phê duyệt dự toán (dự toán theo báo giá), Biên bản thương thảo, Tờ trình / Quyết định kết quả (cả mua sắm nhỏ lẻ), Hợp đồng – nội dung chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế); bảng chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo … số … ngày …)",
+  "Bảng ngắn (≤ 8 dòng, 1 hạng mục) vẫn để nguyên trong nội dung; dự toán theo định mức giữ bảng tổng hợp chi phí như cũ"
  ],
  "history": [
+  {
+   "version": "V22.533",
+   "date": "2026-12-19",
+   "notes": [
+    "Áp dụng chung cho các văn bản có bảng khối lượng – đơn giá (hồ sơ giá thành XD và thiết bị): Tờ trình / Quyết định phê duyệt dự toán (dự toán theo báo giá), Biên bản thương thảo, Tờ trình / Quyết định kết quả (cả mua sắm nhỏ lẻ), Hợp đồng – nội dung chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế); bảng chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo … số … ngày …)",
+    "Bảng ngắn (≤ 8 dòng, 1 hạng mục) vẫn để nguyên trong nội dung; dự toán theo định mức giữ bảng tổng hợp chi phí như cũ"
+   ]
+  },
   {
    "version": "V22.532",
    "date": "2026-12-19",
@@ -238,14 +246,6 @@
    "notes": [
     "Hồ sơ giá thành XDCB – bước Dự toán xây dựng (định mức): thêm ô Số hồ sơ dự toán và Ngày lập dự toán (cạnh Đơn vị lập dự toán).",
     "Số, ngày dự toán tự in vào căn cứ của Tờ trình và Quyết định phê duyệt dự toán – KHLCNT (“Căn cứ hồ sơ dự toán xây dựng số … hạng mục: … do … lập ngày …”) và câu ghi chú dưới Bảng tổng hợp dự toán; để trống thì không in."
-   ]
-  },
-  {
-   "version": "V22.503",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành – gói chỉ định thầu: thêm bước Biên bản xét chọn báo giá sau Thư mời báo giá (bật/tắt ở Phân chia gói thầu); báo giá các đơn vị, đơn vị được chọn tự lấy từ “Đơn vị báo giá” và giá chào (giữ nguyên nếu đã sửa tay trong biên bản).",
-    "Thư mời (báo giá, thương thảo, HSYC…): thêm lựa chọn “Thư mời không ghi số” ở Thông tin ban hành – bỏ dòng “Số: …/TM-…”, văn bản được xem là ban hành khi có ngày."
    ]
   }
  ]
