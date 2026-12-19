@@ -1,11 +1,19 @@
 {
- "version": "V22.512",
+ "version": "V22.513",
  "date": "2026-12-19",
  "notes": [
-  "Hồ sơ đầu tư XDCB và Hồ sơ giá thành XDCB – thêm 3 bước sau Hợp đồng theo bộ mẫu HĐ 478/2026/HĐ-CSPH: (1) Biên bản nghiệm thu hoàn thành và bàn giao đưa vào sử dụng (…/BB-CSPH, mẫu 244); (2) Bảng giá trị khối lượng công việc hoàn thành theo hợp đồng (chia theo hạng mục, tổng cộng – làm tròn từng hạng mục, tổng hợp chi phí: giá trị HĐ, chi phí xây dựng, VAT, tạm ứng, bảo hành 5%, thanh toán đợt này, bằng chữ); (3) Thanh lý hợp đồng (…/TLHĐ-CSPH, bảng chỉ tiêu quyết toán).",
-  "Dữ liệu nhập 1 lần: nhà thầu, số – ngày, giá và phụ lục khối lượng lấy từ bước Hợp đồng; số – ngày biên bản nghiệm thu, bảng KL hoàn thành tự dẫn vào các văn bản sau; giá trị hoàn thành, phát sinh, tạm ứng, % bảo hành nhập ở bước Bảng giá trị KL hoàn thành dùng chung cho Thanh lý. Thành phần nghiệm thu mặc định: Lãnh đạo khối + các phòng ký; đơn vị sử dụng và người đại diện nhập ở bước Biên bản nghiệm thu. Hồ sơ giá thành thiết bị giữ mẫu nghiệm thu cũ."
+  "Hồ sơ đầu tư thiết bị và Hồ sơ giá thành thiết bị – 2 bước sau Hợp đồng theo bộ mẫu gói “Đại tu, cải tạo lò sấy mủ cao su”: (1) Biên bản nghiệm thu (…/BB-PT&QLKCN, mẫu 98): gói thầu, địa điểm, thành phần A–B–C, thời gian, đánh giá A–D (bảng danh mục thiết bị theo phần I, II, III; Cộng – VAT – Tổng cộng sau thuế; bằng chữ), kết luận, chữ ký Chủ đầu tư (KT. TGĐ – Phó TGĐ), Nhà thầu, Đơn vị sử dụng, Hội đồng kinh tế; (2) Thanh lý hợp đồng (…/BBTL-CSPH, mẫu 104): căn cứ Bộ luật Dân sự, Luật Thương mại, QĐ kết quả LCNT, Hợp đồng, Biên bản nghiệm thu; thông tin Bên A – Bên B; Điều 1 nội dung (bảng danh mục), Điều 2 giá trị và thanh quyết toán, Điều 3 bảo hành, Điều 4 điều khoản chung.",
+  "Danh mục thiết bị, đơn giá, VAT, nhà thầu, số – ngày hợp đồng lấy từ bước Hợp đồng; nhập thêm ở bước nghiệm thu: giờ, địa điểm, đơn vị sử dụng và người đại diện; ở bước thanh lý: giá trị nghiệm thu thanh lý, tạm ứng, thời gian bảo hành."
  ],
  "history": [
+  {
+   "version": "V22.513",
+   "date": "2026-12-19",
+   "notes": [
+    "Hồ sơ đầu tư thiết bị và Hồ sơ giá thành thiết bị – 2 bước sau Hợp đồng theo bộ mẫu gói “Đại tu, cải tạo lò sấy mủ cao su”: (1) Biên bản nghiệm thu (…/BB-PT&QLKCN, mẫu 98): gói thầu, địa điểm, thành phần A–B–C, thời gian, đánh giá A–D (bảng danh mục thiết bị theo phần I, II, III; Cộng – VAT – Tổng cộng sau thuế; bằng chữ), kết luận, chữ ký Chủ đầu tư (KT. TGĐ – Phó TGĐ), Nhà thầu, Đơn vị sử dụng, Hội đồng kinh tế; (2) Thanh lý hợp đồng (…/BBTL-CSPH, mẫu 104): căn cứ Bộ luật Dân sự, Luật Thương mại, QĐ kết quả LCNT, Hợp đồng, Biên bản nghiệm thu; thông tin Bên A – Bên B; Điều 1 nội dung (bảng danh mục), Điều 2 giá trị và thanh quyết toán, Điều 3 bảo hành, Điều 4 điều khoản chung.",
+    "Danh mục thiết bị, đơn giá, VAT, nhà thầu, số – ngày hợp đồng lấy từ bước Hợp đồng; nhập thêm ở bước nghiệm thu: giờ, địa điểm, đơn vị sử dụng và người đại diện; ở bước thanh lý: giá trị nghiệm thu thanh lý, tạm ứng, thời gian bảo hành."
+   ]
+  },
   {
    "version": "V22.512",
    "date": "2026-12-19",
@@ -224,15 +232,6 @@
    "date": "2026-12-16",
    "notes": [
     "Phụ lục 01 dự thảo hợp đồng / hợp đồng: mặc định để trống; chỉ khi nạp file dự toán (sheet Dự thầu / Mời thầu) mới tự điền khối lượng – không còn lấy bảng vật tư chủ yếu (gạch, xi măng, thép…). Bảng do chương trình tự điền trước đây sẽ tự làm mới theo dự toán; bảng bạn đã sửa tay hoặc tải từ file giữ nguyên."
-   ]
-  },
-  {
-   "version": "V22.483",
-   "date": "2026-12-16",
-   "notes": [
-    "Phụ lục 01 hợp đồng: khối lượng tự lấy theo danh mục công việc của hồ sơ / sheet “Dự thầu” của file dự toán (kèm đơn giá nhà thầu được chọn nếu có); nút “↺ Lấy lại từ dự toán” cũng lấy theo sheet này.",
-    "Biên bản thương thảo, hợp đồng (hồ sơ giá thành): chưa có giá chào của nhà thầu → bảng nội dung lấy theo Bảng tổng hợp dự toán được duyệt (giá trị, bằng chữ), ghi chú khối lượng chi tiết theo Phụ lục 01; có giá chào → bảng theo giá nhà thầu như cũ.",
-    "Bỏ lỗi hai dấu chấm “..” sau tên công trình / hạng mục, địa điểm."
    ]
   }
  ]
