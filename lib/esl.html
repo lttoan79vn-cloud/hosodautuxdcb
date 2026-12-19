@@ -1611,12 +1611,17 @@ body.nk-ld .nk-ld-hide{display:none!important}
       if (typeof ensureSubscriptions === 'function') ensureSubscriptions();
     }
 
-    function handleProjectSwitch(idx) {
+    async function handleProjectSwitch(idx) {
       idx = parseInt(idx, 10);
       if (!Number.isInteger(idx) || idx < 0 || idx >= savedProjectsLibrary.length) return;
       if (idx === currentProjectIndex) return;
-      if (editingLogId || currentSessionPhotos.length) {
-        if (!confirm('Nhật ký đang soạn chưa lưu sẽ bị bỏ. Vẫn chuyển công trình?')) { populateProjectSelector(); return; }
+      /* V22.514: đổi công trình → tự lưu ngay phần đang nhập (hoặc lưu nháp nếu chưa đủ điều kiện), không hỏi “chưa lưu sẽ bị bỏ”
+         khi nhật ký đã được tự lưu (trước đây sau khi tự lưu vẫn bị hỏi → dễ bấm nhầm, mất phần gõ thêm) */
+      const A = window.phrNkAcc;
+      try { if (A && A.nkDirty && A.nkDirty.log && typeof A.nkAutoRun === 'function') await A.nkAutoRun(); } catch (e) { }
+      const unsaved = (A && A.nkDirty && A.nkDirty.log) || currentSessionPhotos.some(ph => ph && ph.isNew);
+      if (unsaved) {
+        if (!confirm('Nhật ký đang soạn còn ảnh / nội dung chưa lưu được (đã giữ bản nháp trên máy). Vẫn chuyển công trình?')) { populateProjectSelector(); return; }
       }
       currentProjectIndex = idx;
       saveLibrary();
