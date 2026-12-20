@@ -1,12 +1,19 @@
 {
- "version": "V22.542",
+ "version": "V22.543",
  "date": "2026-12-20",
  "notes": [
-  "Nhật ký CT – Kho ảnh minh chứng: tải và hiện TỪNG ẢNH ngay khi có (không chờ tải hết mới hiện), sắp xếp và tải theo thứ tự MỚI → CŨ; ảnh đang thấy trên màn hình được ưu tiên tải trước; 4 ảnh tải song song",
-  "Kho ảnh hiện theo trang 48 ảnh, cuộn xuống tới đâu hiện thêm tới đó; ô chờ hiện khung mờ, ảnh tải xong hiện mờ dần; xem lớn / tải về ảnh chưa tải thì tự tải ngay",
-  "Tải nền ảnh từ máy chủ về máy cũng theo thứ tự mới → cũ"
+  "Menu Báo cáo: thêm “🤖 Báo cáo AI” – báo cáo thông minh theo yêu cầu người dùng: nhập yêu cầu (hoặc chọn mẫu gợi ý), chọn hình thức (báo cáo hành chính NĐ 30, tóm tắt, bảng số liệu, phân tích – đề xuất); AI soạn từ số liệu thật của chương trình theo kỳ / nhóm hồ sơ / thành viên đang chọn (hồ sơ, tiến độ, văn bản ban hành, giá trị dự toán – hợp đồng, nhật ký công trình, kế hoạch, cán bộ)",
+  "Kết quả sửa trực tiếp được, chép, xuất Word, in / PDF; lưu 10 báo cáo gần nhất để mở lại"
  ],
  "history": [
+  {
+   "version": "V22.543",
+   "date": "2026-12-20",
+   "notes": [
+    "Menu Báo cáo: thêm “🤖 Báo cáo AI” – báo cáo thông minh theo yêu cầu người dùng: nhập yêu cầu (hoặc chọn mẫu gợi ý), chọn hình thức (báo cáo hành chính NĐ 30, tóm tắt, bảng số liệu, phân tích – đề xuất); AI soạn từ số liệu thật của chương trình theo kỳ / nhóm hồ sơ / thành viên đang chọn (hồ sơ, tiến độ, văn bản ban hành, giá trị dự toán – hợp đồng, nhật ký công trình, kế hoạch, cán bộ)",
+    "Kết quả sửa trực tiếp được, chép, xuất Word, in / PDF; lưu 10 báo cáo gần nhất để mở lại"
+   ]
+  },
   {
    "version": "V22.542",
    "date": "2026-12-20",
@@ -239,14 +246,6 @@
    "date": "2026-12-19",
    "notes": [
     "Nhật ký CT – đổi công trình: chương trình tự lưu ngay phần nhật ký đang nhập (nhật ký đủ nội dung → lưu lên máy chủ; chưa đủ → giữ bản nháp trên máy, mở lại công trình sẽ mời khôi phục) rồi mới chuyển; không còn hỏi “Nhật ký đang soạn chưa lưu sẽ bị bỏ” khi nhật ký đã được tự lưu (trước đây sau khi tự lưu vẫn bị hỏi, bấm OK có thể mất phần vừa gõ thêm chưa kịp tự lưu). Chỉ hỏi khi còn ảnh mới chưa lưu được."
-   ]
-  },
-  {
-   "version": "V22.513",
-   "date": "2026-12-19",
-   "notes": [
-    "Hồ sơ đầu tư thiết bị và Hồ sơ giá thành thiết bị – 2 bước sau Hợp đồng theo bộ mẫu gói “Đại tu, cải tạo lò sấy mủ cao su”: (1) Biên bản nghiệm thu (…/BB-PT&QLKCN, mẫu 98): gói thầu, địa điểm, thành phần A–B–C, thời gian, đánh giá A–D (bảng danh mục thiết bị theo phần I, II, III; Cộng – VAT – Tổng cộng sau thuế; bằng chữ), kết luận, chữ ký Chủ đầu tư (KT. TGĐ – Phó TGĐ), Nhà thầu, Đơn vị sử dụng, Hội đồng kinh tế; (2) Thanh lý hợp đồng (…/BBTL-CSPH, mẫu 104): căn cứ Bộ luật Dân sự, Luật Thương mại, QĐ kết quả LCNT, Hợp đồng, Biên bản nghiệm thu; thông tin Bên A – Bên B; Điều 1 nội dung (bảng danh mục), Điều 2 giá trị và thanh quyết toán, Điều 3 bảo hành, Điều 4 điều khoản chung.",
-    "Danh mục thiết bị, đơn giá, VAT, nhà thầu, số – ngày hợp đồng lấy từ bước Hợp đồng; nhập thêm ở bước nghiệm thu: giờ, địa điểm, đơn vị sử dụng và người đại diện; ở bước thanh lý: giá trị nghiệm thu thanh lý, tạm ứng, thời gian bảo hành."
    ]
   }
  ]
