@@ -1,11 +1,19 @@
 {
- "version": "V22.544",
+ "version": "V22.545",
  "date": "2026-12-20",
  "notes": [
-  "Lập kế hoạch › Theo dõi hợp đồng: danh mục hợp đồng / gói thầu đang thực hiện lấy từ bảng phân công, bổ sung số hợp đồng, ngày ký và thời gian thực hiện theo hợp đồng của hồ sơ liên kết; cột “Hoàn thành theo HĐ” = ngày ký + thời gian thực hiện ghi trong hợp đồng (không có thì theo bước “Thực hiện hợp đồng” của bảng phân công)",
-  "Nút ⬇ Excel và 🖨 In danh mục (A4 ngang, có tiêu đề Công ty – Quốc hiệu, tổng giá trị hợp đồng) theo bộ lọc đang xem: đang thực hiện, quá hạn, sắp hết hạn, đã hoàn thành, tất cả"
+  "Lập kế hoạch – bảng các bước của gói: Ngày hoàn thành TT lấy theo ngày văn bản kết quả của bước (nhập ngày VB → tự điền ngày hoàn thành, ô hoàn thành khóa và ghi “= ngày văn bản”; xóa ngày VB để nhập tay)",
+  "Thêm đường kẻ mờ ngăn cách giữa các bước / hạng mục trong bảng"
  ],
  "history": [
+  {
+   "version": "V22.545",
+   "date": "2026-12-20",
+   "notes": [
+    "Lập kế hoạch – bảng các bước của gói: Ngày hoàn thành TT lấy theo ngày văn bản kết quả của bước (nhập ngày VB → tự điền ngày hoàn thành, ô hoàn thành khóa và ghi “= ngày văn bản”; xóa ngày VB để nhập tay)",
+    "Thêm đường kẻ mờ ngăn cách giữa các bước / hạng mục trong bảng"
+   ]
+  },
   {
    "version": "V22.544",
    "date": "2026-12-20",
@@ -239,14 +247,6 @@
    "date": "2026-12-19",
    "notes": [
     "Thư mời chọn “Thư mời không ghi số”: mọi văn bản căn cứ / dẫn chiếu thư mời đó bỏ cụm “số …” và chỉ ghi theo ngày – VD “Căn cứ Thư mời báo giá ngày 18 tháng 11 năm 2026 của Công ty…”, “theo Thư mời báo giá ngày 18/11/2026” (Biên bản xét chọn, Tờ trình / Quyết định kết quả, Thư mời thương thảo, Hợp đồng, Tờ trình – QĐ dự toán theo báo giá…); kể cả khi ô số đã lỡ nhập. Bỏ chọn thì số hiện lại như cũ."
-   ]
-  },
-  {
-   "version": "V22.515",
-   "date": "2026-12-19",
-   "notes": [
-    "Rà soát toàn bộ liên kết “[Chưa nhập …]” trong văn bản xem trước (Hồ sơ đầu tư XDCB, thiết bị, giá thành XDCB, giá thành thiết bị – 182 liên kết): bấm vào chữ đỏ nay đi thẳng đến ô dữ liệu gốc dùng chung, sửa các chỗ nhảy sai – giờ BB thương thảo / BB kiểm tra (trước nhảy sang BB nghiệm thu), nhà thầu ở hồ sơ giá thành (trước vào ô bị đồng bộ đè → nay vào Đơn vị báo giá), Nhà thầu trúng thầu / Giá trúng thầu (→ ô chọn nhà thầu của gói), Số – ngày hợp đồng, Số – ngày biên bản nghiệm thu, ngày Bảng KL hoàn thành, Địa điểm, Kiến nghị – giải pháp, Hiện trạng, thành phần Bên A / đơn vị sử dụng; dữ liệu lấy theo bước khác (giá dự toán, khối lượng, danh mục thiết bị theo hợp đồng) → mở đúng bước đó. Ô nằm trong mục thu gọn tự mở ra.",
-    "Địa điểm: chưa nhập ô Địa điểm ở Thông tin chung thì Tờ trình, Quyết định, Biên bản… tự lấy theo địa điểm trong Biên bản kiểm tra, rồi theo phần “tại …” trong tên công trình / gói thầu (VD “Sửa chữa … tại nhà máy chế biến và HT XLNT Cuaparis” → Địa điểm: Nhà máy chế biến và HT XLNT Cuaparis)."
    ]
   }
  ]
