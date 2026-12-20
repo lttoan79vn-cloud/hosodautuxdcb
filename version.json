@@ -1,10 +1,21 @@
 {
- "version": "V22.539",
+ "version": "V22.540",
  "date": "2026-12-20",
  "notes": [
-  "Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"
+  "Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)",
+  "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc",
+  "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"
  ],
  "history": [
+  {
+   "version": "V22.540",
+   "date": "2026-12-20",
+   "notes": [
+    "Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)",
+    "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc",
+    "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"
+   ]
+  },
   {
    "version": "V22.539",
    "date": "2026-12-20",
@@ -234,13 +245,6 @@
    "notes": [
     "Thành phần tham gia “- Ông (Bà): Họ tên ⇥ Chức vụ: …” (Biên bản kiểm tra, BB thương thảo, BB nghiệm thu, Tổ chuyên gia…): khi chức vụ dài không vừa 1 dòng, chương trình tự dời cột tên sát lề trái và đặt lại cột Chức vụ theo độ dài thực tế để mỗi dòng chức vụ nằm trọn trên 1 hàng, các cột vẫn thẳng hàng; áp dụng cả xem trước, in/PDF và Word.",
     "Điện thoại / máy tính bảng: tỷ lệ phóng to khung xem trước lưu riêng với máy tính (trước đây chỉnh 70% trên máy tính làm điện thoại tràn trang, mất chữ bên phải); sang bước khác tự về Vừa khung."
-   ]
-  },
-  {
-   "version": "V22.510",
-   "date": "2026-12-18",
-   "notes": [
-    "Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."
    ]
   }
  ]
