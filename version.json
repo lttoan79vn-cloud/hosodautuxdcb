@@ -1,10 +1,19 @@
 {
- "version": "V22.537",
- "date": "2026-12-19",
+ "version": "V22.538",
+ "date": "2026-12-20",
  "notes": [
-  "Tổng quan: cột Tiến độ văn bản hiện tóm tắt quy trình của từng hồ sơ (hình thức lựa chọn nhà thầu, số gói, không BB xét chọn / không TM thương thảo, số bước bỏ qua) – lý do tổng số văn bản khác nhau; di chuột vào “x/y văn bản ⓘ” để xem danh sách các bước (✓ đã ban hành, ○ chưa)"
+  "Biên bản nghiệm thu hoàn thành (XD và thiết bị): thành phần Đơn vị sử dụng ghi theo từng đơn vị trong bảng thành phần (* Đội ĐSX Nhà Nai: – Ông (Bà) …; * Đội SX Bố Lá: …); tên đơn vị ở câu “… đồng ý nhận bàn giao” lấy theo các đơn vị này",
+  "Chữ ký đồng bộ với thành phần ghi trong biên bản (như Biên bản kiểm tra): mỗi đại diện đơn vị sử dụng ký dưới tên đơn vị của mình (ĐD ĐỘI ĐSX NHÀ NAI …), các phòng chuyên môn theo thành phần Chủ đầu tư; lãnh đạo ký = lãnh đạo ghi trong thành phần; tối đa 3 người / hàng"
  ],
  "history": [
+  {
+   "version": "V22.538",
+   "date": "2026-12-20",
+   "notes": [
+    "Biên bản nghiệm thu hoàn thành (XD và thiết bị): thành phần Đơn vị sử dụng ghi theo từng đơn vị trong bảng thành phần (* Đội ĐSX Nhà Nai: – Ông (Bà) …; * Đội SX Bố Lá: …); tên đơn vị ở câu “… đồng ý nhận bàn giao” lấy theo các đơn vị này",
+    "Chữ ký đồng bộ với thành phần ghi trong biên bản (như Biên bản kiểm tra): mỗi đại diện đơn vị sử dụng ký dưới tên đơn vị của mình (ĐD ĐỘI ĐSX NHÀ NAI …), các phòng chuyên môn theo thành phần Chủ đầu tư; lãnh đạo ký = lãnh đạo ghi trong thành phần; tối đa 3 người / hàng"
+   ]
+  },
   {
    "version": "V22.537",
    "date": "2026-12-19",
@@ -233,14 +242,6 @@
    "date": "2026-12-18",
    "notes": [
     "Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."
-   ]
-  },
-  {
-   "version": "V22.508",
-   "date": "2026-12-18",
-   "notes": [
-    "Hồ sơ giá thành XDCB – Mẫu quy trình: ở bước Thông tin chung có thẻ 📋 Mẫu quy trình, bấm “Đặt hồ sơ này làm mẫu” → hồ sơ giá thành XDCB tạo mới tự có đủ các bước như hồ sơ mẫu: hình thức lựa chọn nhà thầu và số gói (VD chỉ định thầu rút gọn), dự toán theo định mức / báo giá, có hay không Biên bản kiểm tra, Văn bản căn cứ của đơn vị, Biên bản xét chọn báo giá, Thư mời thương thảo, thư mời không ghi số.",
-    "Chỉ chép cấu trúc bước – không chép số liệu, căn cứ, người ký, nội dung văn bản; hồ sơ đã có không thay đổi. Mẫu lưu trong Danh mục dùng chung (mọi máy, mọi tài khoản); có nút cập nhật mẫu và bỏ mẫu."
    ]
   }
  ]
