@@ -1,11 +1,19 @@
 {
- "version": "V22.543",
+ "version": "V22.544",
  "date": "2026-12-20",
  "notes": [
-  "Menu Báo cáo: thêm “🤖 Báo cáo AI” – báo cáo thông minh theo yêu cầu người dùng: nhập yêu cầu (hoặc chọn mẫu gợi ý), chọn hình thức (báo cáo hành chính NĐ 30, tóm tắt, bảng số liệu, phân tích – đề xuất); AI soạn từ số liệu thật của chương trình theo kỳ / nhóm hồ sơ / thành viên đang chọn (hồ sơ, tiến độ, văn bản ban hành, giá trị dự toán – hợp đồng, nhật ký công trình, kế hoạch, cán bộ)",
-  "Kết quả sửa trực tiếp được, chép, xuất Word, in / PDF; lưu 10 báo cáo gần nhất để mở lại"
+  "Lập kế hoạch › Theo dõi hợp đồng: danh mục hợp đồng / gói thầu đang thực hiện lấy từ bảng phân công, bổ sung số hợp đồng, ngày ký và thời gian thực hiện theo hợp đồng của hồ sơ liên kết; cột “Hoàn thành theo HĐ” = ngày ký + thời gian thực hiện ghi trong hợp đồng (không có thì theo bước “Thực hiện hợp đồng” của bảng phân công)",
+  "Nút ⬇ Excel và 🖨 In danh mục (A4 ngang, có tiêu đề Công ty – Quốc hiệu, tổng giá trị hợp đồng) theo bộ lọc đang xem: đang thực hiện, quá hạn, sắp hết hạn, đã hoàn thành, tất cả"
  ],
  "history": [
+  {
+   "version": "V22.544",
+   "date": "2026-12-20",
+   "notes": [
+    "Lập kế hoạch › Theo dõi hợp đồng: danh mục hợp đồng / gói thầu đang thực hiện lấy từ bảng phân công, bổ sung số hợp đồng, ngày ký và thời gian thực hiện theo hợp đồng của hồ sơ liên kết; cột “Hoàn thành theo HĐ” = ngày ký + thời gian thực hiện ghi trong hợp đồng (không có thì theo bước “Thực hiện hợp đồng” của bảng phân công)",
+    "Nút ⬇ Excel và 🖨 In danh mục (A4 ngang, có tiêu đề Công ty – Quốc hiệu, tổng giá trị hợp đồng) theo bộ lọc đang xem: đang thực hiện, quá hạn, sắp hết hạn, đã hoàn thành, tất cả"
+   ]
+  },
   {
    "version": "V22.543",
    "date": "2026-12-20",
@@ -239,13 +247,6 @@
    "notes": [
     "Rà soát toàn bộ liên kết “[Chưa nhập …]” trong văn bản xem trước (Hồ sơ đầu tư XDCB, thiết bị, giá thành XDCB, giá thành thiết bị – 182 liên kết): bấm vào chữ đỏ nay đi thẳng đến ô dữ liệu gốc dùng chung, sửa các chỗ nhảy sai – giờ BB thương thảo / BB kiểm tra (trước nhảy sang BB nghiệm thu), nhà thầu ở hồ sơ giá thành (trước vào ô bị đồng bộ đè → nay vào Đơn vị báo giá), Nhà thầu trúng thầu / Giá trúng thầu (→ ô chọn nhà thầu của gói), Số – ngày hợp đồng, Số – ngày biên bản nghiệm thu, ngày Bảng KL hoàn thành, Địa điểm, Kiến nghị – giải pháp, Hiện trạng, thành phần Bên A / đơn vị sử dụng; dữ liệu lấy theo bước khác (giá dự toán, khối lượng, danh mục thiết bị theo hợp đồng) → mở đúng bước đó. Ô nằm trong mục thu gọn tự mở ra.",
     "Địa điểm: chưa nhập ô Địa điểm ở Thông tin chung thì Tờ trình, Quyết định, Biên bản… tự lấy theo địa điểm trong Biên bản kiểm tra, rồi theo phần “tại …” trong tên công trình / gói thầu (VD “Sửa chữa … tại nhà máy chế biến và HT XLNT Cuaparis” → Địa điểm: Nhà máy chế biến và HT XLNT Cuaparis)."
-   ]
-  },
-  {
-   "version": "V22.514",
-   "date": "2026-12-19",
-   "notes": [
-    "Nhật ký CT – đổi công trình: chương trình tự lưu ngay phần nhật ký đang nhập (nhật ký đủ nội dung → lưu lên máy chủ; chưa đủ → giữ bản nháp trên máy, mở lại công trình sẽ mời khôi phục) rồi mới chuyển; không còn hỏi “Nhật ký đang soạn chưa lưu sẽ bị bỏ” khi nhật ký đã được tự lưu (trước đây sau khi tự lưu vẫn bị hỏi, bấm OK có thể mất phần vừa gõ thêm chưa kịp tự lưu). Chỉ hỏi khi còn ảnh mới chưa lưu được."
    ]
   }
  ]
