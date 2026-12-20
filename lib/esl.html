@@ -105,7 +105,8 @@ html[data-fs=xl] .mobile-nav-item { padding-top:.35rem!important;padding-bottom:
 html[data-fs=xl] #main-scroll-view { padding-bottom:7.5rem!important; }
 html[data-fs=xl] #header-project-name { font-size:calc(16px*var(--fs))!important; }
 
-  </style>
+  @keyframes phrFade{from{opacity:0}to{opacity:1}}
+</style>
 <style id="phr-esl-desktop">
 @media (min-width:768px){
   .fld input,.fld select,.fld textarea,
@@ -2479,6 +2480,7 @@ body.nk-ld .nk-ld-hide{display:none!important}
     }
     function lbShow() {
       const p = LB.list[LB.i], img = document.getElementById('lightbox-img'); if (!p) return;
+      if (!p.data && p.pid) { const want = LB.i; document.getElementById('lightbox-cap').innerText = 'Đang tải ảnh…'; img.style.opacity = '0.2'; galLoad(p).then(() => { if (LB.i === want && p.data) lbShow(); }); return; }   // V22.542
       document.getElementById('lightbox-cap').innerText = p.caption || p.label || '';
       document.getElementById('lb-idx').innerText = LB.list.length > 1 ? `Ảnh ${LB.i + 1}/${LB.list.length}` : '';
       document.getElementById('lb-prev').style.display = document.getElementById('lb-next').style.display = LB.list.length > 1 ? '' : 'none';
@@ -2516,7 +2518,7 @@ body.nk-ld .nk-ld-hide{display:none!important}
       const ext = (String(p.data).match(/^data:image\/(\w+)/) || [])[1] || 'jpg';
       return `NhatKy_${raw || 'anh'}_${String(i + 1).padStart(2, '0')}.${ext === 'jpeg' ? 'jpg' : ext}`;
     }
-    async function lbSaveOne(p, i) { const b = await (await fetch(p.data)).blob(); downloadLocal(b, lbName(p, i)); }
+    async function lbSaveOne(p, i) { if (!p.data && p.pid) await galLoad(p); const b = await (await fetch(p.data)).blob(); downloadLocal(b, lbName(p, i)); }
     async function lbDownload() { try { await lbSaveOne(LB.list[LB.i], LB.i); } catch (e) { showToast('Không tải được ảnh', 'fa-triangle-exclamation', 'text-amber-400'); } }
     async function lbDownloadAll() {
       const L = LB.list; if (!L.length) return;
@@ -2771,26 +2773,54 @@ body.nk-ld .nk-ld-hide{display:none!important}
     /* =====================================================================
        KHO ẢNH
        ===================================================================== */
+    /* V22.542: kho ảnh tải & hiện TỪNG ẢNH, ưu tiên MỚI → CŨ; ảnh đang thấy trên màn hình được tải trước; hiện theo trang 48 ảnh, cuộn tới đâu thêm tới đó */
+    let galTok = 0;
+    function galLoad(p) {
+      if (!p || p.data) return Promise.resolve(p);
+      if (!p._ld) p._ld = loadPhotos([p.pid]).then(r => { const x = r && r[0]; if (x) { const lab = p.label; Object.assign(p, x); p.label = lab + (x.caption && !lab.includes(x.caption) ? ' – ' + x.caption : ''); } else p.loi = 1; return p; }).catch(() => { p.loi = 1; return p; });
+      return p._ld;
+    }
     async function renderFullGallery() {
       const grid = document.getElementById('gallery-grid');
       if (!grid) return;
-      const items = [];
-      dailyLogsHistory.forEach(l => (l.photoIds || []).forEach(pid => items.push({ pid, log: l })));
+      const tok = ++galTok, items = [];
+      [...dailyLogsHistory].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || String(b.updatedAt || b.id || '').localeCompare(String(a.updatedAt || a.id || '')))
+        .forEach(l => [...(l.photoIds || [])].reverse().forEach(pid => items.push({ pid, log: l })));
       document.getElementById('gallery-count').innerText = `(${items.length} ảnh)`;
       if (!items.length) {
         grid.innerHTML = `<div class="col-span-full text-center p-6 border-2 border-dashed border-slate-200 rounded-xl text-slate-500 text-xs">Chưa có ảnh minh chứng. Ảnh sẽ hiện ở đây sau khi lưu nhật ký có ảnh.</div>`;
         return;
       }
-      grid.innerHTML = `<div class="col-span-full text-xs text-slate-500"><i class="fa-solid fa-spinner fa-spin mr-1"></i>Đang tải ảnh...</div>`;
-      const photos = await loadPhotos(items.map(i => i.pid));
-      const byId = new Map(photos.map(p => [p.id, p]));
-      lightboxList = items.filter(it => byId.has(it.pid)).map(it => ({ ...byId.get(it.pid), label: `${formatDateVN(it.log.date)} – ${it.log.category || ''}${byId.get(it.pid).caption ? ' – ' + byId.get(it.pid).caption : ''}` }));
-      grid.innerHTML = lightboxList.map((p, i) => `
-        <div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-50 relative group">
-          <img src="${p.data}" onclick="openLightbox(${i})" class="w-full h-32 object-cover cursor-zoom-in" alt="" title="Bấm để xem lớn, phóng to">
+      lightboxList = items.map(it => { const c = photoCache.get(it.pid); return Object.assign({ id: it.pid, pid: it.pid, label: `${formatDateVN(it.log.date)} – ${it.log.category || ''}` }, c ? { ...c } : {}); });
+      lightboxList.forEach(p => { if (p.data && p.caption) p.label += ' – ' + p.caption; });
+      const L = lightboxList, PAGE = 48; let shown = 0, bg = 0, busy = 0; const vis = [];
+      grid.innerHTML = '';
+      const tileHtml = (p, i) => `<div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-50 relative group" data-gi="${i}">
+          <div class="w-full h-32 bg-slate-200 ${p.data ? '' : 'animate-pulse'} flex items-center justify-center">${p.data ? `<img src="${p.data}" class="w-full h-32 object-cover cursor-zoom-in" alt="" onclick="openLightbox(${i})" title="Bấm để xem lớn, phóng to">` : '<i class="fa-regular fa-image text-slate-400 text-xl"></i>'}</div>
           <button type="button" onclick="event.stopPropagation();lbSaveOne(lightboxList[${i}], ${i})" class="absolute top-1.5 right-1.5 w-8 h-8 rounded-lg bg-black/55 text-white text-xs opacity-90 hover:bg-black/75" title="Tải ảnh về máy"><i class="fa-solid fa-download"></i></button>
-          <div class="p-1.5 text-[10px] text-slate-600 truncate">${escapeHtml(p.label)}</div>
-        </div>`).join('') || `<div class="col-span-full text-xs text-slate-500">Không đọc được ảnh trên máy này.</div>`;
+          <div class="p-1.5 text-[10px] text-slate-600 truncate" data-lab>${escapeHtml(p.label)}</div>
+        </div>`;
+      const paint = i => { if (tok !== galTok) return; const el = grid.querySelector(`[data-gi="${i}"]`), p = L[i]; if (!el) return;
+        const box = el.firstElementChild; box.classList.remove('animate-pulse');
+        box.innerHTML = p.data ? `<img src="${p.data}" class="w-full h-32 object-cover cursor-zoom-in" alt="" onclick="openLightbox(${i})" title="Bấm để xem lớn, phóng to" style="animation:phrFade .25s">` : '<span class="text-[10px] text-slate-400 p-2 text-center">Không đọc được ảnh</span>';
+        el.querySelector('[data-lab]').textContent = p.label; };
+      const pump = () => {   // 4 luồng tải song song: ảnh đang hiện trên màn hình trước, sau đó lần lượt mới → cũ
+        while (busy < 4 && tok === galTok) {
+          let i = -1; while (vis.length) { const k = vis.shift(); if (!L[k].data && !L[k]._ld && !L[k].loi) { i = k; break; } }
+          if (i < 0) { while (bg < L.length && (L[bg].data || L[bg]._ld || L[bg].loi)) bg++; if (bg >= L.length || bg >= shown + PAGE) break; i = bg++; }
+          busy++; galLoad(L[i]).then(() => { busy--; paint(i); pump(); });
+        }
+      };
+      const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => { if (tok !== galTok) return io.disconnect();
+        es.forEach(e => { if (e.isIntersecting) { const i = +e.target.dataset.gi; if (!L[i].data) vis.unshift(i); io.unobserve(e.target); } }); pump(); }, { rootMargin: '300px' }) : null;
+      const sentinel = document.createElement('div'); sentinel.className = 'col-span-full text-center text-[11px] text-slate-400 py-2';
+      const more = () => { if (tok !== galTok || shown >= L.length) return;
+        const a = shown, b = Math.min(L.length, shown + PAGE); const tmp = document.createElement('div'); tmp.innerHTML = L.slice(a, b).map((p, k) => tileHtml(p, a + k)).join('');
+        [...tmp.children].forEach(el => { grid.insertBefore(el, sentinel); if (io && !L[+el.dataset.gi].data) io.observe(el); });
+        shown = b; sentinel.textContent = shown < L.length ? `Đã hiện ${shown}/${L.length} ảnh – cuộn xuống để xem thêm` : ''; pump(); };
+      grid.appendChild(sentinel); more();
+      if ('IntersectionObserver' in window) { const so = new IntersectionObserver(es => { if (tok !== galTok) return so.disconnect(); if (es.some(e => e.isIntersecting)) more(); if (shown >= L.length) so.disconnect(); }, { rootMargin: '600px' }); so.observe(sentinel); }
+      else { sentinel.innerHTML = '<button type="button" class="px-3 py-1 rounded bg-slate-100">Xem thêm</button>'; sentinel.onclick = more; }
     }
 
     /* =====================================================================
@@ -3474,7 +3504,7 @@ body.nk-ld .nk-ld-hide{display:none!important}
       Sync.downloading = true;
       let got = 0;
       try {
-        for (const l of [...dailyLogsHistory]) for (const [pid, a] of Object.entries(l.photoAssets || {})) {
+        for (const l of [...dailyLogsHistory].sort((x, y) => String(y.date || '').localeCompare(String(x.date || '')))) for (const [pid, a] of Object.entries(l.photoAssets || {}).reverse()) {   // V22.542: tải nền ảnh mới → cũ
           if (photoCache.has(pid)) continue;
           const have = await IDB.get('photos', pid).catch(() => null);
           if (have) { photoCache.set(pid, have); continue; }
