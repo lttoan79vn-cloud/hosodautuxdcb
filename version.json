@@ -1,10 +1,17 @@
 {
- "version": "V22.547",
+ "version": "V22.548",
  "date": "2026-12-20",
  "notes": [
-  "Báo cáo kết quả và tiến độ: mục “V. Tiến độ thực hiện các nội dung công việc” trình bày dạng bảng – STT, nội dung công việc (chủ trì), tình trạng, đã thực hiện (số bước, %), bước hoàn thành gần nhất, bước tiếp theo (kế hoạch), cảnh báo; áp dụng cả xem trước, xuất Word, in"
+  "Lập kế hoạch – các ô tổng hợp (Tổng số, Đang thực hiện, Quá hạn, Đến hạn ≤ 7 ngày, Hoàn thành, Đã hủy, Chưa có mốc, Chưa đến, Chưa giao): nút 📋 ở góc mỗi ô lập DANH MỤC gói thầu / công việc của ô đó – STT, tên gói, chủ trì, giá trị, tình trạng, bước đang thực hiện (hoặc lý do hủy), hạn bước, % hoàn thành, tổng giá trị; xuất Excel, in A4 ngang (tiêu đề Công ty – Quốc hiệu)"
  ],
  "history": [
+  {
+   "version": "V22.548",
+   "date": "2026-12-20",
+   "notes": [
+    "Lập kế hoạch – các ô tổng hợp (Tổng số, Đang thực hiện, Quá hạn, Đến hạn ≤ 7 ngày, Hoàn thành, Đã hủy, Chưa có mốc, Chưa đến, Chưa giao): nút 📋 ở góc mỗi ô lập DANH MỤC gói thầu / công việc của ô đó – STT, tên gói, chủ trì, giá trị, tình trạng, bước đang thực hiện (hoặc lý do hủy), hạn bước, % hoàn thành, tổng giá trị; xuất Excel, in A4 ngang (tiêu đề Công ty – Quốc hiệu)"
+   ]
+  },
   {
    "version": "V22.547",
    "date": "2026-12-20",
@@ -238,14 +245,6 @@
    "date": "2026-12-19",
    "notes": [
     "Nhật ký CT – Hồ sơ CT: ô Số hiệu hợp đồng và Ngày hợp đồng chỉ khóa (lấy tự động) khi hồ sơ PHR liên kết đã có số / ngày hợp đồng; hồ sơ PHR chưa có thì cho nhập tay (trước đây khóa cả ô trống → không nhập được). Khi hồ sơ PHR có số hợp đồng sẽ tự cập nhật theo."
-   ]
-  },
-  {
-   "version": "V22.518",
-   "date": "2026-12-19",
-   "notes": [
-    "Đồng bộ dữ liệu – văn bản đã ban hành: khi dữ liệu dùng chung thay đổi (tên công trình, địa điểm, giá trị, thời gian, số – ngày văn bản căn cứ…), mọi văn bản kể cả văn bản đã ban hành đều cập nhật theo; Kiểm tra hồ sơ chuyển từ “Lỗi” thành “Cảnh báo”: “… đã ban hành – nội dung đã cập nhật theo dữ liệu mới: … Kiểm tra lại, in / ký lại nếu cần” để người soạn biết; bấm “Ghi nhận” ở bước Đồng bộ để hết cảnh báo. Ô “Lệch … dữ liệu so với bản đã ban hành” đổi sang màu cảnh báo.",
-    "Căn cứ pháp lý của văn bản đã ban hành cũng tự cập nhật theo Thư viện pháp luật (trước đây bị khóa theo bản chốt) – chỉ cảnh báo kèm danh sách căn cứ thêm / bỏ; chọn “✔ Xác nhận theo thư viện” hoặc “Giữ nguyên (văn bản đã ký)” nếu muốn giữ căn cứ như lúc ký."
    ]
   }
  ]
