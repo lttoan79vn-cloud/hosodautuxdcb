@@ -1,11 +1,17 @@
 {
- "version": "V22.538",
+ "version": "V22.539",
  "date": "2026-12-20",
  "notes": [
-  "Biên bản nghiệm thu hoàn thành (XD và thiết bị): thành phần Đơn vị sử dụng ghi theo từng đơn vị trong bảng thành phần (* Đội ĐSX Nhà Nai: – Ông (Bà) …; * Đội SX Bố Lá: …); tên đơn vị ở câu “… đồng ý nhận bàn giao” lấy theo các đơn vị này",
-  "Chữ ký đồng bộ với thành phần ghi trong biên bản (như Biên bản kiểm tra): mỗi đại diện đơn vị sử dụng ký dưới tên đơn vị của mình (ĐD ĐỘI ĐSX NHÀ NAI …), các phòng chuyên môn theo thành phần Chủ đầu tư; lãnh đạo ký = lãnh đạo ghi trong thành phần; tối đa 3 người / hàng"
+  "Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"
  ],
  "history": [
+  {
+   "version": "V22.539",
+   "date": "2026-12-20",
+   "notes": [
+    "Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"
+   ]
+  },
   {
    "version": "V22.538",
    "date": "2026-12-20",
@@ -235,13 +241,6 @@
    "date": "2026-12-18",
    "notes": [
     "Nhật ký CT: khi không ghi / đồng bộ được lên máy chủ (đồng bộ nhật ký, tải ảnh, tải tệp, lưu báo cáo), chương trình hiện thông báo kèm nguyên nhân cụ thể do máy chủ trả về và ghi lại 20 lỗi gần nhất để kiểm tra; dữ liệu vẫn giữ trên máy và tự gửi lại."
-   ]
-  },
-  {
-   "version": "V22.509",
-   "date": "2026-12-18",
-   "notes": [
-    "Nút 🤖 AI của ô nhập nhiều dòng (Soạn hồ sơ, Lập kế hoạch, Soạn thảo văn bản…): chuyển ra ngoài vùng nhập – nằm trên dòng tên ô, sát mép phải; thu nhỏ gọn, tự đi theo khi ô giãn ra lúc gõ hoặc khi cuộn – không còn che chữ đang nhập."
    ]
   }
  ]
