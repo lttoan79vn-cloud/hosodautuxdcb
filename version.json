@@ -1,11 +1,19 @@
 {
- "version": "V22.545",
+ "version": "V22.546",
  "date": "2026-12-20",
  "notes": [
-  "Lập kế hoạch – bảng các bước của gói: Ngày hoàn thành TT lấy theo ngày văn bản kết quả của bước (nhập ngày VB → tự điền ngày hoàn thành, ô hoàn thành khóa và ghi “= ngày văn bản”; xóa ngày VB để nhập tay)",
-  "Thêm đường kẻ mờ ngăn cách giữa các bước / hạng mục trong bảng"
+  "Lập kế hoạch: nút “🛟 Khôi phục dữ liệu” – lấy lại dữ liệu kế hoạch bị mất từ bản sao lưu trên máy hoặc từ tệp cau_hinh.json cũ (Google Drive › Quản lý phiên bản); xem trước từng gói / từng ô sẽ khôi phục; chỉ điền các ô đang trống (ngày hoàn thành, số / ngày văn bản, giá trị kết quả, giá trị theo hạng mục, liên kết hồ sơ, nhà thầu…), không ghi đè dữ liệu hiện có; gói đã bị xóa có thể lấy lại cả gói",
+  "Tự sao lưu dữ liệu kế hoạch trên máy mỗi ngày (giữ 20 bản gần nhất) để khôi phục khi cần"
  ],
  "history": [
+  {
+   "version": "V22.546",
+   "date": "2026-12-20",
+   "notes": [
+    "Lập kế hoạch: nút “🛟 Khôi phục dữ liệu” – lấy lại dữ liệu kế hoạch bị mất từ bản sao lưu trên máy hoặc từ tệp cau_hinh.json cũ (Google Drive › Quản lý phiên bản); xem trước từng gói / từng ô sẽ khôi phục; chỉ điền các ô đang trống (ngày hoàn thành, số / ngày văn bản, giá trị kết quả, giá trị theo hạng mục, liên kết hồ sơ, nhà thầu…), không ghi đè dữ liệu hiện có; gói đã bị xóa có thể lấy lại cả gói",
+    "Tự sao lưu dữ liệu kế hoạch trên máy mỗi ngày (giữ 20 bản gần nhất) để khôi phục khi cần"
+   ]
+  },
   {
    "version": "V22.545",
    "date": "2026-12-20",
@@ -240,13 +248,6 @@
    "notes": [
     "Văn bản sau lấy văn bản trước làm căn cứ – áp dụng cho mọi loại hồ sơ: văn bản trước trong quy trình của gói (Thư mời báo giá, Biên bản xét chọn, Thư mời thương thảo, Biên bản thương thảo, Tờ trình / Quyết định kết quả, Hợp đồng, Biên bản nghiệm thu…) đã có số hoặc ngày mà phần căn cứ của văn bản sau chưa nhắc tới → tự thêm “Căn cứ … số … ngày … về việc …;”, xếp theo ngày ban hành, trước dòng “Căn cứ khả năng và nhu cầu của hai bên”; không lặp lại văn bản đã có (kể cả khi bản mẫu gọi thư mời là “Công văn” hoặc ghi biên bản không kèm số).",
     "Hồ sơ giá thành – chỉ định thầu: Biên bản xét chọn báo giá nay là căn cứ của Thư mời thương thảo, Biên bản thương thảo, Tờ trình và Quyết định kết quả; Hợp đồng căn cứ Quyết định kết quả và Biên bản thương thảo; Biên bản nghiệm thu, Bảng KL hoàn thành, Thanh lý căn cứ các văn bản trước đó."
-   ]
-  },
-  {
-   "version": "V22.516",
-   "date": "2026-12-19",
-   "notes": [
-    "Thư mời chọn “Thư mời không ghi số”: mọi văn bản căn cứ / dẫn chiếu thư mời đó bỏ cụm “số …” và chỉ ghi theo ngày – VD “Căn cứ Thư mời báo giá ngày 18 tháng 11 năm 2026 của Công ty…”, “theo Thư mời báo giá ngày 18/11/2026” (Biên bản xét chọn, Tờ trình / Quyết định kết quả, Thư mời thương thảo, Hợp đồng, Tờ trình – QĐ dự toán theo báo giá…); kể cả khi ô số đã lỡ nhập. Bỏ chọn thì số hiện lại như cũ."
    ]
   }
  ]
