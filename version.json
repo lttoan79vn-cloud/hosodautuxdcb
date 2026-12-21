@@ -1,10 +1,17 @@
 {
- "version": "V22.550",
+ "version": "V22.551",
  "date": "2026-12-21",
  "notes": [
-  "Lập kế hoạch – bảng các bước của gói: thu gọn cột (ngày, số ngày, kết quả – số/ngày VB, nút thao tác xếp 2 hàng), lưới giá trị theo hạng mục co giãn theo màn hình – hiển thị trọn trong màn hình, không phải cuộn ngang"
+  "Lập kế hoạch – “Giá trị dự toán duyệt theo hạng mục” (gói ghép nhiều hạng mục): ô trống tự lấy theo giá trị kế hoạch gốc (KH) của từng hạng mục, hiện chữ nghiêng xanh; tự cập nhật khi KH gốc thay đổi; nhập số khác thì giữ số đã nhập; tổng giá trị dự toán của bước tính lại theo"
  ],
  "history": [
+  {
+   "version": "V22.551",
+   "date": "2026-12-21",
+   "notes": [
+    "Lập kế hoạch – “Giá trị dự toán duyệt theo hạng mục” (gói ghép nhiều hạng mục): ô trống tự lấy theo giá trị kế hoạch gốc (KH) của từng hạng mục, hiện chữ nghiêng xanh; tự cập nhật khi KH gốc thay đổi; nhập số khác thì giữ số đã nhập; tổng giá trị dự toán của bước tính lại theo"
+   ]
+  },
   {
    "version": "V22.550",
    "date": "2026-12-21",
@@ -235,15 +242,6 @@
     "Quét báo giá / đơn nhận thầu: đọc thêm 2 trang cuối để lấy tổng giá (ưu tiên số đã làm tròn) và thời gian thi công",
     "Nhận đúng tên đơn vị khi tên công ty và Quốc hiệu nằm cùng dòng tiêu đề; nối địa chỉ bị xuống dòng; lấy người đại diện, chức vụ từ khối ký cuối văn bản",
     "PDF có bảng khối lượng (M200, PCB40, 1x2, 8x8x19cm…) không còn bị nhận nhầm là bản scan phải OCR"
-   ]
-  },
-  {
-   "version": "V22.521",
-   "date": "2026-12-19",
-   "notes": [
-    "Biên bản xét chọn (hồ sơ giá thành): sửa lỗi quét báo giá gán sai đơn vị (tất cả hiện “Đơn vị báo giá 6”), không còn tự đặt tên tạm cho đơn vị chưa đọc được tên",
-    "Nút × xóa báo giá xóa hẳn đơn vị đó trong “Đơn vị báo giá”, không bị dựng lại; tự dọn dữ liệu báo giá bị trùng đã lưu trước đó",
-    "Quét lại cùng file hoặc cùng đơn vị thì cập nhật báo giá đó, không thêm báo giá mới mỗi lần quét; thông tin sửa trong bảng quét được ghi đúng báo giá theo file"
    ]
   }
  ]
