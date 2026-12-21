@@ -1,11 +1,17 @@
 {
- "version": "V22.549",
+ "version": "V22.550",
  "date": "2026-12-21",
  "notes": [
-  "Biên bản nghiệm thu (hồ sơ giá thành): đồng bộ vùng nhập liệu và văn bản – thành phần Chủ đầu tư / Đơn vị sử dụng lấy theo bảng thành phần đang nhập (trước đây ô nhập cũ ẩn bên dưới vẫn được ưu tiên nên văn bản hiện người cũ, thiếu chức vụ, thiếu người); ẩn các ô nhập trùng",
-  "Người chưa ghi đơn vị trong bảng: tự suy đơn vị từ chức vụ (VD “Đội phó Đội ĐSX Bố Lá” → Đội ĐSX Bố Lá) để ghi đúng nhóm và ký đúng đơn vị"
+  "Lập kế hoạch – bảng các bước của gói: thu gọn cột (ngày, số ngày, kết quả – số/ngày VB, nút thao tác xếp 2 hàng), lưới giá trị theo hạng mục co giãn theo màn hình – hiển thị trọn trong màn hình, không phải cuộn ngang"
  ],
  "history": [
+  {
+   "version": "V22.550",
+   "date": "2026-12-21",
+   "notes": [
+    "Lập kế hoạch – bảng các bước của gói: thu gọn cột (ngày, số ngày, kết quả – số/ngày VB, nút thao tác xếp 2 hàng), lưới giá trị theo hạng mục co giãn theo màn hình – hiển thị trọn trong màn hình, không phải cuộn ngang"
+   ]
+  },
   {
    "version": "V22.549",
    "date": "2026-12-21",
@@ -238,15 +244,6 @@
     "Biên bản xét chọn (hồ sơ giá thành): sửa lỗi quét báo giá gán sai đơn vị (tất cả hiện “Đơn vị báo giá 6”), không còn tự đặt tên tạm cho đơn vị chưa đọc được tên",
     "Nút × xóa báo giá xóa hẳn đơn vị đó trong “Đơn vị báo giá”, không bị dựng lại; tự dọn dữ liệu báo giá bị trùng đã lưu trước đó",
     "Quét lại cùng file hoặc cùng đơn vị thì cập nhật báo giá đó, không thêm báo giá mới mỗi lần quét; thông tin sửa trong bảng quét được ghi đúng báo giá theo file"
-   ]
-  },
-  {
-   "version": "V22.520",
-   "date": "2026-12-19",
-   "notes": [
-    "Hồ sơ giá thành – Biên bản xét chọn: sửa lỗi “Không lưu được file: Cannot set properties of undefined (setting 'file')” khi tải file báo giá lúc mục Đơn vị báo giá còn trống (ô Báo giá 1 chỉ là ô hiển thị) – nay tự tạo báo giá và lưu file.",
-    "Báo giá ở Biên bản xét chọn đồng bộ 2 chiều với “Đơn vị báo giá” của hồ sơ giá thành: tải file / sửa tay tên, địa chỉ, MST, số – ngày báo giá, giá chào ngay tại biên bản → ghi về Đơn vị báo giá (dùng chung cho Dự toán theo báo giá, Thư mời, Hợp đồng…), không còn bị dựng lại đè mất; ô Đơn vị báo giá còn trống được dùng trước.",
-    "Sửa lỗi 3 ô Đơn vị báo giá dùng chung 1 bản ghi (sửa 1 đơn vị đổi cả 3) khi danh sách được bù lại."
    ]
   }
  ]
