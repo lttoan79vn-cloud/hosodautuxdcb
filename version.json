@@ -1,10 +1,19 @@
 {
- "version": "V22.551",
+ "version": "V22.552",
  "date": "2026-12-21",
  "notes": [
-  "Lập kế hoạch – “Giá trị dự toán duyệt theo hạng mục” (gói ghép nhiều hạng mục): ô trống tự lấy theo giá trị kế hoạch gốc (KH) của từng hạng mục, hiện chữ nghiêng xanh; tự cập nhật khi KH gốc thay đổi; nhập số khác thì giữ số đã nhập; tổng giá trị dự toán của bước tính lại theo"
+  "Lập kế hoạch: nhập liệu tập trung ở tab Bảng phân công – thêm ô Nhà thầu ở bước Ký hợp đồng (tự gợi ý tên từ hồ sơ PHR liên kết); các tab Theo dõi hợp đồng, Kết quả thực hiện chỉ hiển thị và tự đồng bộ theo Bảng phân công",
+  "Ô chưa có dữ liệu ở Theo dõi hợp đồng / Kết quả thực hiện hiện liên kết “✎ nhập ở Bảng phân công / ✎ bước N” – bấm vào mở đúng gói trong Bảng phân công để nhập (hạng mục chưa giao / phát sinh ngoài kế hoạch vẫn nhập tại chỗ)"
  ],
  "history": [
+  {
+   "version": "V22.552",
+   "date": "2026-12-21",
+   "notes": [
+    "Lập kế hoạch: nhập liệu tập trung ở tab Bảng phân công – thêm ô Nhà thầu ở bước Ký hợp đồng (tự gợi ý tên từ hồ sơ PHR liên kết); các tab Theo dõi hợp đồng, Kết quả thực hiện chỉ hiển thị và tự đồng bộ theo Bảng phân công",
+    "Ô chưa có dữ liệu ở Theo dõi hợp đồng / Kết quả thực hiện hiện liên kết “✎ nhập ở Bảng phân công / ✎ bước N” – bấm vào mở đúng gói trong Bảng phân công để nhập (hạng mục chưa giao / phát sinh ngoài kế hoạch vẫn nhập tại chỗ)"
+   ]
+  },
   {
    "version": "V22.551",
    "date": "2026-12-21",
@@ -233,15 +242,6 @@
     "Biên bản xét chọn: thêm bảng “📊 Phân tích giá chào” – xếp hạng giá từ thấp đến cao, chênh lệch so với giá thấp nhất (đồng, %), so với giá gói thầu, cảnh báo (thiếu giá, vượt giá gói, ngày báo giá trước thư mời, trùng đơn vị, chưa lưu file) và dòng đề xuất đơn vị chọn",
     "Mặc định đề xuất đơn vị giá chào thấp nhất (hồ sơ giá thành tự đặt làm nhà thầu của gói); chọn tay đơn vị khác thì có cảnh báo và nút “Chọn đơn vị giá thấp nhất”",
     "Quét báo giá đọc thêm giá theo từng hạng mục (HẠNG MỤC / Tổng cộng / Làm tròn) và % VAT; bảng so sánh trong biên bản chia theo hạng mục khi các báo giá cùng cấu trúc"
-   ]
-  },
-  {
-   "version": "V22.522",
-   "date": "2026-12-19",
-   "notes": [
-    "Quét báo giá / đơn nhận thầu: đọc thêm 2 trang cuối để lấy tổng giá (ưu tiên số đã làm tròn) và thời gian thi công",
-    "Nhận đúng tên đơn vị khi tên công ty và Quốc hiệu nằm cùng dòng tiêu đề; nối địa chỉ bị xuống dòng; lấy người đại diện, chức vụ từ khối ký cuối văn bản",
-    "PDF có bảng khối lượng (M200, PCB40, 1x2, 8x8x19cm…) không còn bị nhận nhầm là bản scan phải OCR"
    ]
   }
  ]
