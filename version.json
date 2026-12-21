@@ -1,10 +1,19 @@
 {
- "version": "V22.548",
- "date": "2026-12-20",
+ "version": "V22.549",
+ "date": "2026-12-21",
  "notes": [
-  "Lập kế hoạch – các ô tổng hợp (Tổng số, Đang thực hiện, Quá hạn, Đến hạn ≤ 7 ngày, Hoàn thành, Đã hủy, Chưa có mốc, Chưa đến, Chưa giao): nút 📋 ở góc mỗi ô lập DANH MỤC gói thầu / công việc của ô đó – STT, tên gói, chủ trì, giá trị, tình trạng, bước đang thực hiện (hoặc lý do hủy), hạn bước, % hoàn thành, tổng giá trị; xuất Excel, in A4 ngang (tiêu đề Công ty – Quốc hiệu)"
+  "Biên bản nghiệm thu (hồ sơ giá thành): đồng bộ vùng nhập liệu và văn bản – thành phần Chủ đầu tư / Đơn vị sử dụng lấy theo bảng thành phần đang nhập (trước đây ô nhập cũ ẩn bên dưới vẫn được ưu tiên nên văn bản hiện người cũ, thiếu chức vụ, thiếu người); ẩn các ô nhập trùng",
+  "Người chưa ghi đơn vị trong bảng: tự suy đơn vị từ chức vụ (VD “Đội phó Đội ĐSX Bố Lá” → Đội ĐSX Bố Lá) để ghi đúng nhóm và ký đúng đơn vị"
  ],
  "history": [
+  {
+   "version": "V22.549",
+   "date": "2026-12-21",
+   "notes": [
+    "Biên bản nghiệm thu (hồ sơ giá thành): đồng bộ vùng nhập liệu và văn bản – thành phần Chủ đầu tư / Đơn vị sử dụng lấy theo bảng thành phần đang nhập (trước đây ô nhập cũ ẩn bên dưới vẫn được ưu tiên nên văn bản hiện người cũ, thiếu chức vụ, thiếu người); ẩn các ô nhập trùng",
+    "Người chưa ghi đơn vị trong bảng: tự suy đơn vị từ chức vụ (VD “Đội phó Đội ĐSX Bố Lá” → Đội ĐSX Bố Lá) để ghi đúng nhóm và ký đúng đơn vị"
+   ]
+  },
   {
    "version": "V22.548",
    "date": "2026-12-20",
@@ -238,13 +247,6 @@
     "Hồ sơ giá thành – Biên bản xét chọn: sửa lỗi “Không lưu được file: Cannot set properties of undefined (setting 'file')” khi tải file báo giá lúc mục Đơn vị báo giá còn trống (ô Báo giá 1 chỉ là ô hiển thị) – nay tự tạo báo giá và lưu file.",
     "Báo giá ở Biên bản xét chọn đồng bộ 2 chiều với “Đơn vị báo giá” của hồ sơ giá thành: tải file / sửa tay tên, địa chỉ, MST, số – ngày báo giá, giá chào ngay tại biên bản → ghi về Đơn vị báo giá (dùng chung cho Dự toán theo báo giá, Thư mời, Hợp đồng…), không còn bị dựng lại đè mất; ô Đơn vị báo giá còn trống được dùng trước.",
     "Sửa lỗi 3 ô Đơn vị báo giá dùng chung 1 bản ghi (sửa 1 đơn vị đổi cả 3) khi danh sách được bù lại."
-   ]
-  },
-  {
-   "version": "V22.519",
-   "date": "2026-12-19",
-   "notes": [
-    "Nhật ký CT – Hồ sơ CT: ô Số hiệu hợp đồng và Ngày hợp đồng chỉ khóa (lấy tự động) khi hồ sơ PHR liên kết đã có số / ngày hợp đồng; hồ sơ PHR chưa có thì cho nhập tay (trước đây khóa cả ô trống → không nhập được). Khi hồ sơ PHR có số hợp đồng sẽ tự cập nhật theo."
    ]
   }
  ]
