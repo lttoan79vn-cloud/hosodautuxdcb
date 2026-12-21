@@ -1,11 +1,17 @@
 {
- "version": "V22.552",
+ "version": "V22.553",
  "date": "2026-12-21",
  "notes": [
-  "Lập kế hoạch: nhập liệu tập trung ở tab Bảng phân công – thêm ô Nhà thầu ở bước Ký hợp đồng (tự gợi ý tên từ hồ sơ PHR liên kết); các tab Theo dõi hợp đồng, Kết quả thực hiện chỉ hiển thị và tự đồng bộ theo Bảng phân công",
-  "Ô chưa có dữ liệu ở Theo dõi hợp đồng / Kết quả thực hiện hiện liên kết “✎ nhập ở Bảng phân công / ✎ bước N” – bấm vào mở đúng gói trong Bảng phân công để nhập (hạng mục chưa giao / phát sinh ngoài kế hoạch vẫn nhập tại chỗ)"
+  "Ô nhập ngày (mọi màn hình, cả Nhật ký CT): gõ trực tiếp ngày tháng năm không còn bị lưu năm sai (VD 27/07/0002) – khi năm chưa gõ đủ 4 chữ số chương trình chờ, không lưu và không mất con trỏ; rời ô mà năm chỉ có 2 chữ số tự hiểu là 20xx (26 → 2026); năm vô lý được tô đỏ nhắc nhập lại"
  ],
  "history": [
+  {
+   "version": "V22.553",
+   "date": "2026-12-21",
+   "notes": [
+    "Ô nhập ngày (mọi màn hình, cả Nhật ký CT): gõ trực tiếp ngày tháng năm không còn bị lưu năm sai (VD 27/07/0002) – khi năm chưa gõ đủ 4 chữ số chương trình chờ, không lưu và không mất con trỏ; rời ô mà năm chỉ có 2 chữ số tự hiểu là 20xx (26 → 2026); năm vô lý được tô đỏ nhắc nhập lại"
+   ]
+  },
   {
    "version": "V22.552",
    "date": "2026-12-21",
@@ -233,15 +239,6 @@
     "Mỗi báo giá ở Biên bản xét chọn có thêm mục “📄 Nội dung báo giá theo hạng mục”: từng hạng mục với giá trước thuế, thuế VAT, giá sau thuế và dòng tổng cộng; nhập trước thuế tự tính thuế và sau thuế, nhập sau thuế tự tách trước thuế và thuế; ô % VAT riêng từng báo giá",
     "Giá chào gồm VAT của báo giá tự lấy bằng tổng giá sau thuế các hạng mục; quét file tự lọc trước thuế / thuế / sau thuế theo hạng mục (hoặc của cả báo giá) và % VAT",
     "Bảng so sánh trong biên bản thêm dòng Cộng giá trước thuế, Thuế GTGT (%) và Tổng cộng (sau thuế)"
-   ]
-  },
-  {
-   "version": "V22.523",
-   "date": "2026-12-19",
-   "notes": [
-    "Biên bản xét chọn: thêm bảng “📊 Phân tích giá chào” – xếp hạng giá từ thấp đến cao, chênh lệch so với giá thấp nhất (đồng, %), so với giá gói thầu, cảnh báo (thiếu giá, vượt giá gói, ngày báo giá trước thư mời, trùng đơn vị, chưa lưu file) và dòng đề xuất đơn vị chọn",
-    "Mặc định đề xuất đơn vị giá chào thấp nhất (hồ sơ giá thành tự đặt làm nhà thầu của gói); chọn tay đơn vị khác thì có cảnh báo và nút “Chọn đơn vị giá thấp nhất”",
-    "Quét báo giá đọc thêm giá theo từng hạng mục (HẠNG MỤC / Tổng cộng / Làm tròn) và % VAT; bảng so sánh trong biên bản chia theo hạng mục khi các báo giá cùng cấu trúc"
    ]
   }
  ]
