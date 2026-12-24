@@ -1,11 +1,17 @@
 {
- "version": "V22.554",
+ "version": "V22.555",
  "date": "2026-12-24",
  "notes": [
-  "Sổ công tác: 🎤 Giọng nói – nhận dạng trực tiếp tiếng Việt ghi thẳng vào đề mục (Nội dung / Ý kiến theo người phát biểu / Kết luận / Việc cần làm), tự nối lại khi bị ngắt, lệnh nói xuống dòng, dấu chấm, dấu phẩy, dấu hỏi",
-  "Ghi âm cuộc họp (lưu trên máy) → AI chép lời và tách thành các đề mục biên bản; tải file ghi âm"
+  "Điện thoại: khi bàn phím bật thì tạm ẩn thanh menu dưới (không còn nổi lên giữa màn hình), tắt bàn phím thì menu hiện lại cố định ở đáy"
  ],
  "history": [
+  {
+   "version": "V22.555",
+   "date": "2026-12-24",
+   "notes": [
+    "Điện thoại: khi bàn phím bật thì tạm ẩn thanh menu dưới (không còn nổi lên giữa màn hình), tắt bàn phím thì menu hiện lại cố định ở đáy"
+   ]
+  },
   {
    "version": "V22.554",
    "date": "2026-12-24",
@@ -230,15 +236,6 @@
    "date": "2026-12-19",
    "notes": [
     "Biên bản xét chọn (hồ sơ giá thành): nút “+ Thêm báo giá” hoạt động – thêm ô báo giá mới (dùng ô Đơn vị báo giá còn trống hoặc thêm mới), giữ lại để nhập tay hoặc tải file"
-   ]
-  },
-  {
-   "version": "V22.525",
-   "date": "2026-12-19",
-   "notes": [
-    "Quét báo giá ở Biên bản xét chọn (hồ sơ giá thành): lọc từng dòng công việc (khối lượng, đơn giá, thành tiền) và điền đơn giá vào “Giá chào của nhà thầu” – ghép theo tên công tác và khối lượng; đơn giá đã gồm VAT tự quy về giá chưa VAT",
-    "Giá chào của đơn vị ưu tiên tổng giá trong file báo giá (không bị thay bằng giá tính lại từ bảng đơn giá); giá hợp đồng, thương thảo, kết quả lấy theo đơn giá đã điền",
-    "Bảng “Thông tin quét từ … file báo giá”: mở rộng cột Giá chào gồm VAT để xem đủ số"
    ]
   }
  ]
