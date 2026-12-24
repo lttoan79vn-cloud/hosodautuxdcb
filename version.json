@@ -1,10 +1,19 @@
 {
- "version": "V22.553",
- "date": "2026-12-21",
+ "version": "V22.554",
+ "date": "2026-12-24",
  "notes": [
-  "Ô nhập ngày (mọi màn hình, cả Nhật ký CT): gõ trực tiếp ngày tháng năm không còn bị lưu năm sai (VD 27/07/0002) – khi năm chưa gõ đủ 4 chữ số chương trình chờ, không lưu và không mất con trỏ; rời ô mà năm chỉ có 2 chữ số tự hiểu là 20xx (26 → 2026); năm vô lý được tô đỏ nhắc nhập lại"
+  "Sổ công tác: 🎤 Giọng nói – nhận dạng trực tiếp tiếng Việt ghi thẳng vào đề mục (Nội dung / Ý kiến theo người phát biểu / Kết luận / Việc cần làm), tự nối lại khi bị ngắt, lệnh nói xuống dòng, dấu chấm, dấu phẩy, dấu hỏi",
+  "Ghi âm cuộc họp (lưu trên máy) → AI chép lời và tách thành các đề mục biên bản; tải file ghi âm"
  ],
  "history": [
+  {
+   "version": "V22.554",
+   "date": "2026-12-24",
+   "notes": [
+    "Sổ công tác: 🎤 Giọng nói – nhận dạng trực tiếp tiếng Việt ghi thẳng vào đề mục (Nội dung / Ý kiến theo người phát biểu / Kết luận / Việc cần làm), tự nối lại khi bị ngắt, lệnh nói xuống dòng, dấu chấm, dấu phẩy, dấu hỏi",
+    "Ghi âm cuộc họp (lưu trên máy) → AI chép lời và tách thành các đề mục biên bản; tải file ghi âm"
+   ]
+  },
   {
    "version": "V22.553",
    "date": "2026-12-21",
@@ -230,15 +239,6 @@
     "Quét báo giá ở Biên bản xét chọn (hồ sơ giá thành): lọc từng dòng công việc (khối lượng, đơn giá, thành tiền) và điền đơn giá vào “Giá chào của nhà thầu” – ghép theo tên công tác và khối lượng; đơn giá đã gồm VAT tự quy về giá chưa VAT",
     "Giá chào của đơn vị ưu tiên tổng giá trong file báo giá (không bị thay bằng giá tính lại từ bảng đơn giá); giá hợp đồng, thương thảo, kết quả lấy theo đơn giá đã điền",
     "Bảng “Thông tin quét từ … file báo giá”: mở rộng cột Giá chào gồm VAT để xem đủ số"
-   ]
-  },
-  {
-   "version": "V22.524",
-   "date": "2026-12-19",
-   "notes": [
-    "Mỗi báo giá ở Biên bản xét chọn có thêm mục “📄 Nội dung báo giá theo hạng mục”: từng hạng mục với giá trước thuế, thuế VAT, giá sau thuế và dòng tổng cộng; nhập trước thuế tự tính thuế và sau thuế, nhập sau thuế tự tách trước thuế và thuế; ô % VAT riêng từng báo giá",
-    "Giá chào gồm VAT của báo giá tự lấy bằng tổng giá sau thuế các hạng mục; quét file tự lọc trước thuế / thuế / sau thuế theo hạng mục (hoặc của cả báo giá) và % VAT",
-    "Bảng so sánh trong biên bản thêm dòng Cộng giá trước thuế, Thuế GTGT (%) và Tổng cộng (sau thuế)"
    ]
   }
  ]
