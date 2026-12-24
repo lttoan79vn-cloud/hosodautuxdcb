@@ -1,10 +1,19 @@
 {
- "version": "V22.556",
+ "version": "V22.557",
  "date": "2026-12-24",
  "notes": [
-  "Sổ công tác: 📋 Danh mục các cuộc họp, nhật ký, ghi chú đã ghi – theo tháng, mới nhất trước; lọc theo loại, tháng, từ khóa, “Còn việc chưa xong”; bấm dòng để mở; xuất Excel / In"
+  "Sổ công tác: bố trí gọn trên điện thoại – 4 thẻ Sổ / Danh mục / Ghi chú / Tìm, 1 hàng nút tạo mới (+ Họp, + Nhật ký, + Ghi chú, ⇅), thanh công cụ 1 hàng vuốt ngang",
+  "Đổi tên chức năng thành 🎤 Giọng nói thành văn bản, đặt lên đầu thanh công cụ"
  ],
  "history": [
+  {
+   "version": "V22.557",
+   "date": "2026-12-24",
+   "notes": [
+    "Sổ công tác: bố trí gọn trên điện thoại – 4 thẻ Sổ / Danh mục / Ghi chú / Tìm, 1 hàng nút tạo mới (+ Họp, + Nhật ký, + Ghi chú, ⇅), thanh công cụ 1 hàng vuốt ngang",
+    "Đổi tên chức năng thành 🎤 Giọng nói thành văn bản, đặt lên đầu thanh công cụ"
+   ]
+  },
   {
    "version": "V22.556",
    "date": "2026-12-24",
@@ -228,14 +237,6 @@
    "notes": [
     "Thư mời thương thảo hoàn thiện hợp đồng: cập nhật theo mẫu Thư mời 15/9/2026 – tiêu đề “V/v: Thương thảo hoàn thiện Hợp đồng thi công xây dựng. Công trình: …”, Kính gửi, Địa chỉ nhà thầu, Căn cứ Đơn nhận thầu, lời mời đến Phòng PT&QLKCN, Thời gian (từ ngày – đến ngày), Địa điểm; nơi nhận: Như trên, Lưu phòng; không bắt buộc số văn bản",
     "Thẻ nhập mới: Thương thảo từ ngày / đến ngày, địa điểm, loại hợp đồng, dòng căn cứ; vẫn có thể chọn “Dùng mẫu cũ”"
-   ]
-  },
-  {
-   "version": "V22.527",
-   "date": "2026-12-19",
-   "notes": [
-    "Biên bản xét chọn và các văn bản sau: Thư mời báo giá chọn “không lấy số” hoặc để trống số thì phần căn cứ bỏ hẳn cụm “số ……”, chỉ ghi ngày (VD: “Căn cứ Thư mời báo giá ngày 03 tháng 11 năm 2026 …”)",
-    "Số / ngày thư mời nhập ở Biên bản xét chọn nay kết hợp đúng với văn bản Thư mời báo giá của gói (thiếu số thì lấy theo thư mời, thư mời không số thì không in số)"
    ]
   }
  ]
