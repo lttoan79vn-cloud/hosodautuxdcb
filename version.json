@@ -1,11 +1,21 @@
 {
- "version": "V22.557",
- "date": "2026-12-24",
+ "version": "V22.558",
+ "date": "2026-12-26",
  "notes": [
-  "Sổ công tác: bố trí gọn trên điện thoại – 4 thẻ Sổ / Danh mục / Ghi chú / Tìm, 1 hàng nút tạo mới (+ Họp, + Nhật ký, + Ghi chú, ⇅), thanh công cụ 1 hàng vuốt ngang",
-  "Đổi tên chức năng thành 🎤 Giọng nói thành văn bản, đặt lên đầu thanh công cụ"
+  "Nút / vuốt Quay lại trên điện thoại: đóng cửa sổ đang mở (hộp thoại, phân quyền, kết quả đọc file…); không có cửa sổ thì về thẻ xem trước đó",
+  "Nhật ký CT trên điện thoại: sửa lỗi thanh menu dưới bị ẩn luôn sau khi gõ trong khung nhật ký",
+  "Phân quyền trên điện thoại: bảng vuốt ngang xem hết, cột Quyền luôn hiện bên phải (trước bị ẩn mất), nút Lưu luôn ở đáy"
  ],
  "history": [
+  {
+   "version": "V22.558",
+   "date": "2026-12-26",
+   "notes": [
+    "Nút / vuốt Quay lại trên điện thoại: đóng cửa sổ đang mở (hộp thoại, phân quyền, kết quả đọc file…); không có cửa sổ thì về thẻ xem trước đó",
+    "Nhật ký CT trên điện thoại: sửa lỗi thanh menu dưới bị ẩn luôn sau khi gõ trong khung nhật ký",
+    "Phân quyền trên điện thoại: bảng vuốt ngang xem hết, cột Quyền luôn hiện bên phải (trước bị ẩn mất), nút Lưu luôn ở đáy"
+   ]
+  },
   {
    "version": "V22.557",
    "date": "2026-12-24",
@@ -229,14 +239,6 @@
    "notes": [
     "Biên bản thương thảo, hoàn thiện hợp đồng (hồ sơ giá thành): mục 1. Nội dung hợp đồng chỉ nêu tóm tắt giá trị từng hạng mục (giá trị trước thuế, thuế VAT, giá trị sau thuế, tổng cộng, bằng chữ); bảng khối lượng – đơn giá chi tiết chuyển sang Phụ lục cuối biên bản (trang mới)",
     "Có ô chọn “Đặt bảng khối lượng – đơn giá chi tiết ngay trong nội dung biên bản” để dùng lại cách cũ"
-   ]
-  },
-  {
-   "version": "V22.528",
-   "date": "2026-12-19",
-   "notes": [
-    "Thư mời thương thảo hoàn thiện hợp đồng: cập nhật theo mẫu Thư mời 15/9/2026 – tiêu đề “V/v: Thương thảo hoàn thiện Hợp đồng thi công xây dựng. Công trình: …”, Kính gửi, Địa chỉ nhà thầu, Căn cứ Đơn nhận thầu, lời mời đến Phòng PT&QLKCN, Thời gian (từ ngày – đến ngày), Địa điểm; nơi nhận: Như trên, Lưu phòng; không bắt buộc số văn bản",
-    "Thẻ nhập mới: Thương thảo từ ngày / đến ngày, địa điểm, loại hợp đồng, dòng căn cứ; vẫn có thể chọn “Dùng mẫu cũ”"
    ]
   }
  ]
