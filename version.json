@@ -1,12 +1,17 @@
 {
- "version": "V22.558",
+ "version": "V22.559",
  "date": "2026-12-26",
  "notes": [
-  "Nút / vuốt Quay lại trên điện thoại: đóng cửa sổ đang mở (hộp thoại, phân quyền, kết quả đọc file…); không có cửa sổ thì về thẻ xem trước đó",
-  "Nhật ký CT trên điện thoại: sửa lỗi thanh menu dưới bị ẩn luôn sau khi gõ trong khung nhật ký",
-  "Phân quyền trên điện thoại: bảng vuốt ngang xem hết, cột Quyền luôn hiện bên phải (trước bị ẩn mất), nút Lưu luôn ở đáy"
+  "Đọc file tiến độ Excel: nhận các thanh tiến độ vẽ bằng đường kẻ / hình (không tô màu ô) – file .xls và .xlsx; bỏ cột thứ 7, CN và cột ngày lễ gộp dọc khi tính ngày (trước chỉ đọc được 3/28 hạng mục, sai ngày)"
  ],
  "history": [
+  {
+   "version": "V22.559",
+   "date": "2026-12-26",
+   "notes": [
+    "Đọc file tiến độ Excel: nhận các thanh tiến độ vẽ bằng đường kẻ / hình (không tô màu ô) – file .xls và .xlsx; bỏ cột thứ 7, CN và cột ngày lễ gộp dọc khi tính ngày (trước chỉ đọc được 3/28 hạng mục, sai ngày)"
+   ]
+  },
   {
    "version": "V22.558",
    "date": "2026-12-26",
@@ -231,14 +236,6 @@
    "date": "2026-12-19",
    "notes": [
     "Thư mời thương thảo: thêm dòng “Trân trọng./.” khóa văn bản sau dòng Địa điểm"
-   ]
-  },
-  {
-   "version": "V22.529",
-   "date": "2026-12-19",
-   "notes": [
-    "Biên bản thương thảo, hoàn thiện hợp đồng (hồ sơ giá thành): mục 1. Nội dung hợp đồng chỉ nêu tóm tắt giá trị từng hạng mục (giá trị trước thuế, thuế VAT, giá trị sau thuế, tổng cộng, bằng chữ); bảng khối lượng – đơn giá chi tiết chuyển sang Phụ lục cuối biên bản (trang mới)",
-    "Có ô chọn “Đặt bảng khối lượng – đơn giá chi tiết ngay trong nội dung biên bản” để dùng lại cách cũ"
    ]
   }
  ]
