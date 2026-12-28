@@ -1,10 +1,17 @@
 {
- "version": "V22.559",
- "date": "2026-12-26",
+ "version": "V22.560",
+ "date": "2026-12-28",
  "notes": [
-  "Đọc file tiến độ Excel: nhận các thanh tiến độ vẽ bằng đường kẻ / hình (không tô màu ô) – file .xls và .xlsx; bỏ cột thứ 7, CN và cột ngày lễ gộp dọc khi tính ngày (trước chỉ đọc được 3/28 hạng mục, sai ngày)"
+  "Sổ công tác: bỏ nút “+ Ghi chú dán” trùng trên thanh menu – tạo ghi chú dán ở thẻ 🟨 Ghi chú dán (ô “+ Ghi chú dán mới”)"
  ],
  "history": [
+  {
+   "version": "V22.560",
+   "date": "2026-12-28",
+   "notes": [
+    "Sổ công tác: bỏ nút “+ Ghi chú dán” trùng trên thanh menu – tạo ghi chú dán ở thẻ 🟨 Ghi chú dán (ô “+ Ghi chú dán mới”)"
+   ]
+  },
   {
    "version": "V22.559",
    "date": "2026-12-26",
@@ -229,13 +236,6 @@
     "Quét báo giá → bảng giá chào của nhà thầu: ghép đơn giá theo đúng từng hạng mục và thứ tự dòng (không ghép nhầm công việc trùng tên ở hạng mục khác); xóa đơn giá cũ của đơn vị trước khi điền lại",
     "Giá trị hợp đồng (BB thương thảo, tờ trình, quyết định, hợp đồng): lệch nhỏ do quy đơn giá gồm VAT → thêm dòng “Làm tròn” bằng đúng giá chào của đơn vị được chọn",
     "Cảnh báo ở BB thương thảo và bảng phân tích giá chào khi giá trị hợp đồng lệch giá chào của đơn vị được chọn: bảng so sánh theo từng hạng mục và số dòng chưa có đơn giá"
-   ]
-  },
-  {
-   "version": "V22.530",
-   "date": "2026-12-19",
-   "notes": [
-    "Thư mời thương thảo: thêm dòng “Trân trọng./.” khóa văn bản sau dòng Địa điểm"
    ]
   }
  ]
