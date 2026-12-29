@@ -1,10 +1,19 @@
 {
- "version": "V22.560",
- "date": "2026-12-28",
+ "version": "V22.561",
+ "date": "2026-12-29",
  "notes": [
-  "Sổ công tác: bỏ nút “+ Ghi chú dán” trùng trên thanh menu – tạo ghi chú dán ở thẻ 🟨 Ghi chú dán (ô “+ Ghi chú dán mới”)"
+  "Lập kế hoạch: gói đã liên kết hồ sơ PHR tự lấy giá trị – dự toán duyệt (giá gói / tổng dự toán), giá trúng thầu – hợp đồng, giá nghiệm thu; ghi “từ hồ sơ PHR”, hồ sơ đổi giá thì tự cập nhật, nhập tay thì giữ số đã nhập",
+  "Tự lưu hồ sơ sau 20 giây kể từ lần sửa cuối (trước 7 phút); kế hoạch, cấu hình lưu ngay sau 1 giây"
  ],
  "history": [
+  {
+   "version": "V22.561",
+   "date": "2026-12-29",
+   "notes": [
+    "Lập kế hoạch: gói đã liên kết hồ sơ PHR tự lấy giá trị – dự toán duyệt (giá gói / tổng dự toán), giá trúng thầu – hợp đồng, giá nghiệm thu; ghi “từ hồ sơ PHR”, hồ sơ đổi giá thì tự cập nhật, nhập tay thì giữ số đã nhập",
+    "Tự lưu hồ sơ sau 20 giây kể từ lần sửa cuối (trước 7 phút); kế hoạch, cấu hình lưu ngay sau 1 giây"
+   ]
+  },
   {
    "version": "V22.560",
    "date": "2026-12-28",
@@ -227,15 +236,6 @@
    "notes": [
     "Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu (hồ sơ giá thành): mục “Chi tiết giá trúng thầu” chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế) giống Biên bản thương thảo; bảng khối lượng – đơn giá chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo Tờ trình / Quyết định số … ngày …)",
     "Bảng khối lượng – đơn giá: nới rộng cột ĐVT và SL, không còn bị mất / chồng chữ, số (VD 106,893; 100m3/1km)"
-   ]
-  },
-  {
-   "version": "V22.531",
-   "date": "2026-12-19",
-   "notes": [
-    "Quét báo giá → bảng giá chào của nhà thầu: ghép đơn giá theo đúng từng hạng mục và thứ tự dòng (không ghép nhầm công việc trùng tên ở hạng mục khác); xóa đơn giá cũ của đơn vị trước khi điền lại",
-    "Giá trị hợp đồng (BB thương thảo, tờ trình, quyết định, hợp đồng): lệch nhỏ do quy đơn giá gồm VAT → thêm dòng “Làm tròn” bằng đúng giá chào của đơn vị được chọn",
-    "Cảnh báo ở BB thương thảo và bảng phân tích giá chào khi giá trị hợp đồng lệch giá chào của đơn vị được chọn: bảng so sánh theo từng hạng mục và số dòng chưa có đơn giá"
    ]
   }
  ]
