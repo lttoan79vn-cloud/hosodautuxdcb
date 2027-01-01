@@ -1,14 +1,27 @@
 {
- "version": "V22.567",
+ "version": "V22.568",
  "date": "2027-01-01",
  "notes": [
-  "Menu cấp 2 đóng / mở bằng cách trượt sang trái, phần nội dung giãn theo (máy tính, máy tính bảng, điện thoại)",
-  "Nhắc việc qua tin nhắn: nút 📨 Nhắc việc ở Lịch công tác và Việc giao – mỗi thành viên nhận tin riêng gồm việc quá hạn, sắp đến hạn; có thể bật tự động gửi mỗi ngày làm việc",
-  "Giao việc mới: tự gửi tin nhắn cho người thực hiện và người phối hợp; khi báo cáo hoàn thành, kết quả được gửi lại cho người giao",
-  "Việc giao được tính vào KPI: tiêu chí “Kế hoạch, việc giao đúng tiến độ” gồm cả gói kế hoạch và việc giao riêng; báo cáo có thêm cột Việc giao",
-  "Soạn thảo văn bản: nút 📎 Theo mẫu + AI – tải file Word mẫu, phân tích bố cục, AI hoàn chỉnh văn bản đang soạn, kiểm tra thể thức; có nút ↶ Trả lại bản trước"
+  "Điện thoại: menu Nhật ký (Hồ Sơ CT … Ảnh) nằm sát menu chính, không còn khoảng trống ở giữa",
+  "Điện thoại: bấm một mục ở menu cấp 1 thì menu cấp 2 nổi lên ngay tại vị trí mục đó, các dòng hiện lần lượt; bỏ dãy nút ngang phía trên",
+  "Menu cấp 2 mở và đóng chậm hơn để thấy rõ chuyển động; chạm ra ngoài để đóng, kể cả khi đang ở Nhật ký công trình",
+  "Đổi tên menu “Việc giao” thành “Giao việc”; bỏ nút Lịch công tác trong Tổng quan",
+  "Lịch công tác thiết kế lại theo khung giao diện mới: 4 thẻ Lịch tuần, Lịch tháng, Việc được giao, Nhắc việc; lịch tuần mỗi ngày một dòng, trên điện thoại chọn ngày để xem việc",
+  "Nhật ký trên máy tính bảng không còn che thanh tiêu đề"
  ],
  "history": [
+  {
+   "version": "V22.568",
+   "date": "2027-01-01",
+   "notes": [
+    "Điện thoại: menu Nhật ký (Hồ Sơ CT … Ảnh) nằm sát menu chính, không còn khoảng trống ở giữa",
+    "Điện thoại: bấm một mục ở menu cấp 1 thì menu cấp 2 nổi lên ngay tại vị trí mục đó, các dòng hiện lần lượt; bỏ dãy nút ngang phía trên",
+    "Menu cấp 2 mở và đóng chậm hơn để thấy rõ chuyển động; chạm ra ngoài để đóng, kể cả khi đang ở Nhật ký công trình",
+    "Đổi tên menu “Việc giao” thành “Giao việc”; bỏ nút Lịch công tác trong Tổng quan",
+    "Lịch công tác thiết kế lại theo khung giao diện mới: 4 thẻ Lịch tuần, Lịch tháng, Việc được giao, Nhắc việc; lịch tuần mỗi ngày một dòng, trên điện thoại chọn ngày để xem việc",
+    "Nhật ký trên máy tính bảng không còn che thanh tiêu đề"
+   ]
+  },
   {
    "version": "V22.567",
    "date": "2027-01-01",
@@ -238,14 +251,6 @@
    "date": "2026-12-20",
    "notes": [
     "Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"
-   ]
-  },
-  {
-   "version": "V22.538",
-   "date": "2026-12-20",
-   "notes": [
-    "Biên bản nghiệm thu hoàn thành (XD và thiết bị): thành phần Đơn vị sử dụng ghi theo từng đơn vị trong bảng thành phần (* Đội ĐSX Nhà Nai: – Ông (Bà) …; * Đội SX Bố Lá: …); tên đơn vị ở câu “… đồng ý nhận bàn giao” lấy theo các đơn vị này",
-    "Chữ ký đồng bộ với thành phần ghi trong biên bản (như Biên bản kiểm tra): mỗi đại diện đơn vị sử dụng ký dưới tên đơn vị của mình (ĐD ĐỘI ĐSX NHÀ NAI …), các phòng chuyên môn theo thành phần Chủ đầu tư; lãnh đạo ký = lãnh đạo ghi trong thành phần; tối đa 3 người / hàng"
    ]
   }
  ]
