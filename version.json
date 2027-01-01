@@ -1,12 +1,21 @@
 {
- "version": "V22.563",
+ "version": "V22.564",
  "date": "2027-01-01",
  "notes": [
-  "Soạn hồ sơ rộng hơn: menu cấp 2 tự ẩn ở Soạn hồ sơ, Soạn thảo văn bản; bấm lại nhóm ở cột xanh để mở nhanh (tự đóng sau khi chọn); ở trang khác có nút « thu gọn",
-  "Sửa lỗi nội dung tràn ra ngoài màn hình (Lập kế hoạch, Báo cáo, Soạn thảo văn bản, bảng trong Soạn hồ sơ trên máy tính bảng, điện thoại) – bảng rộng vuốt ngang trong khung",
-  "Cân lại cỡ chữ ô nhập liệu Soạn hồ sơ (15px), cột menu gọn hơn; bỏ dòng cảnh báo “Thanh menu ngang chưa hiển thị”"
+  "Soạn hồ sơ: thanh công cụ ngang – ☰ Các bước (ẩn/hiện danh sách hồ sơ và các bước), tên hồ sơ › bước đang soạn, ‹ Trước / Sau ›, bố cục Nhập · Nhập + Xem · Xem, cỡ chữ nhập liệu A− / A+",
+  "Khung xem văn bản: Vừa khung phóng tới 150% cho chữ to, rộng hết khung; lề khung xem hẹp lại",
+  "Chữ danh sách các bước to hơn (14px)"
  ],
  "history": [
+  {
+   "version": "V22.564",
+   "date": "2027-01-01",
+   "notes": [
+    "Soạn hồ sơ: thanh công cụ ngang – ☰ Các bước (ẩn/hiện danh sách hồ sơ và các bước), tên hồ sơ › bước đang soạn, ‹ Trước / Sau ›, bố cục Nhập · Nhập + Xem · Xem, cỡ chữ nhập liệu A− / A+",
+    "Khung xem văn bản: Vừa khung phóng tới 150% cho chữ to, rộng hết khung; lề khung xem hẹp lại",
+    "Chữ danh sách các bước to hơn (14px)"
+   ]
+  },
   {
    "version": "V22.563",
    "date": "2027-01-01",
@@ -231,14 +240,6 @@
    "date": "2026-12-19",
    "notes": [
     "Biên bản xét chọn: hàng tiêu đề mỗi báo giá (Báo giá N, Chọn, Thấp nhất, Tải file / Tải lại, ✓ File ×, 🗑 xóa) gọn lại, nằm trên cùng 1 hàng"
-   ]
-  },
-  {
-   "version": "V22.534",
-   "date": "2026-12-19",
-   "notes": [
-    "Rà soát, chuẩn lại giá trị giữa Biên bản xét chọn và Biên bản thương thảo (hồ sơ giá thành): nút “🔄 Chuẩn lại đơn giá theo các file báo giá đã lưu” – đọc lại các file báo giá đã lưu trong hồ sơ, điền lại toàn bộ đơn giá từng công việc, giá theo hạng mục, % VAT; báo kết quả từng đơn vị và còn lệch bao nhiêu",
-    "Khi mở Biên bản thương thảo / Biên bản xét chọn mà giá trị hợp đồng lệch giá chào của đơn vị được chọn → tự chuẩn lại một lần từ file báo giá đã lưu"
    ]
   }
  ]
