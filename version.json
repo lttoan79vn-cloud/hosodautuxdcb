@@ -1,11 +1,17 @@
 {
- "version": "V22.565",
+ "version": "V22.566",
  "date": "2027-01-01",
  "notes": [
-  "Khôi phục menu như bản V22.563 (bỏ thanh công cụ ngang trong Soạn hồ sơ; cột danh sách hồ sơ và các bước luôn hiện)",
-  "Các bước soạn hồ sơ trình bày theo giai đoạn: mỗi giai đoạn một thẻ có số thứ tự (xanh = xong hết, vàng = đang làm), số bước đã xong; bước đã xong chấm xanh, bước đang mở tô xanh nhạt"
+  "Bấm một nhóm ở cột xanh (Hồ sơ, Kế hoạch…) → hiện menu cấp 2 của nhóm, chưa chuyển trang; chọn mục ở menu cấp 2 mới mở chức năng, sau đó menu cấp 2 tự ẩn (Soạn hồ sơ) – bấm lại nhóm để đóng"
  ],
  "history": [
+  {
+   "version": "V22.566",
+   "date": "2027-01-01",
+   "notes": [
+    "Bấm một nhóm ở cột xanh (Hồ sơ, Kế hoạch…) → hiện menu cấp 2 của nhóm, chưa chuyển trang; chọn mục ở menu cấp 2 mới mở chức năng, sau đó menu cấp 2 tự ẩn (Soạn hồ sơ) – bấm lại nhóm để đóng"
+   ]
+  },
   {
    "version": "V22.565",
    "date": "2027-01-01",
@@ -232,14 +238,6 @@
    "date": "2026-12-19",
    "notes": [
     "Tổng quan: cột Tiến độ văn bản hiện tóm tắt quy trình của từng hồ sơ (hình thức lựa chọn nhà thầu, số gói, không BB xét chọn / không TM thương thảo, số bước bỏ qua) – lý do tổng số văn bản khác nhau; di chuột vào “x/y văn bản ⓘ” để xem danh sách các bước (✓ đã ban hành, ○ chưa)"
-   ]
-  },
-  {
-   "version": "V22.536",
-   "date": "2026-12-19",
-   "notes": [
-    "Sửa lệch giá trị hợp đồng so với giá chào của đơn vị được chọn: nguyên nhân là danh mục / khối lượng dự toán khác bảng đơn nhận thầu của nhà thầu (dòng nhà thầu có mà dự toán không có, khối lượng khác) → giá trị hợp đồng, bảng khối lượng – đơn giá (BB thương thảo, tờ trình, quyết định, hợp đồng) nay lấy theo đúng bảng đơn nhận thầu / báo giá đã quét của đơn vị được chọn",
-    "Quét báo giá: tách đúng cột ĐVT; khối lượng đọc lệch tự sửa theo thành tiền ÷ đơn giá; có ô chọn quay lại cách tính theo danh mục dự toán × đơn giá"
    ]
   }
  ]
