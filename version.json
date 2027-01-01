@@ -1,11 +1,21 @@
 {
- "version": "V22.561",
- "date": "2026-12-29",
+ "version": "V22.562",
+ "date": "2027-01-01",
  "notes": [
-  "Lập kế hoạch: gói đã liên kết hồ sơ PHR tự lấy giá trị – dự toán duyệt (giá gói / tổng dự toán), giá trúng thầu – hợp đồng, giá nghiệm thu; ghi “từ hồ sơ PHR”, hồ sơ đổi giá thì tự cập nhật, nhập tay thì giữ số đã nhập",
-  "Tự lưu hồ sơ sau 20 giây kể từ lần sửa cuối (trước 7 phút); kế hoạch, cấu hình lưu ngay sau 1 giây"
+  "Giao diện mới – menu 3 cấp cho máy tính, máy tính bảng, điện thoại: cấp 1 gồm 7 nhóm (Tổng quan · Việc giao · Hồ sơ · Kế hoạch · Hiện trường · Tiện ích · Trợ giúp) màu xanh VRG; cấp 2 cột trắng (màn hình rộng) hoặc hàng nút ngang; cấp 3 là các thẻ trong trang",
+  "Ô tìm kiếm chung trên thanh đầu (Ctrl+K): tìm chức năng và hồ sơ",
+  "Phông chữ Roboto, màu chủ đạo xanh VRG; thanh đầu gọn trên điện thoại và máy tính bảng"
  ],
  "history": [
+  {
+   "version": "V22.562",
+   "date": "2027-01-01",
+   "notes": [
+    "Giao diện mới – menu 3 cấp cho máy tính, máy tính bảng, điện thoại: cấp 1 gồm 7 nhóm (Tổng quan · Việc giao · Hồ sơ · Kế hoạch · Hiện trường · Tiện ích · Trợ giúp) màu xanh VRG; cấp 2 cột trắng (màn hình rộng) hoặc hàng nút ngang; cấp 3 là các thẻ trong trang",
+    "Ô tìm kiếm chung trên thanh đầu (Ctrl+K): tìm chức năng và hồ sơ",
+    "Phông chữ Roboto, màu chủ đạo xanh VRG; thanh đầu gọn trên điện thoại và máy tính bảng"
+   ]
+  },
   {
    "version": "V22.561",
    "date": "2026-12-29",
@@ -228,14 +238,6 @@
    "notes": [
     "Áp dụng chung cho các văn bản có bảng khối lượng – đơn giá (hồ sơ giá thành XD và thiết bị): Tờ trình / Quyết định phê duyệt dự toán (dự toán theo báo giá), Biên bản thương thảo, Tờ trình / Quyết định kết quả (cả mua sắm nhỏ lẻ), Hợp đồng – nội dung chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế); bảng chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo … số … ngày …)",
     "Bảng ngắn (≤ 8 dòng, 1 hạng mục) vẫn để nguyên trong nội dung; dự toán theo định mức giữ bảng tổng hợp chi phí như cũ"
-   ]
-  },
-  {
-   "version": "V22.532",
-   "date": "2026-12-19",
-   "notes": [
-    "Tờ trình và Quyết định phê duyệt kết quả lựa chọn nhà thầu (hồ sơ giá thành): mục “Chi tiết giá trúng thầu” chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế) giống Biên bản thương thảo; bảng khối lượng – đơn giá chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo Tờ trình / Quyết định số … ngày …)",
-    "Bảng khối lượng – đơn giá: nới rộng cột ĐVT và SL, không còn bị mất / chồng chữ, số (VD 106,893; 100m3/1km)"
    ]
   }
  ]
