@@ -1,12 +1,21 @@
 {
- "version": "V22.562",
+ "version": "V22.563",
  "date": "2027-01-01",
  "notes": [
-  "Giao diện mới – menu 3 cấp cho máy tính, máy tính bảng, điện thoại: cấp 1 gồm 7 nhóm (Tổng quan · Việc giao · Hồ sơ · Kế hoạch · Hiện trường · Tiện ích · Trợ giúp) màu xanh VRG; cấp 2 cột trắng (màn hình rộng) hoặc hàng nút ngang; cấp 3 là các thẻ trong trang",
-  "Ô tìm kiếm chung trên thanh đầu (Ctrl+K): tìm chức năng và hồ sơ",
-  "Phông chữ Roboto, màu chủ đạo xanh VRG; thanh đầu gọn trên điện thoại và máy tính bảng"
+  "Soạn hồ sơ rộng hơn: menu cấp 2 tự ẩn ở Soạn hồ sơ, Soạn thảo văn bản; bấm lại nhóm ở cột xanh để mở nhanh (tự đóng sau khi chọn); ở trang khác có nút « thu gọn",
+  "Sửa lỗi nội dung tràn ra ngoài màn hình (Lập kế hoạch, Báo cáo, Soạn thảo văn bản, bảng trong Soạn hồ sơ trên máy tính bảng, điện thoại) – bảng rộng vuốt ngang trong khung",
+  "Cân lại cỡ chữ ô nhập liệu Soạn hồ sơ (15px), cột menu gọn hơn; bỏ dòng cảnh báo “Thanh menu ngang chưa hiển thị”"
  ],
  "history": [
+  {
+   "version": "V22.563",
+   "date": "2027-01-01",
+   "notes": [
+    "Soạn hồ sơ rộng hơn: menu cấp 2 tự ẩn ở Soạn hồ sơ, Soạn thảo văn bản; bấm lại nhóm ở cột xanh để mở nhanh (tự đóng sau khi chọn); ở trang khác có nút « thu gọn",
+    "Sửa lỗi nội dung tràn ra ngoài màn hình (Lập kế hoạch, Báo cáo, Soạn thảo văn bản, bảng trong Soạn hồ sơ trên máy tính bảng, điện thoại) – bảng rộng vuốt ngang trong khung",
+    "Cân lại cỡ chữ ô nhập liệu Soạn hồ sơ (15px), cột menu gọn hơn; bỏ dòng cảnh báo “Thanh menu ngang chưa hiển thị”"
+   ]
+  },
   {
    "version": "V22.562",
    "date": "2027-01-01",
@@ -230,14 +239,6 @@
    "notes": [
     "Rà soát, chuẩn lại giá trị giữa Biên bản xét chọn và Biên bản thương thảo (hồ sơ giá thành): nút “🔄 Chuẩn lại đơn giá theo các file báo giá đã lưu” – đọc lại các file báo giá đã lưu trong hồ sơ, điền lại toàn bộ đơn giá từng công việc, giá theo hạng mục, % VAT; báo kết quả từng đơn vị và còn lệch bao nhiêu",
     "Khi mở Biên bản thương thảo / Biên bản xét chọn mà giá trị hợp đồng lệch giá chào của đơn vị được chọn → tự chuẩn lại một lần từ file báo giá đã lưu"
-   ]
-  },
-  {
-   "version": "V22.533",
-   "date": "2026-12-19",
-   "notes": [
-    "Áp dụng chung cho các văn bản có bảng khối lượng – đơn giá (hồ sơ giá thành XD và thiết bị): Tờ trình / Quyết định phê duyệt dự toán (dự toán theo báo giá), Biên bản thương thảo, Tờ trình / Quyết định kết quả (cả mua sắm nhỏ lẻ), Hợp đồng – nội dung chỉ nêu bảng tóm tắt theo hạng mục (trước thuế, thuế VAT, sau thuế); bảng chi tiết chuyển thành Phụ lục cuối văn bản (Kèm theo … số … ngày …)",
-    "Bảng ngắn (≤ 8 dòng, 1 hạng mục) vẫn để nguyên trong nội dung; dự toán theo định mức giữ bảng tổng hợp chi phí như cũ"
    ]
   }
  ]
