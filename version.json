@@ -1,10 +1,25 @@
 {
- "version": "V22.566",
+ "version": "V22.567",
  "date": "2027-01-01",
  "notes": [
-  "Bấm một nhóm ở cột xanh (Hồ sơ, Kế hoạch…) → hiện menu cấp 2 của nhóm, chưa chuyển trang; chọn mục ở menu cấp 2 mới mở chức năng, sau đó menu cấp 2 tự ẩn (Soạn hồ sơ) – bấm lại nhóm để đóng"
+  "Menu cấp 2 đóng / mở bằng cách trượt sang trái, phần nội dung giãn theo (máy tính, máy tính bảng, điện thoại)",
+  "Nhắc việc qua tin nhắn: nút 📨 Nhắc việc ở Lịch công tác và Việc giao – mỗi thành viên nhận tin riêng gồm việc quá hạn, sắp đến hạn; có thể bật tự động gửi mỗi ngày làm việc",
+  "Giao việc mới: tự gửi tin nhắn cho người thực hiện và người phối hợp; khi báo cáo hoàn thành, kết quả được gửi lại cho người giao",
+  "Việc giao được tính vào KPI: tiêu chí “Kế hoạch, việc giao đúng tiến độ” gồm cả gói kế hoạch và việc giao riêng; báo cáo có thêm cột Việc giao",
+  "Soạn thảo văn bản: nút 📎 Theo mẫu + AI – tải file Word mẫu, phân tích bố cục, AI hoàn chỉnh văn bản đang soạn, kiểm tra thể thức; có nút ↶ Trả lại bản trước"
  ],
  "history": [
+  {
+   "version": "V22.567",
+   "date": "2027-01-01",
+   "notes": [
+    "Menu cấp 2 đóng / mở bằng cách trượt sang trái, phần nội dung giãn theo (máy tính, máy tính bảng, điện thoại)",
+    "Nhắc việc qua tin nhắn: nút 📨 Nhắc việc ở Lịch công tác và Việc giao – mỗi thành viên nhận tin riêng gồm việc quá hạn, sắp đến hạn; có thể bật tự động gửi mỗi ngày làm việc",
+    "Giao việc mới: tự gửi tin nhắn cho người thực hiện và người phối hợp; khi báo cáo hoàn thành, kết quả được gửi lại cho người giao",
+    "Việc giao được tính vào KPI: tiêu chí “Kế hoạch, việc giao đúng tiến độ” gồm cả gói kế hoạch và việc giao riêng; báo cáo có thêm cột Việc giao",
+    "Soạn thảo văn bản: nút 📎 Theo mẫu + AI – tải file Word mẫu, phân tích bố cục, AI hoàn chỉnh văn bản đang soạn, kiểm tra thể thức; có nút ↶ Trả lại bản trước"
+   ]
+  },
   {
    "version": "V22.566",
    "date": "2027-01-01",
@@ -231,13 +246,6 @@
    "notes": [
     "Biên bản nghiệm thu hoàn thành (XD và thiết bị): thành phần Đơn vị sử dụng ghi theo từng đơn vị trong bảng thành phần (* Đội ĐSX Nhà Nai: – Ông (Bà) …; * Đội SX Bố Lá: …); tên đơn vị ở câu “… đồng ý nhận bàn giao” lấy theo các đơn vị này",
     "Chữ ký đồng bộ với thành phần ghi trong biên bản (như Biên bản kiểm tra): mỗi đại diện đơn vị sử dụng ký dưới tên đơn vị của mình (ĐD ĐỘI ĐSX NHÀ NAI …), các phòng chuyên môn theo thành phần Chủ đầu tư; lãnh đạo ký = lãnh đạo ghi trong thành phần; tối đa 3 người / hàng"
-   ]
-  },
-  {
-   "version": "V22.537",
-   "date": "2026-12-19",
-   "notes": [
-    "Tổng quan: cột Tiến độ văn bản hiện tóm tắt quy trình của từng hồ sơ (hình thức lựa chọn nhà thầu, số gói, không BB xét chọn / không TM thương thảo, số bước bỏ qua) – lý do tổng số văn bản khác nhau; di chuột vào “x/y văn bản ⓘ” để xem danh sách các bước (✓ đã ban hành, ○ chưa)"
    ]
   }
  ]
