@@ -1,15 +1,19 @@
 {
- "version": "V22.569",
+ "version": "V22.570",
  "date": "2027-01-02",
  "notes": [
-  "Nút Thoát chỉ còn một biểu tượng",
-  "Giọng nói: chế độ mới “Phòng họp” nghe được giọng ở xa – tắt bộ lọc xóa giọng xa, tự khuếch đại, có thanh báo mức âm; AI chép lời theo từng đoạn 20–50 giây, đồng thời lưu bản ghi âm trên máy",
-  "Chuyển sang mục khác vẫn nghe tiếp, có nút nổi để quay lại; dừng xong bấm “Tổng hợp thành biên bản” để tách ý kiến, kết luận, việc cần làm",
-  "Chế độ “Nói gần”: không mất câu cuối khi bị ngắt, nối lại nhanh hơn",
-  "Sổ công tác trên điện thoại gọn lại: một hàng mục và nút ＋; khi viết trang thì ẩn hàng này; bảng giọng nói thu còn 3 dòng",
-  "Danh mục: lọc bằng ô chọn, thẻ ngắn gọn, bỏ chữ mẫu, trang chưa đặt tên hiện theo giờ ngày họp"
+  "Điện thoại: thanh menu dưới luôn nằm sát đáy màn hình – sửa lỗi sau khi nhập liệu và tắt bàn phím, thanh menu và nút Trợ lý AI nổi lên giữa màn hình",
+  "Khi bàn phím bật, nút Trợ lý AI tạm ẩn để không che ô nhập"
  ],
  "history": [
+  {
+   "version": "V22.570",
+   "date": "2027-01-02",
+   "notes": [
+    "Điện thoại: thanh menu dưới luôn nằm sát đáy màn hình – sửa lỗi sau khi nhập liệu và tắt bàn phím, thanh menu và nút Trợ lý AI nổi lên giữa màn hình",
+    "Khi bàn phím bật, nút Trợ lý AI tạm ẩn để không che ô nhập"
+   ]
+  },
   {
    "version": "V22.569",
    "date": "2027-01-02",
@@ -247,15 +251,6 @@
     "Quét báo giá – giá theo hạng mục: nhận đúng dòng tổng của hạng mục dạng “Tổng cộng: …”, “Cộng hạng mục”, “Tổng giá trị”… (trước đây dòng “Tổng cộng: …” làm kết thúc hạng mục nên giá hạng mục bị lấy từ các dòng đọc được → thấp hơn đơn nhận thầu)",
     "Đối chiếu tổng từng hạng mục với cộng các dòng công việc (có / chưa VAT); loại tổng toàn báo giá bị nhận nhầm vào hạng mục cuối",
     "Giá chào của đơn vị giữ đúng tổng ghi trong file báo giá (không bị thay bằng tổng các hạng mục); chỉ lấy theo hạng mục khi người dùng sửa hạng mục; cảnh báo đỏ khi tổng các hạng mục khác giá chào"
-   ]
-  },
-  {
-   "version": "V22.540",
-   "date": "2026-12-20",
-   "notes": [
-    "Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)",
-    "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc",
-    "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"
    ]
   }
  ]
