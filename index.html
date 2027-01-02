@@ -9743,7 +9743,7 @@ async function phrEslOpen(force) {
      (lưu hồ sơ đang mở trước rồi tải lại). Dữ liệu (trình duyệt / thư mục / Drive) giữ nguyên.
    - Mở từ tệp HTML trên máy: báo có bản mới, tải tệp mới về để lưu đè tệp cũ.
    - Sau khi cập nhật: hiện "Có gì mới". */
-const PHR_VERSION = 'V22.568', PHR_VERSION_DATE = '2027-01-01', PHR_VERSION_HIST = [{"version": "V22.568", "date": "2027-01-01", "notes": ["Điện thoại: menu Nhật ký (Hồ Sơ CT … Ảnh) nằm sát menu chính, không còn khoảng trống ở giữa", "Điện thoại: bấm một mục ở menu cấp 1 thì menu cấp 2 nổi lên ngay tại vị trí mục đó, các dòng hiện lần lượt; bỏ dãy nút ngang phía trên", "Menu cấp 2 mở và đóng chậm hơn để thấy rõ chuyển động; chạm ra ngoài để đóng, kể cả khi đang ở Nhật ký công trình", "Đổi tên menu “Việc giao” thành “Giao việc”; bỏ nút Lịch công tác trong Tổng quan", "Lịch công tác thiết kế lại theo khung giao diện mới: 4 thẻ Lịch tuần, Lịch tháng, Việc được giao, Nhắc việc; lịch tuần mỗi ngày một dòng, trên điện thoại chọn ngày để xem việc", "Nhật ký trên máy tính bảng không còn che thanh tiêu đề"]}, {"version": "V22.567", "date": "2027-01-01", "notes": ["Menu cấp 2 đóng / mở bằng cách trượt sang trái, phần nội dung giãn theo (máy tính, máy tính bảng, điện thoại)", "Nhắc việc qua tin nhắn: nút 📨 Nhắc việc ở Lịch công tác và Việc giao – mỗi thành viên nhận tin riêng gồm việc quá hạn, sắp đến hạn; có thể bật tự động gửi mỗi ngày làm việc", "Giao việc mới: tự gửi tin nhắn cho người thực hiện và người phối hợp; khi báo cáo hoàn thành, kết quả được gửi lại cho người giao", "Việc giao được tính vào KPI: tiêu chí “Kế hoạch, việc giao đúng tiến độ” gồm cả gói kế hoạch và việc giao riêng; báo cáo có thêm cột Việc giao", "Soạn thảo văn bản: nút 📎 Theo mẫu + AI – tải file Word mẫu, phân tích bố cục, AI hoàn chỉnh văn bản đang soạn, kiểm tra thể thức; có nút ↶ Trả lại bản trước"]}, {"version": "V22.566", "date": "2027-01-01", "notes": ["Bấm một nhóm ở cột xanh (Hồ sơ, Kế hoạch…) → hiện menu cấp 2 của nhóm, chưa chuyển trang; chọn mục ở menu cấp 2 mới mở chức năng, sau đó menu cấp 2 tự ẩn (Soạn hồ sơ) – bấm lại nhóm để đóng"]}, {"version": "V22.565", "date": "2027-01-01", "notes": ["Khôi phục menu như bản V22.563 (bỏ thanh công cụ ngang trong Soạn hồ sơ; cột danh sách hồ sơ và các bước luôn hiện)", "Các bước soạn hồ sơ trình bày theo giai đoạn: mỗi giai đoạn một thẻ có số thứ tự (xanh = xong hết, vàng = đang làm), số bước đã xong; bước đã xong chấm xanh, bước đang mở tô xanh nhạt"]}, {"version": "V22.564", "date": "2027-01-01", "notes": ["Soạn hồ sơ: thanh công cụ ngang – ☰ Các bước (ẩn/hiện danh sách hồ sơ và các bước), tên hồ sơ › bước đang soạn, ‹ Trước / Sau ›, bố cục Nhập · Nhập + Xem · Xem, cỡ chữ nhập liệu A− / A+", "Khung xem văn bản: Vừa khung phóng tới 150% cho chữ to, rộng hết khung; lề khung xem hẹp lại", "Chữ danh sách các bước to hơn (14px)"]}, {"version": "V22.563", "date": "2027-01-01", "notes": ["Soạn hồ sơ rộng hơn: menu cấp 2 tự ẩn ở Soạn hồ sơ, Soạn thảo văn bản; bấm lại nhóm ở cột xanh để mở nhanh (tự đóng sau khi chọn); ở trang khác có nút « thu gọn", "Sửa lỗi nội dung tràn ra ngoài màn hình (Lập kế hoạch, Báo cáo, Soạn thảo văn bản, bảng trong Soạn hồ sơ trên máy tính bảng, điện thoại) – bảng rộng vuốt ngang trong khung", "Cân lại cỡ chữ ô nhập liệu Soạn hồ sơ (15px), cột menu gọn hơn; bỏ dòng cảnh báo “Thanh menu ngang chưa hiển thị”"]}, {"version": "V22.562", "date": "2027-01-01", "notes": ["Giao diện mới – menu 3 cấp cho máy tính, máy tính bảng, điện thoại: cấp 1 gồm 7 nhóm (Tổng quan · Việc giao · Hồ sơ · Kế hoạch · Hiện trường · Tiện ích · Trợ giúp) màu xanh VRG; cấp 2 cột trắng (màn hình rộng) hoặc hàng nút ngang; cấp 3 là các thẻ trong trang", "Ô tìm kiếm chung trên thanh đầu (Ctrl+K): tìm chức năng và hồ sơ", "Phông chữ Roboto, màu chủ đạo xanh VRG; thanh đầu gọn trên điện thoại và máy tính bảng"]}, {"version": "V22.561", "date": "2026-12-29", "notes": ["Lập kế hoạch: gói đã liên kết hồ sơ PHR tự lấy giá trị – dự toán duyệt (giá gói / tổng dự toán), giá trúng thầu – hợp đồng, giá nghiệm thu; ghi “từ hồ sơ PHR”, hồ sơ đổi giá thì tự cập nhật, nhập tay thì giữ số đã nhập", "Tự lưu hồ sơ sau 20 giây kể từ lần sửa cuối (trước 7 phút); kế hoạch, cấu hình lưu ngay sau 1 giây"]}, {"version": "V22.560", "date": "2026-12-28", "notes": ["Sổ công tác: bỏ nút “+ Ghi chú dán” trùng trên thanh menu – tạo ghi chú dán ở thẻ 🟨 Ghi chú dán (ô “+ Ghi chú dán mới”)"]}, {"version": "V22.559", "date": "2026-12-26", "notes": ["Đọc file tiến độ Excel: nhận các thanh tiến độ vẽ bằng đường kẻ / hình (không tô màu ô) – file .xls và .xlsx; bỏ cột thứ 7, CN và cột ngày lễ gộp dọc khi tính ngày (trước chỉ đọc được 3/28 hạng mục, sai ngày)"]}, {"version": "V22.558", "date": "2026-12-26", "notes": ["Nút / vuốt Quay lại trên điện thoại: đóng cửa sổ đang mở (hộp thoại, phân quyền, kết quả đọc file…); không có cửa sổ thì về thẻ xem trước đó", "Nhật ký CT trên điện thoại: sửa lỗi thanh menu dưới bị ẩn luôn sau khi gõ trong khung nhật ký", "Phân quyền trên điện thoại: bảng vuốt ngang xem hết, cột Quyền luôn hiện bên phải (trước bị ẩn mất), nút Lưu luôn ở đáy"]}, {"version": "V22.557", "date": "2026-12-24", "notes": ["Sổ công tác: bố trí gọn trên điện thoại – 4 thẻ Sổ / Danh mục / Ghi chú / Tìm, 1 hàng nút tạo mới (+ Họp, + Nhật ký, + Ghi chú, ⇅), thanh công cụ 1 hàng vuốt ngang", "Đổi tên chức năng thành 🎤 Giọng nói thành văn bản, đặt lên đầu thanh công cụ"]}, {"version": "V22.556", "date": "2026-12-24", "notes": ["Sổ công tác: 📋 Danh mục các cuộc họp, nhật ký, ghi chú đã ghi – theo tháng, mới nhất trước; lọc theo loại, tháng, từ khóa, “Còn việc chưa xong”; bấm dòng để mở; xuất Excel / In"]}, {"version": "V22.555", "date": "2026-12-24", "notes": ["Điện thoại: khi bàn phím bật thì tạm ẩn thanh menu dưới (không còn nổi lên giữa màn hình), tắt bàn phím thì menu hiện lại cố định ở đáy"]}, {"version": "V22.554", "date": "2026-12-24", "notes": ["Sổ công tác: 🎤 Giọng nói – nhận dạng trực tiếp tiếng Việt ghi thẳng vào đề mục (Nội dung / Ý kiến theo người phát biểu / Kết luận / Việc cần làm), tự nối lại khi bị ngắt, lệnh nói xuống dòng, dấu chấm, dấu phẩy, dấu hỏi", "Ghi âm cuộc họp (lưu trên máy) → AI chép lời và tách thành các đề mục biên bản; tải file ghi âm"]}, {"version": "V22.553", "date": "2026-12-21", "notes": ["Ô nhập ngày (mọi màn hình, cả Nhật ký CT): gõ trực tiếp ngày tháng năm không còn bị lưu năm sai (VD 27/07/0002) – khi năm chưa gõ đủ 4 chữ số chương trình chờ, không lưu và không mất con trỏ; rời ô mà năm chỉ có 2 chữ số tự hiểu là 20xx (26 → 2026); năm vô lý được tô đỏ nhắc nhập lại"]}, {"version": "V22.552", "date": "2026-12-21", "notes": ["Lập kế hoạch: nhập liệu tập trung ở tab Bảng phân công – thêm ô Nhà thầu ở bước Ký hợp đồng (tự gợi ý tên từ hồ sơ PHR liên kết); các tab Theo dõi hợp đồng, Kết quả thực hiện chỉ hiển thị và tự đồng bộ theo Bảng phân công", "Ô chưa có dữ liệu ở Theo dõi hợp đồng / Kết quả thực hiện hiện liên kết “✎ nhập ở Bảng phân công / ✎ bước N” – bấm vào mở đúng gói trong Bảng phân công để nhập (hạng mục chưa giao / phát sinh ngoài kế hoạch vẫn nhập tại chỗ)"]}, {"version": "V22.551", "date": "2026-12-21", "notes": ["Lập kế hoạch – “Giá trị dự toán duyệt theo hạng mục” (gói ghép nhiều hạng mục): ô trống tự lấy theo giá trị kế hoạch gốc (KH) của từng hạng mục, hiện chữ nghiêng xanh; tự cập nhật khi KH gốc thay đổi; nhập số khác thì giữ số đã nhập; tổng giá trị dự toán của bước tính lại theo"]}, {"version": "V22.550", "date": "2026-12-21", "notes": ["Lập kế hoạch – bảng các bước của gói: thu gọn cột (ngày, số ngày, kết quả – số/ngày VB, nút thao tác xếp 2 hàng), lưới giá trị theo hạng mục co giãn theo màn hình – hiển thị trọn trong màn hình, không phải cuộn ngang"]}, {"version": "V22.549", "date": "2026-12-21", "notes": ["Biên bản nghiệm thu (hồ sơ giá thành): đồng bộ vùng nhập liệu và văn bản – thành phần Chủ đầu tư / Đơn vị sử dụng lấy theo bảng thành phần đang nhập (trước đây ô nhập cũ ẩn bên dưới vẫn được ưu tiên nên văn bản hiện người cũ, thiếu chức vụ, thiếu người); ẩn các ô nhập trùng", "Người chưa ghi đơn vị trong bảng: tự suy đơn vị từ chức vụ (VD “Đội phó Đội ĐSX Bố Lá” → Đội ĐSX Bố Lá) để ghi đúng nhóm và ký đúng đơn vị"]}, {"version": "V22.548", "date": "2026-12-20", "notes": ["Lập kế hoạch – các ô tổng hợp (Tổng số, Đang thực hiện, Quá hạn, Đến hạn ≤ 7 ngày, Hoàn thành, Đã hủy, Chưa có mốc, Chưa đến, Chưa giao): nút 📋 ở góc mỗi ô lập DANH MỤC gói thầu / công việc của ô đó – STT, tên gói, chủ trì, giá trị, tình trạng, bước đang thực hiện (hoặc lý do hủy), hạn bước, % hoàn thành, tổng giá trị; xuất Excel, in A4 ngang (tiêu đề Công ty – Quốc hiệu)"]}, {"version": "V22.547", "date": "2026-12-20", "notes": ["Báo cáo kết quả và tiến độ: mục “V. Tiến độ thực hiện các nội dung công việc” trình bày dạng bảng – STT, nội dung công việc (chủ trì), tình trạng, đã thực hiện (số bước, %), bước hoàn thành gần nhất, bước tiếp theo (kế hoạch), cảnh báo; áp dụng cả xem trước, xuất Word, in"]}, {"version": "V22.546", "date": "2026-12-20", "notes": ["Lập kế hoạch: nút “🛟 Khôi phục dữ liệu” – lấy lại dữ liệu kế hoạch bị mất từ bản sao lưu trên máy hoặc từ tệp cau_hinh.json cũ (Google Drive › Quản lý phiên bản); xem trước từng gói / từng ô sẽ khôi phục; chỉ điền các ô đang trống (ngày hoàn thành, số / ngày văn bản, giá trị kết quả, giá trị theo hạng mục, liên kết hồ sơ, nhà thầu…), không ghi đè dữ liệu hiện có; gói đã bị xóa có thể lấy lại cả gói", "Tự sao lưu dữ liệu kế hoạch trên máy mỗi ngày (giữ 20 bản gần nhất) để khôi phục khi cần"]}, {"version": "V22.545", "date": "2026-12-20", "notes": ["Lập kế hoạch – bảng các bước của gói: Ngày hoàn thành TT lấy theo ngày văn bản kết quả của bước (nhập ngày VB → tự điền ngày hoàn thành, ô hoàn thành khóa và ghi “= ngày văn bản”; xóa ngày VB để nhập tay)", "Thêm đường kẻ mờ ngăn cách giữa các bước / hạng mục trong bảng"]}, {"version": "V22.544", "date": "2026-12-20", "notes": ["Lập kế hoạch › Theo dõi hợp đồng: danh mục hợp đồng / gói thầu đang thực hiện lấy từ bảng phân công, bổ sung số hợp đồng, ngày ký và thời gian thực hiện theo hợp đồng của hồ sơ liên kết; cột “Hoàn thành theo HĐ” = ngày ký + thời gian thực hiện ghi trong hợp đồng (không có thì theo bước “Thực hiện hợp đồng” của bảng phân công)", "Nút ⬇ Excel và 🖨 In danh mục (A4 ngang, có tiêu đề Công ty – Quốc hiệu, tổng giá trị hợp đồng) theo bộ lọc đang xem: đang thực hiện, quá hạn, sắp hết hạn, đã hoàn thành, tất cả"]}, {"version": "V22.543", "date": "2026-12-20", "notes": ["Menu Báo cáo: thêm “🤖 Báo cáo AI” – báo cáo thông minh theo yêu cầu người dùng: nhập yêu cầu (hoặc chọn mẫu gợi ý), chọn hình thức (báo cáo hành chính NĐ 30, tóm tắt, bảng số liệu, phân tích – đề xuất); AI soạn từ số liệu thật của chương trình theo kỳ / nhóm hồ sơ / thành viên đang chọn (hồ sơ, tiến độ, văn bản ban hành, giá trị dự toán – hợp đồng, nhật ký công trình, kế hoạch, cán bộ)", "Kết quả sửa trực tiếp được, chép, xuất Word, in / PDF; lưu 10 báo cáo gần nhất để mở lại"]}, {"version": "V22.542", "date": "2026-12-20", "notes": ["Nhật ký CT – Kho ảnh minh chứng: tải và hiện TỪNG ẢNH ngay khi có (không chờ tải hết mới hiện), sắp xếp và tải theo thứ tự MỚI → CŨ; ảnh đang thấy trên màn hình được ưu tiên tải trước; 4 ảnh tải song song", "Kho ảnh hiện theo trang 48 ảnh, cuộn xuống tới đâu hiện thêm tới đó; ô chờ hiện khung mờ, ảnh tải xong hiện mờ dần; xem lớn / tải về ảnh chưa tải thì tự tải ngay", "Tải nền ảnh từ máy chủ về máy cũng theo thứ tự mới → cũ"]}, {"version": "V22.541", "date": "2026-12-20", "notes": ["Quét báo giá – giá theo hạng mục: nhận đúng dòng tổng của hạng mục dạng “Tổng cộng: …”, “Cộng hạng mục”, “Tổng giá trị”… (trước đây dòng “Tổng cộng: …” làm kết thúc hạng mục nên giá hạng mục bị lấy từ các dòng đọc được → thấp hơn đơn nhận thầu)", "Đối chiếu tổng từng hạng mục với cộng các dòng công việc (có / chưa VAT); loại tổng toàn báo giá bị nhận nhầm vào hạng mục cuối", "Giá chào của đơn vị giữ đúng tổng ghi trong file báo giá (không bị thay bằng tổng các hạng mục); chỉ lấy theo hạng mục khi người dùng sửa hạng mục; cảnh báo đỏ khi tổng các hạng mục khác giá chào"]}, {"version": "V22.540", "date": "2026-12-20", "notes": ["Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)", "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc", "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"]}, {"version": "V22.539", "date": "2026-12-20", "notes": ["Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"]}];
+const PHR_VERSION = 'V22.569', PHR_VERSION_DATE = '2027-01-02', PHR_VERSION_HIST = [{"version": "V22.569", "date": "2027-01-02", "notes": ["Nút Thoát chỉ còn một biểu tượng", "Giọng nói: chế độ mới “Phòng họp” nghe được giọng ở xa – tắt bộ lọc xóa giọng xa, tự khuếch đại, có thanh báo mức âm; AI chép lời theo từng đoạn 20–50 giây, đồng thời lưu bản ghi âm trên máy", "Chuyển sang mục khác vẫn nghe tiếp, có nút nổi để quay lại; dừng xong bấm “Tổng hợp thành biên bản” để tách ý kiến, kết luận, việc cần làm", "Chế độ “Nói gần”: không mất câu cuối khi bị ngắt, nối lại nhanh hơn", "Sổ công tác trên điện thoại gọn lại: một hàng mục và nút ＋; khi viết trang thì ẩn hàng này; bảng giọng nói thu còn 3 dòng", "Danh mục: lọc bằng ô chọn, thẻ ngắn gọn, bỏ chữ mẫu, trang chưa đặt tên hiện theo giờ ngày họp"]}, {"version": "V22.568", "date": "2027-01-01", "notes": ["Điện thoại: menu Nhật ký (Hồ Sơ CT … Ảnh) nằm sát menu chính, không còn khoảng trống ở giữa", "Điện thoại: bấm một mục ở menu cấp 1 thì menu cấp 2 nổi lên ngay tại vị trí mục đó, các dòng hiện lần lượt; bỏ dãy nút ngang phía trên", "Menu cấp 2 mở và đóng chậm hơn để thấy rõ chuyển động; chạm ra ngoài để đóng, kể cả khi đang ở Nhật ký công trình", "Đổi tên menu “Việc giao” thành “Giao việc”; bỏ nút Lịch công tác trong Tổng quan", "Lịch công tác thiết kế lại theo khung giao diện mới: 4 thẻ Lịch tuần, Lịch tháng, Việc được giao, Nhắc việc; lịch tuần mỗi ngày một dòng, trên điện thoại chọn ngày để xem việc", "Nhật ký trên máy tính bảng không còn che thanh tiêu đề"]}, {"version": "V22.567", "date": "2027-01-01", "notes": ["Menu cấp 2 đóng / mở bằng cách trượt sang trái, phần nội dung giãn theo (máy tính, máy tính bảng, điện thoại)", "Nhắc việc qua tin nhắn: nút 📨 Nhắc việc ở Lịch công tác và Việc giao – mỗi thành viên nhận tin riêng gồm việc quá hạn, sắp đến hạn; có thể bật tự động gửi mỗi ngày làm việc", "Giao việc mới: tự gửi tin nhắn cho người thực hiện và người phối hợp; khi báo cáo hoàn thành, kết quả được gửi lại cho người giao", "Việc giao được tính vào KPI: tiêu chí “Kế hoạch, việc giao đúng tiến độ” gồm cả gói kế hoạch và việc giao riêng; báo cáo có thêm cột Việc giao", "Soạn thảo văn bản: nút 📎 Theo mẫu + AI – tải file Word mẫu, phân tích bố cục, AI hoàn chỉnh văn bản đang soạn, kiểm tra thể thức; có nút ↶ Trả lại bản trước"]}, {"version": "V22.566", "date": "2027-01-01", "notes": ["Bấm một nhóm ở cột xanh (Hồ sơ, Kế hoạch…) → hiện menu cấp 2 của nhóm, chưa chuyển trang; chọn mục ở menu cấp 2 mới mở chức năng, sau đó menu cấp 2 tự ẩn (Soạn hồ sơ) – bấm lại nhóm để đóng"]}, {"version": "V22.565", "date": "2027-01-01", "notes": ["Khôi phục menu như bản V22.563 (bỏ thanh công cụ ngang trong Soạn hồ sơ; cột danh sách hồ sơ và các bước luôn hiện)", "Các bước soạn hồ sơ trình bày theo giai đoạn: mỗi giai đoạn một thẻ có số thứ tự (xanh = xong hết, vàng = đang làm), số bước đã xong; bước đã xong chấm xanh, bước đang mở tô xanh nhạt"]}, {"version": "V22.564", "date": "2027-01-01", "notes": ["Soạn hồ sơ: thanh công cụ ngang – ☰ Các bước (ẩn/hiện danh sách hồ sơ và các bước), tên hồ sơ › bước đang soạn, ‹ Trước / Sau ›, bố cục Nhập · Nhập + Xem · Xem, cỡ chữ nhập liệu A− / A+", "Khung xem văn bản: Vừa khung phóng tới 150% cho chữ to, rộng hết khung; lề khung xem hẹp lại", "Chữ danh sách các bước to hơn (14px)"]}, {"version": "V22.563", "date": "2027-01-01", "notes": ["Soạn hồ sơ rộng hơn: menu cấp 2 tự ẩn ở Soạn hồ sơ, Soạn thảo văn bản; bấm lại nhóm ở cột xanh để mở nhanh (tự đóng sau khi chọn); ở trang khác có nút « thu gọn", "Sửa lỗi nội dung tràn ra ngoài màn hình (Lập kế hoạch, Báo cáo, Soạn thảo văn bản, bảng trong Soạn hồ sơ trên máy tính bảng, điện thoại) – bảng rộng vuốt ngang trong khung", "Cân lại cỡ chữ ô nhập liệu Soạn hồ sơ (15px), cột menu gọn hơn; bỏ dòng cảnh báo “Thanh menu ngang chưa hiển thị”"]}, {"version": "V22.562", "date": "2027-01-01", "notes": ["Giao diện mới – menu 3 cấp cho máy tính, máy tính bảng, điện thoại: cấp 1 gồm 7 nhóm (Tổng quan · Việc giao · Hồ sơ · Kế hoạch · Hiện trường · Tiện ích · Trợ giúp) màu xanh VRG; cấp 2 cột trắng (màn hình rộng) hoặc hàng nút ngang; cấp 3 là các thẻ trong trang", "Ô tìm kiếm chung trên thanh đầu (Ctrl+K): tìm chức năng và hồ sơ", "Phông chữ Roboto, màu chủ đạo xanh VRG; thanh đầu gọn trên điện thoại và máy tính bảng"]}, {"version": "V22.561", "date": "2026-12-29", "notes": ["Lập kế hoạch: gói đã liên kết hồ sơ PHR tự lấy giá trị – dự toán duyệt (giá gói / tổng dự toán), giá trúng thầu – hợp đồng, giá nghiệm thu; ghi “từ hồ sơ PHR”, hồ sơ đổi giá thì tự cập nhật, nhập tay thì giữ số đã nhập", "Tự lưu hồ sơ sau 20 giây kể từ lần sửa cuối (trước 7 phút); kế hoạch, cấu hình lưu ngay sau 1 giây"]}, {"version": "V22.560", "date": "2026-12-28", "notes": ["Sổ công tác: bỏ nút “+ Ghi chú dán” trùng trên thanh menu – tạo ghi chú dán ở thẻ 🟨 Ghi chú dán (ô “+ Ghi chú dán mới”)"]}, {"version": "V22.559", "date": "2026-12-26", "notes": ["Đọc file tiến độ Excel: nhận các thanh tiến độ vẽ bằng đường kẻ / hình (không tô màu ô) – file .xls và .xlsx; bỏ cột thứ 7, CN và cột ngày lễ gộp dọc khi tính ngày (trước chỉ đọc được 3/28 hạng mục, sai ngày)"]}, {"version": "V22.558", "date": "2026-12-26", "notes": ["Nút / vuốt Quay lại trên điện thoại: đóng cửa sổ đang mở (hộp thoại, phân quyền, kết quả đọc file…); không có cửa sổ thì về thẻ xem trước đó", "Nhật ký CT trên điện thoại: sửa lỗi thanh menu dưới bị ẩn luôn sau khi gõ trong khung nhật ký", "Phân quyền trên điện thoại: bảng vuốt ngang xem hết, cột Quyền luôn hiện bên phải (trước bị ẩn mất), nút Lưu luôn ở đáy"]}, {"version": "V22.557", "date": "2026-12-24", "notes": ["Sổ công tác: bố trí gọn trên điện thoại – 4 thẻ Sổ / Danh mục / Ghi chú / Tìm, 1 hàng nút tạo mới (+ Họp, + Nhật ký, + Ghi chú, ⇅), thanh công cụ 1 hàng vuốt ngang", "Đổi tên chức năng thành 🎤 Giọng nói thành văn bản, đặt lên đầu thanh công cụ"]}, {"version": "V22.556", "date": "2026-12-24", "notes": ["Sổ công tác: 📋 Danh mục các cuộc họp, nhật ký, ghi chú đã ghi – theo tháng, mới nhất trước; lọc theo loại, tháng, từ khóa, “Còn việc chưa xong”; bấm dòng để mở; xuất Excel / In"]}, {"version": "V22.555", "date": "2026-12-24", "notes": ["Điện thoại: khi bàn phím bật thì tạm ẩn thanh menu dưới (không còn nổi lên giữa màn hình), tắt bàn phím thì menu hiện lại cố định ở đáy"]}, {"version": "V22.554", "date": "2026-12-24", "notes": ["Sổ công tác: 🎤 Giọng nói – nhận dạng trực tiếp tiếng Việt ghi thẳng vào đề mục (Nội dung / Ý kiến theo người phát biểu / Kết luận / Việc cần làm), tự nối lại khi bị ngắt, lệnh nói xuống dòng, dấu chấm, dấu phẩy, dấu hỏi", "Ghi âm cuộc họp (lưu trên máy) → AI chép lời và tách thành các đề mục biên bản; tải file ghi âm"]}, {"version": "V22.553", "date": "2026-12-21", "notes": ["Ô nhập ngày (mọi màn hình, cả Nhật ký CT): gõ trực tiếp ngày tháng năm không còn bị lưu năm sai (VD 27/07/0002) – khi năm chưa gõ đủ 4 chữ số chương trình chờ, không lưu và không mất con trỏ; rời ô mà năm chỉ có 2 chữ số tự hiểu là 20xx (26 → 2026); năm vô lý được tô đỏ nhắc nhập lại"]}, {"version": "V22.552", "date": "2026-12-21", "notes": ["Lập kế hoạch: nhập liệu tập trung ở tab Bảng phân công – thêm ô Nhà thầu ở bước Ký hợp đồng (tự gợi ý tên từ hồ sơ PHR liên kết); các tab Theo dõi hợp đồng, Kết quả thực hiện chỉ hiển thị và tự đồng bộ theo Bảng phân công", "Ô chưa có dữ liệu ở Theo dõi hợp đồng / Kết quả thực hiện hiện liên kết “✎ nhập ở Bảng phân công / ✎ bước N” – bấm vào mở đúng gói trong Bảng phân công để nhập (hạng mục chưa giao / phát sinh ngoài kế hoạch vẫn nhập tại chỗ)"]}, {"version": "V22.551", "date": "2026-12-21", "notes": ["Lập kế hoạch – “Giá trị dự toán duyệt theo hạng mục” (gói ghép nhiều hạng mục): ô trống tự lấy theo giá trị kế hoạch gốc (KH) của từng hạng mục, hiện chữ nghiêng xanh; tự cập nhật khi KH gốc thay đổi; nhập số khác thì giữ số đã nhập; tổng giá trị dự toán của bước tính lại theo"]}, {"version": "V22.550", "date": "2026-12-21", "notes": ["Lập kế hoạch – bảng các bước của gói: thu gọn cột (ngày, số ngày, kết quả – số/ngày VB, nút thao tác xếp 2 hàng), lưới giá trị theo hạng mục co giãn theo màn hình – hiển thị trọn trong màn hình, không phải cuộn ngang"]}, {"version": "V22.549", "date": "2026-12-21", "notes": ["Biên bản nghiệm thu (hồ sơ giá thành): đồng bộ vùng nhập liệu và văn bản – thành phần Chủ đầu tư / Đơn vị sử dụng lấy theo bảng thành phần đang nhập (trước đây ô nhập cũ ẩn bên dưới vẫn được ưu tiên nên văn bản hiện người cũ, thiếu chức vụ, thiếu người); ẩn các ô nhập trùng", "Người chưa ghi đơn vị trong bảng: tự suy đơn vị từ chức vụ (VD “Đội phó Đội ĐSX Bố Lá” → Đội ĐSX Bố Lá) để ghi đúng nhóm và ký đúng đơn vị"]}, {"version": "V22.548", "date": "2026-12-20", "notes": ["Lập kế hoạch – các ô tổng hợp (Tổng số, Đang thực hiện, Quá hạn, Đến hạn ≤ 7 ngày, Hoàn thành, Đã hủy, Chưa có mốc, Chưa đến, Chưa giao): nút 📋 ở góc mỗi ô lập DANH MỤC gói thầu / công việc của ô đó – STT, tên gói, chủ trì, giá trị, tình trạng, bước đang thực hiện (hoặc lý do hủy), hạn bước, % hoàn thành, tổng giá trị; xuất Excel, in A4 ngang (tiêu đề Công ty – Quốc hiệu)"]}, {"version": "V22.547", "date": "2026-12-20", "notes": ["Báo cáo kết quả và tiến độ: mục “V. Tiến độ thực hiện các nội dung công việc” trình bày dạng bảng – STT, nội dung công việc (chủ trì), tình trạng, đã thực hiện (số bước, %), bước hoàn thành gần nhất, bước tiếp theo (kế hoạch), cảnh báo; áp dụng cả xem trước, xuất Word, in"]}, {"version": "V22.546", "date": "2026-12-20", "notes": ["Lập kế hoạch: nút “🛟 Khôi phục dữ liệu” – lấy lại dữ liệu kế hoạch bị mất từ bản sao lưu trên máy hoặc từ tệp cau_hinh.json cũ (Google Drive › Quản lý phiên bản); xem trước từng gói / từng ô sẽ khôi phục; chỉ điền các ô đang trống (ngày hoàn thành, số / ngày văn bản, giá trị kết quả, giá trị theo hạng mục, liên kết hồ sơ, nhà thầu…), không ghi đè dữ liệu hiện có; gói đã bị xóa có thể lấy lại cả gói", "Tự sao lưu dữ liệu kế hoạch trên máy mỗi ngày (giữ 20 bản gần nhất) để khôi phục khi cần"]}, {"version": "V22.545", "date": "2026-12-20", "notes": ["Lập kế hoạch – bảng các bước của gói: Ngày hoàn thành TT lấy theo ngày văn bản kết quả của bước (nhập ngày VB → tự điền ngày hoàn thành, ô hoàn thành khóa và ghi “= ngày văn bản”; xóa ngày VB để nhập tay)", "Thêm đường kẻ mờ ngăn cách giữa các bước / hạng mục trong bảng"]}, {"version": "V22.544", "date": "2026-12-20", "notes": ["Lập kế hoạch › Theo dõi hợp đồng: danh mục hợp đồng / gói thầu đang thực hiện lấy từ bảng phân công, bổ sung số hợp đồng, ngày ký và thời gian thực hiện theo hợp đồng của hồ sơ liên kết; cột “Hoàn thành theo HĐ” = ngày ký + thời gian thực hiện ghi trong hợp đồng (không có thì theo bước “Thực hiện hợp đồng” của bảng phân công)", "Nút ⬇ Excel và 🖨 In danh mục (A4 ngang, có tiêu đề Công ty – Quốc hiệu, tổng giá trị hợp đồng) theo bộ lọc đang xem: đang thực hiện, quá hạn, sắp hết hạn, đã hoàn thành, tất cả"]}, {"version": "V22.543", "date": "2026-12-20", "notes": ["Menu Báo cáo: thêm “🤖 Báo cáo AI” – báo cáo thông minh theo yêu cầu người dùng: nhập yêu cầu (hoặc chọn mẫu gợi ý), chọn hình thức (báo cáo hành chính NĐ 30, tóm tắt, bảng số liệu, phân tích – đề xuất); AI soạn từ số liệu thật của chương trình theo kỳ / nhóm hồ sơ / thành viên đang chọn (hồ sơ, tiến độ, văn bản ban hành, giá trị dự toán – hợp đồng, nhật ký công trình, kế hoạch, cán bộ)", "Kết quả sửa trực tiếp được, chép, xuất Word, in / PDF; lưu 10 báo cáo gần nhất để mở lại"]}, {"version": "V22.542", "date": "2026-12-20", "notes": ["Nhật ký CT – Kho ảnh minh chứng: tải và hiện TỪNG ẢNH ngay khi có (không chờ tải hết mới hiện), sắp xếp và tải theo thứ tự MỚI → CŨ; ảnh đang thấy trên màn hình được ưu tiên tải trước; 4 ảnh tải song song", "Kho ảnh hiện theo trang 48 ảnh, cuộn xuống tới đâu hiện thêm tới đó; ô chờ hiện khung mờ, ảnh tải xong hiện mờ dần; xem lớn / tải về ảnh chưa tải thì tự tải ngay", "Tải nền ảnh từ máy chủ về máy cũng theo thứ tự mới → cũ"]}, {"version": "V22.541", "date": "2026-12-20", "notes": ["Quét báo giá – giá theo hạng mục: nhận đúng dòng tổng của hạng mục dạng “Tổng cộng: …”, “Cộng hạng mục”, “Tổng giá trị”… (trước đây dòng “Tổng cộng: …” làm kết thúc hạng mục nên giá hạng mục bị lấy từ các dòng đọc được → thấp hơn đơn nhận thầu)", "Đối chiếu tổng từng hạng mục với cộng các dòng công việc (có / chưa VAT); loại tổng toàn báo giá bị nhận nhầm vào hạng mục cuối", "Giá chào của đơn vị giữ đúng tổng ghi trong file báo giá (không bị thay bằng tổng các hạng mục); chỉ lấy theo hạng mục khi người dùng sửa hạng mục; cảnh báo đỏ khi tổng các hạng mục khác giá chào"]}, {"version": "V22.540", "date": "2026-12-20", "notes": ["Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)", "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc", "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"]}];
 const PHR_UPDATE_BASE_DEFAULT = 'https://lttoan79vn-cloud.github.io/hosodautuxdcb/';
 function phrUpdBase() { try { return localStorage.getItem('phr_update_base') || PHR_UPDATE_BASE_DEFAULT; } catch (_) { return PHR_UPDATE_BASE_DEFAULT; } }
 function phrVerNum(v) { return String(v || '').replace(/^V/i, '').split('.').map(n => parseInt(n, 10) || 0); }
@@ -27093,6 +27093,26 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
 #view-sct .sc-voice .vai button.pri{background:#1f5fa8;color:#fff;border-color:#1f5fa8}
 #view-sct [data-sc-ed] .vo-new{background:#fff6c4;transition:background 1.2s}
 @media (max-width:700px){#view-sct .sc-voice{top:0;position:relative}}
+#view-sct .sc-nav button.on,#view-sct .sc-b.pri,#view-sct .dm-tabs button.on,#view-sct .sc-voice .vseg button.on,#view-sct .sc-voice .vchips button.on,#view-sct .sc-voice button.pri{background:#2f8f34!important;border-color:#2f8f34!important;color:#fff!important}
+#view-sct .sc-top h2{color:#1f6f25}#view-sct .sc-plus,#view-sct .sc-mn,#view-sct [data-dm-ls]{display:none}
+#view-sct .sc-voice{background:#f3f8f2;border-bottom-color:#cfe0cb}#view-sct .sc-voice button,#view-sct .sc-voice select{color:#1c2a20}
+#view-sct .sc-voice .v1{flex-wrap:nowrap}#view-sct .sc-voice .vgo{margin-left:auto;color:#fff!important}#view-sct .sc-voice .vx{min-width:38px;min-height:42px;font-size:15px}#view-sct .sc-voice .vseg button{min-height:42px;font-size:14px}
+#view-sct .sc-voice .v2{flex-wrap:nowrap}#view-sct .sc-voice .vst{flex:1;min-width:0;font-size:13.5px;line-height:1.4}#view-sct .sc-voice .vlv{flex:none;width:96px;height:8px;border-radius:4px;background:#dbe6d8;overflow:hidden}#view-sct .sc-voice .vlv i{display:block;height:100%;width:0;background:#2f8f34;transition:width .2s}
+#view-sct .sc-voice .vopt summary{cursor:pointer;font-size:13px;color:#4a574d;padding:4px 0}#view-sct .sc-voice .vopt .vr{margin:6px 0}#view-sct .sc-voice .vpart:empty{display:none}#view-sct .sc-voice [data-vo-ai]:empty{display:none}
+@media (min-width:761px){body.nav3 #view-sct .sc-top h2{display:none}#view-sct .sc-top .sc-st{flex:1 1 0;min-width:120px;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;order:9}}
+#vo-pill{position:fixed;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:1280;border:0;border-radius:20px;background:#b42318;color:#fff;font:600 14px Roboto,Arial,sans-serif;padding:11px 16px;box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer}
+@media (max-width:760px){
+ #view-sct .sc-top{display:flex!important;flex-wrap:nowrap;position:relative;gap:8px;padding:7px 10px}#view-sct .sc-top h2,#view-sct .sc-top .sc-new{display:none}
+ #view-sct{min-height:calc(100vh - 122px)}#view-sct .sc-top .sc-st{display:none}#view-sct .sc-top:has(.err){flex-wrap:wrap}#view-sct .sc-top .sc-st.err{display:block;order:9;flex:1 1 100%;max-width:100%;text-align:left}
+ #view-sct .sc-nav{flex:1;min-width:0}#view-sct .sc-nav i{display:none}#view-sct .sc-nav button{min-height:40px;font-size:13.5px;font-weight:600}
+ #view-sct .sc-plus{display:block;flex:none;width:44px;height:42px;border:0;border-radius:10px;background:#2f8f34;color:#fff;font-size:22px;cursor:pointer}
+ #view-sct .sc-mn:not([hidden]){display:flex;flex-direction:column;position:absolute;right:10px;top:calc(100% - 2px);z-index:30;width:220px;background:#fff;border-radius:12px;box-shadow:0 12px 34px rgba(15,32,20,.3);padding:6px}#view-sct .sc-mn button{border:0;background:none;text-align:left;min-height:46px;padding:0 12px;font-size:15px;color:#1c2a20;border-radius:8px;cursor:pointer}
+ #view-sct.sc-pg .sc-top{display:none!important}
+ #view-sct .sc-after{padding:0!important;border:0!important;background:none!important;flex-wrap:nowrap}#view-sct .sc-after>span,#view-sct .sc-after small{display:none}#view-sct .sc-after .sc-b{flex:1;padding:6px 4px;font-size:12.5px;border-radius:9px;white-space:normal}
+ #view-sct .sc-full{padding:10px}#view-sct .dm-tabs{display:none}#view-sct [data-dm-ls]{display:block}
+ #view-sct .dm-f{display:grid;grid-template-columns:1fr 1fr auto auto}#view-sct .dm-f select{grid-column:span 2;min-width:0;width:100%}#view-sct .dm-f [data-dm-m]{grid-column:3/5}#view-sct .dm-f select:first-child{grid-column:1/3}#view-sct .dm-f input{grid-column:1/3;min-width:0}#view-sct .dm-f select,#view-sct .dm-f input,#view-sct .dm-f button{min-height:40px;background:#fff;font-size:15px;border-radius:9px}#view-sct .dm-f button{padding:0 13px;min-width:62px}
+ #view-sct .dm-t{background:none}#view-sct .dm-t tr.dm-r{display:flex;flex-wrap:wrap;gap:0 8px;padding:9px 12px}#view-sct .dm-t td[data-l="Tên"]{order:0;flex:1 1 100%;font-size:14.5px}#view-sct .dm-t td[data-l="Ngày"]{order:1}#view-sct .dm-t td[data-l="Việc"]{order:2;font-size:12.5px}#view-sct .dm-t td[data-l="Chủ trì"]{order:3;flex:1 1 100%;font-size:12.5px;color:#4a574d}#view-sct .dm-t td.dm-kl{order:4;flex:1 1 100%;max-width:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#view-sct .dm-t td:empty{display:none!important}
+}
 #view-sct .sc-paper{max-width:860px;margin:14px auto 60px;background:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(15,23,42,.08);padding:18px 26px 30px}
 #view-sct .sc-ttl{width:100%;border:0;border-bottom:1px solid #eef2f7;font-size:22px;font-weight:700;color:#0b3d6e;padding:4px 0 8px;background:transparent;outline:none}
 #view-sct .sc-stamp{font-size:12px;color:#94a3b8;margin:6px 0 10px}
@@ -27267,14 +27287,14 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
   function drawPages() {
     const u = $('#view-sct .sc-pgs'); if (!u) return; const ps = pagesIn(S.sec), s = secOf(S.sec);
     const h = $('#view-sct .sc-c2 h4 .nm'); if (h) h.textContent = s ? s.name : '';
-    u.innerHTML = ps.length ? ps.map(p => `<li><button type="button" class="sc-pi${p.id === S.cur ? ' on' : ''}" data-sc-pg="${e(p.id)}"><b>${e(p.title || 'Trang chưa có tên')}</b><span>${e(plain(p.html).slice(0, 140) || 'Chưa có nội dung')}</span><small>${e(shortD(p.updated))}</small></button></li>`).join('')
+    u.innerHTML = ps.length ? ps.map(p => `<li><button type="button" class="sc-pi${p.id === S.cur ? ' on' : ''}" data-sc-pg="${e(p.id)}"><b>${e(p.title || noTtl(p))}</b><span>${e(plain(p.html).slice(0, 140) || 'Chưa có nội dung')}</span><small>${e(shortD(p.updated))}</small></button></li>`).join('')
       : `<li class="sc-empty">${S.loaded || !SRV() ? 'Chưa có trang nào. Bấm ＋ để tạo trang mới.' : 'Đang mở sổ…'}</li>`;
   }
   function docHTML() {
     const p = S.items[S.cur];
     if (!live(p) || p.type !== 'page') return `<div class="sc-blank"><div><b>Chưa mở trang nào</b>Chọn một trang ở danh sách, hoặc tạo Biên bản họp, Nhật ký hôm nay.<div style="margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button type="button" class="sc-b pri" data-sc-new="hop">＋ Biên bản họp</button><button type="button" class="sc-b" data-sc-new="nk">＋ Nhật ký hôm nay</button></div></div></div>`;
     const mic = !!(window.SpeechRecognition || window.webkitSpeechRecognition || window.MediaRecorder);
-    return `<div class="sc-tools" data-sc-tools><button type="button" class="sc-back" data-sc-pane="pages">‹ Trang</button>${mic ? '<button type="button" class="sc-mic" data-sc-c="mic" title="Giọng nói thành văn bản: nói trực tiếp vào đề mục, hoặc ghi âm cuộc họp để AI chép lời">🎤 Giọng nói thành văn bản</button><span class="sep"></span>' : ''}
+    return `<div class="sc-tools" data-sc-tools><button type="button" class="sc-back" data-sc-pane="pages">‹ Trang</button>${mic ? '<button type="button" class="sc-mic" data-sc-c="mic" title="Giọng nói thành văn bản: nói trực tiếp vào đề mục, hoặc ghi âm cuộc họp để AI chép lời">🎤 <span class="tL">Giọng nói thành văn bản</span><span class="tS">Giọng nói</span></button><span class="sep"></span>' : ''}
       <button type="button" data-sc-c="bold" title="Đậm"><b>B</b></button><button type="button" data-sc-c="italic" title="Nghiêng"><i>I</i></button><button type="button" data-sc-c="underline" title="Gạch chân"><u>U</u></button><button type="button" data-sc-c="mark" title="Tô sáng">🖍</button><span class="sep"></span>
       <button type="button" data-sc-c="h2" title="Đề mục">H</button><button type="button" data-sc-c="ul" title="Gạch đầu dòng">•</button><button type="button" data-sc-c="ol" title="Đánh số">1.</button><button type="button" data-sc-c="todo" title="Việc cần làm – ô đánh dấu (Ctrl+1)">☑</button><span class="sep"></span>
       <button type="button" data-sc-c="time" title="Chèn giờ hiện tại">🕒</button><button type="button" data-sc-c="date" title="Chèn ngày hôm nay">📅</button><span class="sep"></span>
@@ -27302,8 +27322,9 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
     const v = $('#view-sct'); if (!v || App.view !== 'sct') return; ensureUser();
     if (S.cur && !live(S.items[S.cur])) S.cur = null; if (!secOf(S.sec)) S.sec = sections()[0].id;
     const nav = [['nb', '📓', 'Sổ'], ['dm', '📋', 'Danh mục'], ['st', '🟨', 'Ghi chú dán'], ['sr', '🔍', 'Tìm kiếm']];
+    v.classList.toggle('sc-pg', S.view === 'nb' && S.pane === 'page' && !!S.cur);
     v.innerHTML = `<div class="sc-top"><h2>📓 Sổ công tác</h2><span class="sc-st${S.err ? ' err' : ''}">${e(S.st)}</span><div class="sc-nav">${nav.map(([k, i, t]) => `<button type="button" data-sc-v="${k}" class="${S.view === k ? 'on' : ''}"><i>${i}</i> ${t === 'Ghi chú dán' ? '<span class="tL">Ghi chú dán</span><span class="tS">Ghi chú</span>' : t === 'Tìm kiếm' ? '<span class="tL">Tìm kiếm</span><span class="tS">Tìm</span>' : t}</button>`).join('')}</div><div class="sc-new">
-      <button type="button" class="sc-b pri" data-sc-new="hop" title="Biên bản họp: thời gian, thành phần, nội dung, ý kiến, kết luận, việc cần làm"><span class="tL">＋ Biên bản họp</span><span class="tS">＋ Họp</span></button><button type="button" class="sc-b" data-sc-new="nk" title="Nhật ký công việc hôm nay (mỗi ngày một trang)"><span class="tL">＋ Nhật ký hôm nay</span><span class="tS">＋ Nhật ký</span></button>      <button type="button" class="sc-b" data-sc-io title="Sao lưu, nhập dữ liệu từ ứng dụng Sổ công tác cũ"><span class="tL">⇅ Sao lưu / Nhập</span><span class="tS">⇅</span></button></div></div>
+      <button type="button" class="sc-b pri" data-sc-new="hop" title="Biên bản họp: thời gian, thành phần, nội dung, ý kiến, kết luận, việc cần làm"><span class="tL">＋ Biên bản họp</span><span class="tS">＋ Họp</span></button><button type="button" class="sc-b" data-sc-new="nk" title="Nhật ký công việc hôm nay (mỗi ngày một trang)"><span class="tL">＋ Nhật ký hôm nay</span><span class="tS">＋ Nhật ký</span></button>      <button type="button" class="sc-b" data-sc-io title="Sao lưu, nhập dữ liệu từ ứng dụng Sổ công tác cũ"><span class="tL">⇅ Sao lưu / Nhập</span><span class="tS">⇅</span></button></div><button type="button" class="sc-plus" data-sc-plus aria-label="Tạo mới" aria-expanded="false">＋</button><div class="sc-mn" data-sc-mn hidden><button type="button" data-sc-new="hop">📝 Biên bản họp</button><button type="button" data-sc-new="nk">📓 Nhật ký hôm nay</button><button type="button" data-sc-new="sticky">🟨 Ghi chú dán</button><button type="button" data-sc-io>⇅ Sao lưu / Nhập</button></div></div>
       ${S.view === 'st' ? stickyHTML() : S.view === 'sr' ? searchHTML() : S.view === 'dm' ? dmHTML() : `<div class="sc-body" data-p="${e(S.pane)}">
         <div class="sc-col sc-c1"><h4><span class="sp">Phân mục</span><button type="button" data-sc-addsec title="Thêm phân mục">＋</button></h4><ul class="sc-secs"></ul></div>
         <div class="sc-col sc-c2"><h4><button type="button" class="sc-back" data-sc-pane="secs" style="font-size:14px">‹</button><span class="sp nm"></span><button type="button" data-sc-secopt title="Đổi tên, màu, xóa phân mục">⋯</button><button type="button" data-sc-new="here" title="Trang mới trong phân mục này">＋</button></h4><ul class="sc-pgs"></ul></div>
@@ -27337,7 +27358,7 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
        ghi thẳng vào đề mục đã chọn (không cần đặt con trỏ, không bật bàn phím trên điện thoại),
        Ý kiến → mỗi người phát biểu một dòng "Tên: nội dung"; lệnh nói: xuống dòng, dấu chấm, dấu phẩy, dấu hỏi.
      Chế độ 2 – Ghi âm → AI chép lời: ghi âm cả buổi họp (lưu trên máy), AI nghe & tách thành Nội dung / Ý kiến / Kết luận / Việc cần làm. */
-  const V = { open: false, mode: 'live', tgt: '', who: '', ts: false, want: false, on: false, rec: null, newBlk: true, lastT: 0, fail: 0,
+  const V = { rm: null, txt: [], out: [], q: [], sens: (() => { try { return localStorage.getItem('phr_vo_sens') || 'phong'; } catch (_) { return 'phong'; } })(), root: null, part: '', open: false, mode: 'live', tgt: '', who: '', ts: false, want: false, on: false, rec: null, newBlk: true, lastT: 0, fail: 0,
     mr: null, chunks: [], t0: 0, tick: null, list: [], ai: null, busy: false };
   const SRc = () => window.SpeechRecognition || window.webkitSpeechRecognition;
   const MRok = () => !!(window.MediaRecorder && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
@@ -27345,7 +27366,8 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
   const vq = s => $('#view-sct [data-sc-voice] ' + s);
   const plainT = n => (n.textContent || '').replace(/\s+/g, ' ').trim();
   /* các đề mục (H2) của trang làm đích ghi */
-  function heads() { const x = ed(); return x ? [...x.querySelectorAll(':scope > h2')] : []; }
+  const edX = () => V.root || ed();   // trang đang mở, hoặc bản nháp của trang đang ghi khi người dùng đã chuyển sang trang khác
+  function heads() { const x = edX(); return x ? [...x.querySelectorAll(':scope > h2')] : []; }
   function kindOf(h) {
     if (/ý kiến|phát biểu/i.test(plainT(h))) return 'yk';
     let n = h.nextElementSibling; while (n && n.tagName !== 'H2') { if (n.tagName === 'UL' || n.tagName === 'OL') return n.classList.contains('todo') ? 'todo' : 'li'; if (n.tagName === 'P' && plainT(n)) return 'p'; n = n.nextElementSibling; }
@@ -27353,7 +27375,7 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
   }
   function defTgt() { const hs = heads().map(plainT); const i = hs.findIndex(t => /^nội dung/i.test(t)); return i >= 0 ? hs[i] : (hs[hs.length - 1] || ''); }
   function speakers() {
-    const x = ed(), out = []; if (!x) return out; const add = s => { s = String(s || '').replace(/[:：]\s*$/, '').trim(); if (s && s.length < 60 && !/^người phát biểu$/i.test(s) && !out.includes(s)) out.push(s); };
+    const x = edX(), out = []; if (!x) return out; const add = s => { s = String(s || '').replace(/[:：]\s*$/, '').trim(); if (s && s.length < 60 && !/^người phát biểu$/i.test(s) && !out.includes(s)) out.push(s); };
     x.querySelectorAll('li > b:first-child').forEach(b => add(b.textContent));
     const tp = [...x.querySelectorAll(':scope > p')].find(p => /^(thành phần|chủ trì)\s*:/i.test(plainT(p)));
     [...x.querySelectorAll(':scope > p')].filter(p => /^(thành phần|chủ trì)\s*:/i.test(plainT(p))).forEach(p => plainT(p).replace(/^[^:]+:/, '').split(/[,;]|\s-\s/).forEach(add));
@@ -27362,25 +27384,29 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
   function vHTML() {
     if (!V.open || V.pid !== S.cur) return '';
     const hs = heads().map(plainT); if (!V.tgt || (V.tgt !== '@' && !hs.includes(V.tgt))) V.tgt = defTgt() || '@';
-    const h = heads().find(x => plainT(x) === V.tgt), k = h ? kindOf(h) : '', sp = speakers(), live = V.mode === 'live';
-    return `<div class="sc-voice" data-sc-voice><div class="vr"><b>🎙 Giọng nói thành văn bản</b><span class="vseg"><button type="button" data-vo-m="live" class="${live ? 'on' : ''}">Nhận dạng trực tiếp</button><button type="button" data-vo-m="rec" class="${live ? '' : 'on'}">Ghi âm → AI chép lời</button></span><span class="sp"></span><button type="button" data-vo-x title="Đóng">✕</button></div>
-      ${live ? `<div class="vr"><label>Ghi vào <select data-vo-t><option value="@"${V.tgt === '@' ? ' selected' : ''}>Vị trí con trỏ</option>${hs.map(t => `<option${t === V.tgt ? ' selected' : ''}>${e(t)}</option>`).join('')}</select></label>
-        ${k === 'yk' ? `<label>Người phát biểu <input data-vo-who list="vo-sp" value="${e(V.who)}" placeholder="Tên / chức vụ"></label><datalist id="vo-sp">${sp.map(s => `<option value="${e(s)}">`).join('')}</datalist>` : ''}
+    const h = heads().find(x => plainT(x) === V.tgt), k = h ? kindOf(h) : '', sp = speakers(), live = V.mode === 'live', rm = V.rm, run = live ? V.want : !!rm;
+    const old = V.list.filter(a => a.pid === V.pid);
+    return `<div class="sc-voice${run ? ' run' : ''}" data-sc-voice><div class="vr v1"><span class="vseg"><button type="button" data-vo-m="room" class="${live ? '' : 'on'}" title="Nghe cả phòng họp, tự khuếch đại giọng ở xa; AI chép lời từng đoạn">Phòng họp</button><button type="button" data-vo-m="live" class="${live ? 'on' : ''}" title="Chữ hiện ngay khi nói, cần nói gần micro">Nói gần</button></span><button type="button" class="vgo${run ? ' on' : ''}" data-vo-go>${run ? '■ Dừng' : '● Bắt đầu'}</button><button type="button" class="vx" data-vo-x title="Đóng" aria-label="Đóng bảng giọng nói">✕</button></div>
+      <div class="vr v2"><span class="vst" data-vo-st>${live ? (V.want ? (V.on ? '🔴 Đang nghe…' : 'Đang bật micro…') : SRc() ? 'Chữ hiện ngay khi nói; để micro cách miệng dưới 50 cm.' : 'Trình duyệt này không có chế độ Nói gần – dùng Phòng họp.') : e(roomSt())}</span>${!live && rm ? '<span class="vlv" aria-hidden="true"><i data-vo-lv></i></span>' : ''}</div>
+      <details class="vopt"${V.opt ? ' open' : ''}><summary>⚙ Ghi vào: <b>${e(V.tgt === '@' ? 'vị trí con trỏ' : V.tgt)}</b>${live ? '' : ' · ' + SENS[V.sens][0]}</summary><div class="vr"><label>Ghi vào <select data-vo-t><option value="@"${V.tgt === '@' ? ' selected' : ''}>Vị trí con trỏ</option>${hs.map(t => `<option${t === V.tgt ? ' selected' : ''}>${e(t)}</option>`).join('')}</select></label>
+        ${live ? '' : `<label>Khoảng cách <select data-vo-sens>${Object.keys(SENS).map(x => `<option value="${x}"${x === V.sens ? ' selected' : ''}>${SENS[x][0]}</option>`).join('')}</select></label>`}
         <label class="vck"><input type="checkbox" data-vo-ts${V.ts ? ' checked' : ''}> Ghi giờ</label></div>
-        ${k === 'yk' && sp.length ? `<div class="vr vchips">${sp.map(s => `<button type="button" data-vo-sp="${e(s)}" class="${s === V.who ? 'on' : ''}">${e(s)}</button>`).join('')}</div>` : ''}
-        <div class="vr"><button type="button" class="vgo${V.want ? ' on' : ''}" data-vo-go>${V.want ? '■ Dừng' : '● Bắt đầu nói'}</button><span class="vst" data-vo-st>${V.want ? (V.on ? '🔴 Đang nghe…' : 'Đang bật micro…') : SRc() ? 'Sẵn sàng' : 'Trình duyệt này không nhận dạng giọng nói trực tiếp – dùng “Ghi âm → AI chép lời”.'}</span></div>
-        <div class="vpart" data-vo-part></div>
-        <div class="vhint">Nói liền mạch, rõ ràng. Lệnh: “<b>xuống dòng</b>”, “<b>dấu chấm</b>”, “<b>dấu phẩy</b>”, “<b>dấu hỏi</b>”. Đổi người phát biểu thì bấm tên ở trên – chương trình tự mở dòng mới.${isIOS ? ' iPhone: cần bật <b>Cài đặt → Cài đặt chung → Bàn phím → Bật Đọc chính tả</b>.' : ''}</div>`
-      : `<div class="vr"><button type="button" class="vgo${V.mr ? ' on' : ''}" data-vo-rec>${V.mr ? '■ Dừng ghi âm' : '● Ghi âm cuộc họp'}</button><span class="vst" data-vo-st>${V.mr ? '🔴 Đang ghi âm ' + mmss(Date.now() - V.t0) : MRok() ? 'Ghi âm lưu ngay trên máy này; dừng xong bấm 🤖 để AI chép lời.' : 'Trình duyệt không cho ghi âm.'}</span></div>
-        <div data-vo-list>${recListHTML()}</div><div data-vo-ai>${aiHTML()}</div>
-        <div class="vhint">Nên ghi từng đoạn ≤ 30 phút (file nhỏ để AI đọc nhanh). AI dùng khóa đã cài ở <b>Trợ lý AI</b> (Google Gemini nghe được âm thanh).</div>`}</div>`;
+        <div class="vhint">${live ? 'Lệnh nói: “<b>xuống dòng</b>”, “<b>dấu chấm</b>”, “<b>dấu phẩy</b>”, “<b>dấu hỏi</b>”.' + (isIOS ? ' iPhone: cần bật <b>Cài đặt → Cài đặt chung → Bàn phím → Bật Đọc chính tả</b>.' : '') : 'Đặt điện thoại giữa bàn, không úp micro, giữ màn hình mở. Giọng nói được gửi tới trợ lý AI để chép lời theo từng đoạn 20–50 giây; đoạn im lặng không gửi. Ghi sẵn tên ở mục Thành phần để AI viết đúng tên riêng.'}</div></details>
+      ${k === 'yk' ? `<div class="vr"><label>Người phát biểu <input data-vo-who list="vo-sp" value="${e(V.who)}" placeholder="Tên / chức vụ"></label><datalist id="vo-sp">${sp.map(s => `<option value="${e(s)}">`).join('')}</datalist></div>${sp.length ? `<div class="vr vchips">${sp.map(s => `<button type="button" data-vo-sp="${e(s)}" class="${s === V.who ? 'on' : ''}">${e(s)}</button>`).join('')}</div>` : ''}` : ''}
+      ${live ? '<div class="vpart" data-vo-part></div>' : ''}
+      ${!run && V.txt.length && V.txt.pid === V.pid && !V.busy && !V.ai ? '<div class="vr"><button type="button" class="pri" data-vo-sum>🤖 Tổng hợp thành biên bản</button><span class="vhint">Tách ý kiến, kết luận, việc cần làm từ lời đã chép.</span></div>' : ''}
+      <div data-vo-ai>${aiHTML()}</div>
+      ${!live && !rm && old.length ? `<details class="vopt"><summary>🎧 Bản ghi âm đã lưu trên máy (${old.length})</summary><div data-vo-list>${recListHTML()}</div></details>` : ''}</div>`;
   }
   const mmss = ms => { const s = Math.max(0, Math.round(ms / 1000)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
   function vRedraw() { if (vRedraw.busy) return; vRedraw.busy = 1; try { vRedraw0(); } catch (_) { } vRedraw.busy = 0; }
-  function vRedraw0() { const o = $('#view-sct [data-sc-voice]'); const h = vHTML(); if (o) { if (h) o.outerHTML = h; else o.remove(); } else if (h) { const t = $('#view-sct [data-sc-tools]'); if (t) t.insertAdjacentHTML('afterend', h); } const b = $('#view-sct [data-sc-c="mic"]'); if (b) b.classList.toggle('mic-on', !!(V.want || V.mr)); }
+  function vRedraw0() { const o = $('#view-sct [data-sc-voice]'); const h = vHTML(); if (o) { if (h) o.outerHTML = h; else o.remove(); } else if (h) { const t = $('#view-sct [data-sc-tools]'); if (t) t.insertAdjacentHTML('afterend', h); } const b = $('#view-sct [data-sc-c="mic"]'); if (b) b.classList.toggle('mic-on', !!(V.want || V.rm)); }
   function toggleMic() {
-    if (V.open && V.pid === S.cur) { if (V.want) liveStop(); V.open = false; return vRedraw(); }
-    V.open = true; V.pid = S.cur; V.mode = SRc() ? 'live' : 'rec'; V.tgt = ''; vRedraw(); if (V.mode === 'rec') recLoad();
+    if (V.rm && V.pid !== S.cur) { toast('Đang nghe cho trang khác – dừng ở trang đó trước.', true); return openPage(V.pid); }
+    if (V.open && V.pid === S.cur) { if (V.rm) return toast('Đang nghe – bấm ■ Dừng trước khi đóng.', true); if (V.want) liveStop(); V.open = false; return vRedraw(); }
+    if (V.want) liveStop();
+    V.open = true; V.pid = S.cur; V.opt = false; let m = ''; try { m = localStorage.getItem('phr_vo_mode') || ''; } catch (_) { }
+    V.mode = !MRok() ? 'live' : m === 'live' && SRc() ? 'live' : 'room'; V.tgt = ''; vRedraw(); recLoad();
   }
   /* --- chèn văn bản vào đề mục --- */
   function tidy(t) {
@@ -27397,10 +27423,10 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
     edChanged();
   }
   function put1(t) {
-    const x = ed(); if (!x) return; const now = Date.now();
+    const x = edX(); if (!x) return; const now = Date.now();
     if (now - V.lastT > 9000) V.newBlk = true; V.lastT = now;
     const stamp = V.ts ? '[' + nowHM() + '] ' : '';
-    if (V.tgt === '@') { if (!inEd()) caretEnd(x); document.execCommand('insertText', false, (V.newBlk ? cap(t) : t) + ' '); V.newBlk = false; return; }
+    if (V.tgt === '@' && !V.root) { if (!inEd()) caretEnd(x); document.execCommand('insertText', false, (V.newBlk ? cap(t) : t) + ' '); V.newBlk = false; return; }
     let h = heads().find(n => plainT(n) === V.tgt);
     if (!h) { h = document.createElement('h2'); h.textContent = V.tgt || 'Nội dung'; x.appendChild(h); }
     const k = kindOf(h), R = secRange(h), last = R[R.length - 1] || h;
@@ -27427,11 +27453,11 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
       }
     }
     V.newBlk = false;
-    if (node) { node.classList.add('vo-new'); setTimeout(() => { node.classList.remove('vo-new'); if (!node.className) node.removeAttribute('class'); edChanged(); }, 1600); try { node.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) { } }
+    if (node && !V.root) { node.classList.add('vo-new'); setTimeout(() => { node.classList.remove('vo-new'); if (!node.className) node.removeAttribute('class'); edChanged(); }, 1600); try { node.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) { } }
   }
   /* --- nhận dạng trực tiếp, tự nối lại khi bị ngắt --- */
   function liveStart() {
-    const SR = SRc(); if (!SR) return toast('Trình duyệt này chưa nhận dạng giọng nói trực tiếp – dùng “Ghi âm → AI chép lời”.', true);
+    const SR = SRc(); if (!SR) return toast('Trình duyệt này chưa nhận dạng giọng nói trực tiếp – dùng chế độ Phòng họp.', true);
     V.want = true; V.fail = 0; V.newBlk = true; vRedraw(); liveRun();
   }
   function liveRun() {
@@ -27439,45 +27465,154 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
     try { r = new SR(); } catch (er) { V.want = false; vRedraw(); return toast('Không bật được nhận dạng: ' + er.message, true); }
     V.rec = r; r.lang = 'vi-VN'; r.continuous = !isIOS; r.interimResults = true; r.maxAlternatives = 1;
     r.onstart = () => { V.on = true; const s = vq('[data-vo-st]'); if (s) s.textContent = '🔴 Đang nghe…'; const b = $('#view-sct [data-sc-c="mic"]'); if (b) b.classList.add('mic-on'); };
-    r.onresult = ev => { let part = ''; for (let i = ev.resultIndex; i < ev.results.length; i++) { const x = ev.results[i]; if (x.isFinal) { V.fail = 0; putText(x[0].transcript); } else part += x[0].transcript; } const p = vq('[data-vo-part]'); if (p) p.textContent = part; };
+    r.onresult = ev => { let part = ''; for (let i = ev.resultIndex; i < ev.results.length; i++) { const x = ev.results[i]; if (x.isFinal) { V.fail = 0; V.part = ''; putText(x[0].transcript); } else part += x[0].transcript; } V.part = part; const p = vq('[data-vo-part]'); if (p) p.textContent = part; };
     r.onerror = ev => {
       const er = ev.error;
       if (er === 'no-speech' || er === 'aborted') return;
-      if (er === 'not-allowed' || er === 'service-not-allowed') { V.want = false; toast(isIOS ? 'iPhone chưa cho phép nhận dạng giọng nói: bật Cài đặt → Cài đặt chung → Bàn phím → Đọc chính tả, và cho Safari dùng Micro. Hoặc dùng “Ghi âm → AI chép lời”.' : 'Chưa được phép dùng micro – bấm biểu tượng ổ khóa trên thanh địa chỉ để cho phép.', true); return; }
-      if (++V.fail >= 4) { V.want = false; toast('Nhận dạng giọng nói bị gián đoạn (' + er + '). Kiểm tra mạng, hoặc dùng “Ghi âm → AI chép lời”.', true); }
+      if (er === 'not-allowed' || er === 'service-not-allowed') { V.want = false; toast(isIOS ? 'iPhone chưa cho phép nhận dạng giọng nói: bật Cài đặt → Cài đặt chung → Bàn phím → Đọc chính tả, và cho Safari dùng Micro. Hoặc dùng chế độ Phòng họp.' : 'Chưa được phép dùng micro – bấm biểu tượng ổ khóa trên thanh địa chỉ để cho phép.', true); return; }
+      if (++V.fail >= 4) { V.want = false; toast('Nhận dạng giọng nói bị gián đoạn (' + er + '). Kiểm tra mạng, hoặc dùng chế độ Phòng họp.', true); }
     };
-    r.onend = () => { V.on = false; const p = vq('[data-vo-part]'); if (p) p.textContent = ''; if (V.want) setTimeout(liveRun, 250); else vRedraw(); };
+    r.onend = () => { V.on = false; if (V.part && S.cur === V.pid) { const t = V.part; V.part = ''; putText(t); } const p = vq('[data-vo-part]'); if (p) p.textContent = ''; if (V.want && S.cur !== V.pid) V.want = false; if (V.want) setTimeout(liveRun, 40); else vRedraw(); };
     try { r.start(); } catch (er) { if (V.want) setTimeout(liveRun, 600); }
   }
   function liveStop() { V.want = false; try { V.rec && V.rec.stop(); } catch (_) { } V.on = false; vRedraw(); }
   /* --- ghi âm (lưu IndexedDB trên máy) --- */
   const ADB = () => new Promise((ok, no) => { const q = indexedDB.open('phr_sc_audio', 1); q.onupgradeneeded = () => q.result.createObjectStore('a', { keyPath: 'id' }); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
   async function aTx(mode, fn) { const db = await ADB(); return new Promise((ok, no) => { const tx = db.transaction('a', mode), st = tx.objectStore('a'); const r = fn(st); tx.oncomplete = () => ok(r && r.result); tx.onerror = () => no(tx.error); }); }
-  async function recLoad() { try { const all = await aTx('readonly', st => st.getAll()); V.list = (all || []).filter(a => a.pid === V.pid).sort((a, b) => b.t - a.t); } catch (_) { V.list = []; } const l = vq('[data-vo-list]'); if (l) l.innerHTML = recListHTML(); }
+  async function recLoad() { try { const all = await aTx('readonly', st => st.getAll()); V.list = (all || []).filter(a => a.pid === V.pid).sort((a, b) => b.t - a.t); } catch (_) { V.list = []; } const l = vq('[data-vo-list]'); if (l) l.innerHTML = recListHTML(); else if (V.open && !V.rm && !V.want && V.list.length) vRedraw(); }
   function recListHTML() {
     if (!V.list.length) return '';
     return `<div class="vlist">${V.list.map(a => `<div class="vit"><span class="vn">🎧 ${e(new Date(a.t).toLocaleString('vi-VN'))} · ${mmss(a.dur)} · ${(a.blob.size / 1048576).toFixed(1)} MB</span><audio controls preload="none" src="${URL.createObjectURL(a.blob)}"></audio><span class="vb"><button type="button" data-vo-ai="${e(a.id)}"${V.busy ? ' disabled' : ''}>🤖 AI chép lời</button><button type="button" data-vo-dl="${e(a.id)}">⬇ Tải</button><button type="button" data-vo-del="${e(a.id)}" title="Xóa bản ghi">🗑</button></span></div>`).join('')}</div>`;
   }
-  async function recStart() {
-    if (!MRok()) return toast('Trình duyệt không cho ghi âm.', true);
-    let stm; try { stm = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } }); } catch (er) { return toast('Chưa được phép dùng micro: ' + (er.message || er.name), true); }
-    const mt = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m)) || '';
-    const mr = new MediaRecorder(stm, Object.assign({ audioBitsPerSecond: 32000 }, mt ? { mimeType: mt } : {}));
-    V.mr = mr; V.chunks = []; V.t0 = Date.now();
-    mr.ondataavailable = ev => { if (ev.data && ev.data.size) V.chunks.push(ev.data); };
-    mr.onstop = async () => {
-      stm.getTracks().forEach(t => t.stop()); clearInterval(V.tick);
-      const blob = new Blob(V.chunks, { type: (mr.mimeType || mt || 'audio/webm').split(';')[0] }), a = { id: 'a' + Date.now(), pid: V.pid, t: V.t0, dur: Date.now() - V.t0, blob };
-      V.mr = null; V.chunks = [];
-      try { await aTx('readwrite', st => st.put(a)); } catch (_) { toast('Không lưu được bản ghi vào máy – hãy bấm ⬇ Tải ngay.', true); }
-      V.list.unshift(a); vRedraw(); toast('Đã lưu bản ghi ' + mmss(a.dur) + '. Bấm 🤖 AI chép lời để đưa vào biên bản.');
+  /* ---------- V22.569: PHÒNG HỌP – NGHE GIỌNG Ở XA ----------
+     Micro mở ở chế độ không lọc (tắt khử ồn, khử vọng – hai bộ lọc này coi giọng ở xa là tiếng ồn và xóa đi), lọc tiếng ù, tự khuếch đại theo độ lớn giọng nói,
+     cắt đoạn ở chỗ ngừng nói, chuẩn âm lượng rồi gửi AI chép lời. Đồng thời lưu bản ghi âm đầy đủ trên máy. */
+  const SENS = { gan: ['Gần (dưới 1 m)', 5], phong: ['Phòng họp (1–4 m)', 20], xa: ['Xa (trên 4 m)', 50] };
+  function roomSt() {
+    const r = V.rm, n = V.q.length; if (!r) return n ? `AI đang chép nốt ${n} đoạn…` : V.note || 'Nghe cả phòng, tự khuếch đại giọng ở xa. Chữ hiện sau khoảng 30–60 giây.';
+    const nghe = r.cut ? 'Micro bị ngắt' : Date.now() - r.lastV < 1500 ? 'Nghe rõ giọng nói' : Date.now() - r.lastV > 20000 ? 'Chưa nghe thấy giọng nói' : 'Đang nghe…';
+    return `🔴 ${mmss(Date.now() - r.t0)} · ${nghe}${r.noai ? ' · ' + r.noai : n ? ` · AI chép ${n} đoạn` : ''}`;
+  }
+  function wav16(a) {
+    const n = a.length, b = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, t) => { for (let i = 0; i < t.length; i++) b.setUint8(o + i, t.charCodeAt(i)); };
+    w(0, 'RIFF'); b.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); b.setUint32(16, 16, true); b.setUint16(20, 1, true); b.setUint16(22, 1, true); b.setUint32(24, 16000, true); b.setUint32(28, 32000, true); b.setUint16(32, 2, true); b.setUint16(34, 16, true); w(36, 'data'); b.setUint32(40, n * 2, true);
+    let pk = 0; for (let i = 0; i < n; i++) { const v = Math.abs(a[i]); if (v > pk) pk = v; } const g = pk > .001 ? Math.min(6, .95 / pk) : 1;
+    for (let i = 0; i < n; i++) b.setInt16(44 + i * 2, Math.max(-1, Math.min(1, a[i] * g)) * 32767, true);
+    return new Blob([b.buffer], { type: 'audio/wav' });
+  }
+  async function roomStart() {
+    if (V.rm || V.starting) return; if (!MRok()) return toast('Trình duyệt không cho dùng micro.', true);
+    V.starting = true; const AC = window.AudioContext || window.webkitAudioContext; let ctx, stm;
+    try {
+      ctx = new AC(); try { ctx.resume(); } catch (_) { }   // mở ngay trong cú chạm (iPhone yêu cầu)
+      const C = { echoCancellation: false, noiseSuppression: false, autoGainControl: true, channelCount: 1 };
+      try { stm = await navigator.mediaDevices.getUserMedia({ audio: C }); } catch (er) { if (er.name === 'NotAllowedError') throw er; stm = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    } catch (er) { V.starting = false; try { ctx && ctx.close(); } catch (_) { } return toast('Chưa dùng được micro: ' + (er.name === 'NotAllowedError' ? 'hãy cho phép trang này dùng micro trong cài đặt trình duyệt.' : er.message || er.name), true); }
+    V.starting = false; if (V.txt.pid !== V.pid) { V.txt = []; V.txt.pid = V.pid; } V.ai = null; V.note = ''; V.newBlk = true;
+    const src = ctx.createMediaStreamSource(stm), hp = ctx.createBiquadFilter(), g = ctx.createGain(), cp = ctx.createDynamicsCompressor(), an = ctx.createAnalyser(), pr = ctx.createScriptProcessor(4096, 1, 1), mu = ctx.createGain(), dst = ctx.createMediaStreamDestination();
+    hp.type = 'highpass'; hp.frequency.value = 110; an.fftSize = 2048; cp.threshold.value = -16; cp.ratio.value = 10; cp.attack.value = .003; cp.release.value = .25; mu.gain.value = 0;
+    g.gain.value = Math.min(4, SENS[V.sens][1]);
+    src.connect(hp); hp.connect(an); hp.connect(g); g.connect(cp); cp.connect(pr); pr.connect(mu); mu.connect(ctx.destination); cp.connect(dst);
+    const r = V.rm = { ctx, stm, pr, g, t0: Date.now(), lastV: Date.now(), nf: 0, lv: 0, out: 0, buf: [], n: 0, voice: 0, sil: 0, acc: 0, cnt: 0, pos: 0, noai: '', cut: false }, raw = new Float32Array(an.fftSize), step = ctx.sampleRate / 16000;
+    pr.onaudioprocess = ev => {
+      if (V.rm !== r) return; const x = ev.inputBuffer.getChannelData(0), dt = x.length / ctx.sampleRate; an.getFloatTimeDomainData(raw);
+      let q = 0; for (let i = 0; i < raw.length; i++) q += raw[i] * raw[i]; const rms = Math.sqrt(q / raw.length);
+      r.nf = !r.nf ? rms || 1e-5 : rms < r.nf ? r.nf + (rms - r.nf) * .25 : Math.min(r.nf * (1 + dt * .25), .05);
+      const sp = rms > Math.max(r.nf * 2, .0004);
+      if (sp) { r.lv = r.lv ? r.lv + (rms - r.lv) * (rms > r.lv ? .35 : .06) : rms; g.gain.setTargetAtTime(Math.max(1, Math.min(SENS[V.sens][1], .12 / r.lv)), ctx.currentTime, .12); r.voice += dt; r.sil = 0; r.lastV = Date.now(); } else r.sil += dt;
+      const o = new Float32Array(Math.ceil(x.length / step) + 1); let k = 0, e2 = 0;   // hạ về 16 kHz
+      for (let i = 0; i < x.length; i++) { r.acc += x[i]; r.cnt++; e2 += x[i] * x[i]; if (++r.pos >= step) { r.pos -= step; o[k++] = r.acc / r.cnt; r.acc = 0; r.cnt = 0; } }
+      r.out = Math.sqrt(e2 / x.length); r.buf.push(o.subarray(0, k)); r.n += k; const sec = r.n / 16000;
+      if ((sec >= 20 && r.sil > .6) || sec >= 50) roomCut(r);
     };
-    mr.start(5000); vRedraw();
-    V.tick = setInterval(() => { const s = vq('[data-vo-st]'); if (s && V.mr) s.textContent = '🔴 Đang ghi âm ' + mmss(Date.now() - V.t0); if (Date.now() - V.t0 > 45 * 60000 && V.mr) { V.mr.stop(); toast('Đã tự dừng ở phút 45 – bấm Ghi âm để ghi đoạn tiếp theo.'); } }, 1000);
+    const tr = stm.getAudioTracks()[0]; if (tr) tr.onended = () => { if (V.rm === r) { toast('Micro bị ngắt (cuộc gọi hoặc ứng dụng khác). Bấm Bắt đầu để nghe tiếp.', true); roomStop(); } };
+    ctx.onstatechange = () => { r.cut = ctx.state !== 'running' && ctx.state !== 'closed'; if (r.cut && V.rm === r) setTimeout(() => ctx.resume().catch(() => { }), 300); };
+    r.vis = () => { if (!document.hidden && V.rm === r) { ctx.resume().catch(() => { }); lockScr(r); } }; document.addEventListener('visibilitychange', r.vis); lockScr(r);
+    r.dst = dst; recNew(r); clearInterval(V.tick);
+    V.tick = setInterval(() => {
+      const st = vq('[data-vo-st]'), lv = vq('[data-vo-lv]'); if (st && V.mode === 'room') st.textContent = roomSt(); if (lv) lv.style.width = Math.min(100, Math.round(Math.sqrt(r.out) * 190)) + '%';
+      pill(); if (V.rm === r && Date.now() - r.recT > 30 * 60000) { const m = r.mr; recNew(r); try { m.stop(); } catch (_) { } }
+    }, 250);
+    vRedraw();
+    if (window.phrAI) phrAI.info().then(i => { if (!(i && i.on)) r.noai = 'chỉ ghi âm (trợ lý AI chưa bật)'; }); else r.noai = 'chỉ ghi âm (chưa có trợ lý AI)';
+  }
+  function lockScr(r) { try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(w => { if (V.rm === r) r.wl = w; else w.release(); }).catch(() => { }); } catch (_) { } }
+  function recNew(r) {
+    const mt = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m)) || '', opt = Object.assign({ audioBitsPerSecond: 40000 }, mt ? { mimeType: mt } : {});
+    let m; try { m = new MediaRecorder(r.dst.stream, opt); } catch (_) { try { m = new MediaRecorder(r.stm, opt); } catch (er) { toast('Máy không lưu được bản ghi âm; vẫn chép lời bình thường.', true); r.recT = Date.now(); return; } }
+    const ch = [], t = Date.now(), pid = V.pid; r.mr = m; r.recT = t; m.ondataavailable = ev => { if (ev.data && ev.data.size) ch.push(ev.data); };
+    m.onstop = async () => { if (!ch.length) return; const a = { id: 'a' + t, pid, t, dur: Date.now() - t, blob: new Blob(ch, { type: (m.mimeType || mt || 'audio/webm').split(';')[0] }) }; try { await aTx('readwrite', st => st.put(a)); } catch (_) { toast('Không lưu được bản ghi vào máy – hãy mở Bản ghi âm đã lưu và bấm ⬇ Tải.', true); } if (!V.list.some(x => x.id === a.id)) V.list.unshift(a); if (!V.rm) vRedraw(); };
+    m.start(5000);
+  }
+  function roomCut(r) {
+    const n = r.n, vo = r.voice, B = r.buf; r.buf = []; r.n = 0; r.voice = 0; if (n < 8000 || vo < .5 || r.noai) return;
+    const a = new Float32Array(n); let o = 0; B.forEach(b => { a.set(b, o); o += b.length; }); V.q.push({ pid: V.pid, blob: wav16(a), t: nowHM(), n: 0 }); pump();
+  }
+  function roomStop() {
+    const r = V.rm; if (!r) return; roomCut(r); V.rm = null; clearInterval(V.tick); document.removeEventListener('visibilitychange', r.vis);
+    try { r.mr && r.mr.state !== 'inactive' && r.mr.stop(); } catch (_) { } r.pr.onaudioprocess = null; setTimeout(() => { r.stm.getTracks().forEach(t => { t.onended = null; t.stop(); }); try { r.ctx.close(); } catch (_) { } }, 300);
+    try { r.wl && r.wl.release(); } catch (_) { } if (r.noai) V.note = 'Đã lưu bản ghi âm trên máy; chưa chép lời được: ' + r.noai.replace(/^chỉ ghi âm \(|\)$/g, '') + '.'; pill(); vRedraw();
+  }
+  /* nghe 1 đoạn: máy chủ AI có sẵn → tệp bổ sung PHR_GiongNoi.gs */
+  const noAu = er => /NOAUDIO|(audio|mime|format|unsupported|inline)/i.test(String(er && er.message || er));
+  async function nghe(seg) {
+    const sp = speakers(), p = S.items[seg.pid], data = await b64(seg.blob), ctxT = V.txt.slice(-4).join(' ').slice(-400);
+    const sys = 'Bạn là máy chép lời tiếng Việt. Chỉ chép đúng những gì nghe được trong file âm thanh đính kèm, không tóm tắt, không thêm, không đoán. Nếu yêu cầu không kèm file âm thanh, chỉ trả về đúng một từ: NOAUDIO. Nếu không có tiếng người nói rõ, chỉ trả về đúng một từ: TRONG.';
+    const pr = `Chép nguyên văn lời nói trong đoạn ghi âm cuộc họp${p && p.title ? ' “' + p.title + '”' : ''} (thu từ xa, có thể nhỏ và vọng). Viết tiếng Việt có dấu, đủ dấu câu, số viết bằng chữ số, bỏ tiếng ậm ừ. Mỗi lượt nói một dòng; chỉ ghi “Tên: ” ở đầu dòng khi chắc chắn biết người nói. Từ nghe không rõ ghi (không rõ).${sp.length ? '\nTên người dự họp: ' + sp.join(', ') + '.' : ''}${ctxT ? '\nĐoạn ngay trước đó (chỉ để hiểu ngữ cảnh, KHÔNG chép lại): ' + ctxT : ''}\nChỉ trả về lời chép, không giải thích.`;
+    const via = async k => { const r = k ? await Storage.store.call('aiNghe', { sys, prompt: pr, mime: 'audio/wav', data }) : await phrAI.gen(sys, pr, 4000, { files: [{ name: 'doan.wav', mime: 'audio/wav', data }] }); if (!r || typeof r.text !== 'string') throw new Error('NOAUDIO'); const t = r.text.trim(); if (/^\W*NOAUDIO/i.test(t)) throw new Error('NOAUDIO'); return t; };
+    if (V.via != null) return via(V.via);
+    try { const t = await via(0); V.via = 0; return t; } catch (er) { if (!noAu(er)) throw er; try { const t = await via(1); V.via = 1; return t; } catch (e2) { if (/quá tải|429|hết .* lượt/i.test(e2.message)) throw e2; throw new Error('NOAUDIO'); } }
+  }
+  async function pump() {
+    if (pump.on) return; pump.on = true;
+    while (V.q.length) {
+      const g = V.q[0];
+      try {
+        let t = await nghe(g); V.q.shift();
+        t = t.replace(/^```\w*|```$/g, '').trim(); if (/^\W*TRONG\W*$/i.test(t)) t = '';
+        const L = t.split(/\n+/).map(x => x.replace(/^[-•*]\s*/, '').replace(/\*\*/g, '').trim()).filter(x => x && !/^\(?(không rõ|im lặng)\)?\.?$/i.test(x));
+        if (L.length) { if (V.txt.pid === g.pid) V.txt.push(...L); roomPut(g, L); }
+      } catch (er) {
+        if (/NOAUDIO/.test(er.message)) { V.q = []; const m = 'máy chủ AI chưa nghe được âm thanh'; if (V.rm) V.rm.noai = 'chỉ ghi âm (' + m + ')'; V.note = 'Đã lưu bản ghi âm; ' + m + '.'; toast('Máy chủ AI chưa nghe được âm thanh: cần thêm tệp PHR_GiongNoi.gs và chọn Google Gemini ở Trợ lý AI. Bản ghi âm vẫn được lưu trên máy.', true); break; }
+        if (/hết .* lượt/i.test(er.message)) { V.q = []; if (V.rm) V.rm.noai = 'chỉ ghi âm (hết lượt AI hôm nay)'; V.note = 'Đã lưu bản ghi âm; hết lượt AI hôm nay.'; toast(er.message + ' Vẫn tiếp tục ghi âm.', true); break; }
+        if (++g.n >= 4) { V.q.shift(); roomPut(g, ['(Đoạn lúc ' + g.t + ' chưa chép được – nghe lại trong bản ghi âm)']); } else await new Promise(k => setTimeout(k, 8000 * g.n));
+      }
+      const st = vq('[data-vo-st]'); if (st && V.mode === 'room') st.textContent = roomSt();
+    }
+    pump.on = false; if (!V.rm) vRedraw();
+  }
+  function roomPut(g, L) {
+    const off = S.cur !== g.pid || !ed(), p = S.items[g.pid]; if (!live(p)) return; const keep = { who: V.who, tgt: V.tgt };
+    if (off) { V.root = clean(p.html); if (V.tgt === '@' || !heads().some(h => plainT(h) === V.tgt)) V.tgt = defTgt(); }
+    try {
+      const h = heads().find(x => plainT(x) === V.tgt), yk = h && kindOf(h) === 'yk', sp = speakers();
+      L.forEach(x => { V.newBlk = true; const m = /^([^:]{2,40}):\s+(.+)$/.exec(x); if (yk && m) { V.who = m[1].trim(); x = m[2]; } else V.who = keep.who; if (V.tgt === '@' && !V.root) x += '\n'; put1(x); });
+      if (off) { p.html = V.root.innerHTML; touch(p.id); } else edChanged();
+    } finally { V.root = null; Object.assign(V, keep); }
+  }
+  /* đang nghe mà chuyển sang trang / mục khác: nút nổi để quay lại */
+  function pill() {
+    let b = document.getElementById('vo-pill'); const show = V.rm && !vq('[data-vo-go]') || V.rm && App.view !== 'sct';
+    if (!show) { if (b) b.remove(); return; }
+    if (!b) { b = document.createElement('button'); b.id = 'vo-pill'; b.type = 'button'; b.title = 'Về trang đang ghi giọng nói'; b.onclick = () => { App.view = 'sct'; renderAll(); openPage(V.pid); }; document.body.appendChild(b); }
+    b.textContent = '🔴 Đang nghe ' + mmss(Date.now() - V.rm.t0);
+  }
+  async function roomSum() {
+    if (!window.phrAI || V.busy || !V.txt.length) return; V.busy = true; V.ai = null; vRedraw();
+    try {
+      const p = S.items[V.pid], R = await phrAI.gen('Bạn là thư ký cuộc họp của doanh nghiệp Việt Nam. Chỉ dùng thông tin có trong lời chép, không bịa. Chỉ trả về JSON hợp lệ.', `Lời chép cuộc họp “${(p && p.title) || ''}”:\n<<<\n${V.txt.join('\n').slice(-52000)}\n>>>\nTrả về JSON đúng dạng: {"noiDung":["ý chính, mỗi ý 1 câu đầy đủ"],"yKien":[{"who":"tên/chức vụ, không rõ thì ghi 'Thành viên'","t":"tóm tắt ý kiến"}],"ketLuan":["kết luận/chỉ đạo của chủ trì"],"viec":["việc cần làm – người thực hiện – thời hạn nếu có"]}\nVăn phong hành chính, giữ nguyên số liệu, tên riêng.`, 8000);
+      V.ai = aiParse(R.text); V.ai.room = V.tgt;
+    } catch (er) { toast('Chưa tổng hợp được: ' + (er.message || er), true); }
+    V.busy = false; vRedraw();
+  }
+  function aiParse(t) {
+    const s = String(t || ''), i = s.indexOf('{'), j = s.lastIndexOf('}'); if (i < 0) throw new Error(/NOAUDIO/.test(s) ? 'NOAUDIO' : 'AI không trả kết quả đúng dạng: ' + s.slice(0, 160));
+    const o = JSON.parse(s.slice(i, j + 1)), arr = v => Array.isArray(v) ? v.filter(Boolean) : [];
+    return { noiDung: arr(o.noiDung), yKien: arr(o.yKien).map(x => typeof x === 'string' ? { t: x } : x), ketLuan: arr(o.ketLuan), viec: arr(o.viec), nguyenVan: String(o.nguyenVan || '').trim() };
   }
   const b64 = blob => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = () => no(r.error); r.readAsDataURL(blob); });
   function aiHTML() {
-    const A = V.ai; if (V.busy) return '<div class="vai"><span class="ai-spin"></span> AI đang nghe và chép lời… (1–3 phút tùy độ dài)</div>'; if (!A) return '';
+    const A = V.ai; if (V.busy) return '<div class="vai"><span class="ai-spin"></span> AI đang xử lý… (1–3 phút tùy độ dài)</div>'; if (!A) return '';
     const sec = (t, a) => a && a.length ? `<h5>${t}</h5><ul>${a.map(x => `<li>${x.who ? '<b>' + e(x.who) + ':</b> ' : ''}${e(x.t || x)}</li>`).join('')}</ul>` : '';
     return `<div class="vai"><b>Kết quả AI chép lời</b>${sec('Nội dung cuộc họp', A.noiDung)}${sec('Ý kiến', A.yKien)}${sec('Kết luận', A.ketLuan)}${sec('Việc cần làm', A.viec)}
       <div class="vr"><button type="button" class="pri" data-vo-ins="s">⤵ Chèn vào các đề mục của biên bản</button>${A.nguyenVan ? '<button type="button" data-vo-ins="nv">⤵ Chèn lời nguyên văn</button>' : ''}<button type="button" data-vo-ins="x">Bỏ</button></div></div>`;
@@ -27489,34 +27624,32 @@ body.sx-full #view-sx{position:fixed!important;inset:0!important;z-index:1500!im
     V.busy = true; V.ai = null; vRedraw();
     try {
       const p = S.items[S.cur], data = await b64(a.blob), sp = speakers();
-      const sys = 'Bạn là thư ký cuộc họp của doanh nghiệp Việt Nam. Nghe file ghi âm tiếng Việt, chép lời chính xác, không bịa nội dung không có trong ghi âm. Chỉ trả về JSON hợp lệ.';
+      const sys = 'Bạn là thư ký cuộc họp của doanh nghiệp Việt Nam. Nghe file ghi âm tiếng Việt, chép lời chính xác, không bịa nội dung không có trong ghi âm. Nếu yêu cầu không kèm file âm thanh, chỉ trả về đúng một từ: NOAUDIO. Chỉ trả về JSON hợp lệ.';
       const prompt = `Nghe file ghi âm cuộc họp "${(p && p.title) || ''}".${sp.length ? ' Những người có thể phát biểu: ' + sp.join(', ') + '.' : ''}
 Trả về JSON đúng dạng:
 {"noiDung":["các ý chính được trình bày, mỗi ý 1 câu đầy đủ"],"yKien":[{"who":"tên/chức vụ người nói (nếu nhận ra, không rõ thì ghi 'Thành viên')","t":"tóm tắt ý kiến"}],"ketLuan":["kết luận/chỉ đạo của chủ trì"],"viec":["việc cần làm – người thực hiện – thời hạn nếu có"],"nguyenVan":"lời chép nguyên văn, mỗi lượt nói một dòng dạng 'Người nói: …'"}
 Viết tiếng Việt có dấu, văn phong hành chính, giữ nguyên số liệu, tên riêng.`;
       const R = await phrAI.gen(sys, prompt, 8000, { files: [{ name: 'ghi_am.' + (/mp4/.test(a.blob.type) ? 'm4a' : 'webm'), mime: a.blob.type || 'audio/webm', data }] });
-      const s = String(R.text || ''), i = s.indexOf('{'), j = s.lastIndexOf('}'); if (i < 0) throw new Error('AI không trả kết quả đúng dạng: ' + s.slice(0, 160));
-      const o = JSON.parse(s.slice(i, j + 1)); const arr = v => Array.isArray(v) ? v.filter(Boolean) : [];
-      V.ai = { noiDung: arr(o.noiDung), yKien: arr(o.yKien).map(x => typeof x === 'string' ? { t: x } : x), ketLuan: arr(o.ketLuan), viec: arr(o.viec), nguyenVan: String(o.nguyenVan || '').trim() };
-    } catch (er) { toast('AI chép lời không được: ' + (er.message || er) + (/(audio|mime|format|unsupported|inline)/i.test(String(er.message)) ? ' – nhà cung cấp AI hiện tại không nghe được âm thanh, hãy chọn Google Gemini trong Trợ lý AI.' : ''), true); }
+      V.ai = aiParse(R.text);
+    } catch (er) { toast('AI chép lời không được: ' + (er.message || er) + (noAu(er) ? ' – nhà cung cấp AI hiện tại không nghe được âm thanh, hãy chọn Google Gemini trong Trợ lý AI.' : ''), true); }
     V.busy = false; vRedraw();
   }
   function aiInsert(how) {
     const A = V.ai; if (!A) return; const keep = { tgt: V.tgt, who: V.who, ts: V.ts }; V.ts = false;
     const find = re => (heads().map(plainT).find(t => re.test(t))) || null;
     const go = (re, name, items, yk) => { if (!items.length) return; V.tgt = find(re) || name; items.forEach(x => { V.newBlk = true; V.who = yk ? (x.who || 'Thành viên') : ''; put1(tidy(yk ? x.t : x)); }); };
-    if (how === 's') { go(/^nội dung/i, 'Nội dung cuộc họp', A.noiDung); go(/ý kiến/i, 'Ý kiến các thành viên dự họp', A.yKien, 1); go(/kết luận/i, 'Kết luận của chủ trì', A.ketLuan); go(/việc cần làm/i, 'Việc cần làm', A.viec); }
+    if (how === 's') { if (!/^nội dung/i.test(A.room || '')) go(/^nội dung/i, 'Nội dung cuộc họp', A.noiDung); go(/ý kiến/i, 'Ý kiến các thành viên dự họp', A.yKien, 1); go(/kết luận/i, 'Kết luận của chủ trì', A.ketLuan); go(/việc cần làm/i, 'Việc cần làm', A.viec); }
     else if (how === 'nv') { const x = ed(); if (x) { const h = document.createElement('h2'); h.textContent = 'Lời ghi nguyên văn'; x.appendChild(h); A.nguyenVan.split(/\n+/).filter(s => s.trim()).forEach(l => { const p = document.createElement('p'); p.textContent = l.trim(); x.appendChild(p); }); } }
     Object.assign(V, keep); if (how !== 'x') { edChanged(); toast('Đã chèn vào biên bản – kiểm tra lại tên người phát biểu và số liệu.'); } V.ai = null; vRedraw();
   }
   /* --- sự kiện của bảng giọng nói --- */
   document.addEventListener('click', ev => {
     const t = ev.target.closest && ev.target.closest('[data-sc-voice] button'); if (!t) return; const D = t.dataset;
-    if (D.voX != null) { if (V.want) liveStop(); if (V.mr) V.mr.stop(); V.open = false; return vRedraw(); }
-    if (D.voM) { if (V.want) liveStop(); V.mode = D.voM; vRedraw(); if (V.mode === 'rec') recLoad(); return; }
-    if (D.voGo != null) return V.want ? liveStop() : liveStart();
+    if (D.voX != null) { if (V.rm) return toast('Đang nghe – bấm ■ Dừng trước khi đóng.', true); if (V.want) liveStop(); V.open = false; return vRedraw(); }
+    if (D.voSum != null) return roomSum();
+    if (D.voM) { if (V.rm) return toast('Đang nghe – bấm ■ Dừng trước khi đổi chế độ.', true); if (V.want) liveStop(); V.mode = D.voM; try { localStorage.setItem('phr_vo_mode', V.mode); } catch (_) { } vRedraw(); return; }
+    if (D.voGo != null) return V.mode === 'room' ? (V.rm ? roomStop() : roomStart()) : V.want ? liveStop() : liveStart();
     if (D.voSp != null) { V.who = D.voSp; V.newBlk = true; $$('#view-sct [data-vo-sp]').forEach(b => b.classList.toggle('on', b.dataset.voSp === V.who)); const i = vq('[data-vo-who]'); if (i) i.value = V.who; return; }
-    if (D.voRec != null) return V.mr ? V.mr.stop() : recStart();
     if (D.voAi) return aiRun(D.voAi);
     if (D.voDl) { const a = V.list.find(x => x.id === D.voDl); if (a) downloadBlob(a.blob, 'Ghi_am_hop_' + new Date(a.t).toISOString().slice(0, 16).replace(/[:T]/g, '-') + (/mp4/.test(a.blob.type) ? '.m4a' : '.webm')); return; }
     if (D.voDel) { if (!confirm('Xóa bản ghi âm này khỏi máy?')) return; aTx('readwrite', st => st.delete(D.voDel)).catch(() => { }); V.list = V.list.filter(x => x.id !== D.voDel); return vRedraw(); }
@@ -27525,9 +27658,11 @@ Viết tiếng Việt có dấu, văn phong hành chính, giữ nguyên số li�
   document.addEventListener('change', ev => {
     const t = ev.target; if (!t.closest || !t.closest('[data-sc-voice]')) return;
     if (t.matches('[data-vo-t]')) { V.tgt = t.value; V.newBlk = true; return vRedraw(); }
+    if (t.matches('[data-vo-sens]')) { V.sens = t.value; try { localStorage.setItem('phr_vo_sens', V.sens); } catch (_) { } return vRedraw(); }
     if (t.matches('[data-vo-ts]')) { V.ts = t.checked; return; }
     if (t.matches('[data-vo-who]')) { V.who = t.value.trim(); V.newBlk = true; setTimeout(vRedraw, 0); }
   });
+  document.addEventListener('toggle', ev => { const t = ev.target; if (t.matches && t.matches('[data-sc-voice] .vopt:first-of-type')) V.opt = t.open; }, true);
   document.addEventListener('input', ev => { const t = ev.target; if (t.matches && t.matches('[data-sc-voice] [data-vo-who]')) { V.who = t.value.trim(); V.newBlk = true; } });
 
   /* ---------- V22.556: DANH MỤC các cuộc họp, nhật ký, ghi chú đã ghi ---------- */
@@ -27540,12 +27675,13 @@ Viết tiếng Việt có dấu, văn phong hành chính, giữ nguyên số li�
       const h = parseHop(o), box = clean(o.html), td = [...box.querySelectorAll(':scope > ul.todo')].filter(u => { let h = u.previousElementSibling; while (h && h.tagName !== 'H2') h = h.previousElementSibling; return !(h && /chuẩn bị/i.test(plainT(h))); }).flatMap(u => [...u.children]).filter(li => plainT(li)), dn = td.filter(li => li.classList.contains('done')).length;
       const isHop = o.sec === 'hop', S0 = h.sec || {};
       const tday = o.day ? new Date(o.day + 'T08:00').getTime() : (dateOf(h.tg) ? new Date(dateOf(h.tg) + 'T08:00').getTime() : (o.created || 0));
-      out.push({ o, id: o.id, t: tday, loai: (secOf(o.sec) || {}).name || 'Khác', sec: o.sec, title: o.title || 'Trang chưa có tên', ct: h.ct, dd: h.dd, tp: h.tp,
-        kl: ((isHop ? S0.kl : null) || S0.kl || S0.nd || []).join('; ').slice(0, 220) || plain(o.html).slice(0, 160), yk: (S0.yk || []).filter(x => !/^người phát biểu\s*:?\s*$/i.test(x)).length,
+      out.push({ o, id: o.id, t: tday, loai: (secOf(o.sec) || {}).name || 'Khác', sec: o.sec, title: o.title || noTtl(o), ct: h.ct, dd: h.dd, tp: h.tp,
+        kl: ((isHop ? S0.kl : null) || S0.kl || S0.nd || []).join('; ').slice(0, 220) || [...(S0.khac || []), ...(S0.yk || [])].filter(x => !/^(người phát biểu\s*:?|\d\d:\d\d\s*[–-]?)$/i.test(x)).join('; ').slice(0, 160), yk: (S0.yk || []).filter(x => !/^người phát biểu\s*:?\s*$/i.test(x)).length,
         todo: td.length ? dn + '/' + td.length : '', todoOpen: td.length - dn, vb: (o.vb || []).length, txt: (o.title || '') + ' ' + plain(o.html) });
     }
     return out.sort((a, b) => b.t - a.t);
   }
+  const noTtl = o => (o.sec === 'hop' ? 'Cuộc họp ' : 'Trang ') + (t => p2(t.getHours()) + ':' + p2(t.getMinutes()) + ' ngày ' + p2(t.getDate()) + '/' + p2(t.getMonth() + 1))(new Date(o.created || o.updated || 0)) + ' (chưa đặt tên)';
   const dmYM = t => { const d = new Date(t || 0); return d.getFullYear() + '-' + p2(d.getMonth() + 1); };
   const dmD = t => { const d = new Date(t || 0); return p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear(); };
   function dmFilter(all) {
@@ -27557,8 +27693,8 @@ Viết tiếng Việt có dấu, văn phong hành chính, giữ nguyên số li�
     const cnt = k => k === 'all' ? all.length : k === 'sticky' ? all.filter(r => r.st).length : k === 'open' ? all.filter(r => r.todoOpen > 0).length : all.filter(r => r.sec === k).length;
     const tabs = [['all', 'Tất cả'], ...sections().map(s => [s.id, s.name]), ['sticky', 'Ghi chú dán'], ['open', 'Còn việc chưa xong']].filter(([k]) => k === 'all' || cnt(k));
     return `<div class="sc-full"><div class="dm-bar"><div class="dm-tabs">${tabs.map(([k, t]) => `<button type="button" data-dm-l="${e(k)}" class="${F.loai === k ? 'on' : ''}">${e(t)} <small>${cnt(k)}</small></button>`).join('')}</div>
-      <div class="dm-f"><select data-dm-m><option value="">Tất cả các tháng</option>${ms.map(m => `<option value="${m}"${m === F.thang ? ' selected' : ''}>Tháng ${m.slice(5)}/${m.slice(0, 4)}</option>`).join('')}</select>
-      <input type="search" data-dm-q placeholder="Lọc theo tên, chủ trì, nội dung…" value="${e(F.q)}"><button type="button" data-dm-x="xlsx">⬇ Excel</button><button type="button" data-dm-x="print">🖨 In</button></div></div>
+      <div class="dm-f"><select data-dm-ls aria-label="Loại">${tabs.map(([k, t]) => `<option value="${e(k)}"${F.loai === k ? ' selected' : ''}>${e(t)} (${cnt(k)})</option>`).join('')}</select><select data-dm-m aria-label="Tháng"><option value="">Tất cả các tháng</option>${ms.map(m => `<option value="${m}"${m === F.thang ? ' selected' : ''}>Tháng ${m.slice(5)}/${m.slice(0, 4)}</option>`).join('')}</select>
+      <input type="search" data-dm-q placeholder="Lọc theo tên, chủ trì, nội dung…" value="${e(F.q)}"><button type="button" data-dm-x="xlsx" title="Xuất Excel">⬇<span class="tL"> Excel</span></button><button type="button" data-dm-x="print" title="In danh mục">🖨<span class="tL"> In</span></button></div></div>
       <div data-dm-res>${dmTable()}</div></div>`;
   }
   function dmTable() {
@@ -27582,7 +27718,7 @@ Viết tiếng Việt có dấu, văn phong hành chính, giữ nguyên số li�
     if (b.dataset.dmL) { S.dm.loai = b.dataset.dmL; return draw(); }
     if (b.dataset.dmX) return dmExport(b.dataset.dmX);
   });
-  document.addEventListener('change', ev => { if (ev.target.matches && ev.target.matches('#view-sct [data-dm-m]')) { S.dm.thang = ev.target.value; const r = $('#view-sct [data-dm-res]'); if (r) r.innerHTML = dmTable(); } });
+  document.addEventListener('change', ev => { if (ev.target.matches && ev.target.matches('#view-sct [data-dm-ls]')) { S.dm.loai = ev.target.value; return draw(); } if (ev.target.matches && ev.target.matches('#view-sct [data-dm-m]')) { S.dm.thang = ev.target.value; const r = $('#view-sct [data-dm-res]'); if (r) r.innerHTML = dmTable(); } });
   document.addEventListener('input', ev => { if (ev.target.matches && ev.target.matches('#view-sct [data-dm-q]')) { S.dm.q = ev.target.value; const r = $('#view-sct [data-dm-res]'); if (r) r.innerHTML = dmTable(); } });
 
   /* ---------- xuất Word ---------- */
@@ -27740,13 +27876,14 @@ ${src}`;
     v.addEventListener('pointerdown', ev => { if (ev.target.closest('[data-sc-tools] button[data-sc-c]')) ev.preventDefault(); });
     v.addEventListener('click', async ev => {
       const li = ev.target.closest('[data-sc-ed] ul.todo > li'); if (li && ev.clientX - li.getBoundingClientRect().left < 26) { li.classList.toggle('done'); edChanged(); return; }
-      const t = ev.target.closest('button'); if (!t || !v.contains(t)) return; const D = t.dataset;
+      const t = ev.target.closest('button'), mn = $('#view-sct [data-sc-mn]'); if (mn && !(t && t.dataset.scPlus != null)) mn.hidden = true; if (!t || !v.contains(t)) return; const D = t.dataset;
+      if (D.scPlus != null) { if (mn) { mn.hidden = !mn.hidden; t.setAttribute('aria-expanded', String(!mn.hidden)); } return; }
       if (D.scC) return D.scC === 'mic' ? toggleMic() : cmd(D.scC);
       if (D.scV) { S.view = D.scV; return draw(); }
       if (D.scNew) { if (D.scNew === 'here') return newPage(S.sec === 'hop' ? 'hop' : S.sec === 'nk' ? 'nk' : 'blank'); return newPage(D.scNew); }
       if (D.scSec) { S.sec = D.scSec; S.pane = 'pages'; drawSecs(); drawPages(); const b = $('#view-sct .sc-body'); if (b) b.dataset.p = 'pages'; return; }
       if (D.scPg) return openPage(D.scPg);
-      if (D.scPane) { S.pane = D.scPane; const b = $('#view-sct .sc-body'); if (b) b.dataset.p = S.pane; return; }
+      if (D.scPane) { S.pane = D.scPane; v.classList.toggle('sc-pg', S.pane === 'page'); const b = $('#view-sct .sc-body'); if (b) b.dataset.p = S.pane; return; }
       if (D.scAddsec != null) return secDlg(null);
       if (D.scSecopt != null) return secDlg(secOf(S.sec));
       if (D.scPgopt != null) return pgDlg();
@@ -28505,8 +28642,6 @@ body.nav3 #topbar .appname,body.nav3 #topbar .appname small{color:#fff!important
  body.nav3 #phr-undo,body.nav3 #topbar [data-a=saveNow],body.nav3 #save-status{display:none!important}
  body.nav3 #topbar > button,body.nav3 #topbar > span > button{min-width:40px!important;width:auto!important;height:40px!important;padding:0 8px!important;font-size:13px!important;flex:none!important}
  body.nav3 #user-chip{max-width:44px!important;overflow:hidden!important;white-space:nowrap!important}
- body.nav3 #phr-logout-btn{font-size:0!important}
- body.nav3 #phr-logout-btn::before{content:'⏻';font-size:16px}
 }
 @media (min-width:761px) and (max-width:1279px){
  body.nav3 #topbar .appname small,body.nav3 #save-status,body.nav3 #topbar [data-a=saveNow]{display:none!important}

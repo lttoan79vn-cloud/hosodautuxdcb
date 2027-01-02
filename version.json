@@ -1,15 +1,27 @@
 {
- "version": "V22.568",
- "date": "2027-01-01",
+ "version": "V22.569",
+ "date": "2027-01-02",
  "notes": [
-  "Điện thoại: menu Nhật ký (Hồ Sơ CT … Ảnh) nằm sát menu chính, không còn khoảng trống ở giữa",
-  "Điện thoại: bấm một mục ở menu cấp 1 thì menu cấp 2 nổi lên ngay tại vị trí mục đó, các dòng hiện lần lượt; bỏ dãy nút ngang phía trên",
-  "Menu cấp 2 mở và đóng chậm hơn để thấy rõ chuyển động; chạm ra ngoài để đóng, kể cả khi đang ở Nhật ký công trình",
-  "Đổi tên menu “Việc giao” thành “Giao việc”; bỏ nút Lịch công tác trong Tổng quan",
-  "Lịch công tác thiết kế lại theo khung giao diện mới: 4 thẻ Lịch tuần, Lịch tháng, Việc được giao, Nhắc việc; lịch tuần mỗi ngày một dòng, trên điện thoại chọn ngày để xem việc",
-  "Nhật ký trên máy tính bảng không còn che thanh tiêu đề"
+  "Nút Thoát chỉ còn một biểu tượng",
+  "Giọng nói: chế độ mới “Phòng họp” nghe được giọng ở xa – tắt bộ lọc xóa giọng xa, tự khuếch đại, có thanh báo mức âm; AI chép lời theo từng đoạn 20–50 giây, đồng thời lưu bản ghi âm trên máy",
+  "Chuyển sang mục khác vẫn nghe tiếp, có nút nổi để quay lại; dừng xong bấm “Tổng hợp thành biên bản” để tách ý kiến, kết luận, việc cần làm",
+  "Chế độ “Nói gần”: không mất câu cuối khi bị ngắt, nối lại nhanh hơn",
+  "Sổ công tác trên điện thoại gọn lại: một hàng mục và nút ＋; khi viết trang thì ẩn hàng này; bảng giọng nói thu còn 3 dòng",
+  "Danh mục: lọc bằng ô chọn, thẻ ngắn gọn, bỏ chữ mẫu, trang chưa đặt tên hiện theo giờ ngày họp"
  ],
  "history": [
+  {
+   "version": "V22.569",
+   "date": "2027-01-02",
+   "notes": [
+    "Nút Thoát chỉ còn một biểu tượng",
+    "Giọng nói: chế độ mới “Phòng họp” nghe được giọng ở xa – tắt bộ lọc xóa giọng xa, tự khuếch đại, có thanh báo mức âm; AI chép lời theo từng đoạn 20–50 giây, đồng thời lưu bản ghi âm trên máy",
+    "Chuyển sang mục khác vẫn nghe tiếp, có nút nổi để quay lại; dừng xong bấm “Tổng hợp thành biên bản” để tách ý kiến, kết luận, việc cần làm",
+    "Chế độ “Nói gần”: không mất câu cuối khi bị ngắt, nối lại nhanh hơn",
+    "Sổ công tác trên điện thoại gọn lại: một hàng mục và nút ＋; khi viết trang thì ẩn hàng này; bảng giọng nói thu còn 3 dòng",
+    "Danh mục: lọc bằng ô chọn, thẻ ngắn gọn, bỏ chữ mẫu, trang chưa đặt tên hiện theo giờ ngày họp"
+   ]
+  },
   {
    "version": "V22.568",
    "date": "2027-01-01",
@@ -244,13 +256,6 @@
     "Biên bản xét chọn – tải báo giá: đọc đủ mọi trang file báo giá (trước đây chỉ đọc 4 trang đầu + 2 trang cuối nên báo giá dài bị mất các hạng mục ở giữa)",
     "Lọc hạng mục / dòng công việc mở rộng: STT dạng 1, 1.1, a), -, không STT; số 1.234.567 / 1,234,567 / 1234567; khối lượng 1,5 / 1.5; tên công việc xuống nhiều dòng; số nằm ở dòng riêng; hạng mục dạng “HẠNG MỤC …” hoặc “I. PHẦN …”; hạng mục thiếu dòng Tổng cộng thì cộng từ các dòng công việc",
     "Nút “Chuẩn lại đơn giá theo các file báo giá đã lưu” đọc lại file gốc đủ trang"
-   ]
-  },
-  {
-   "version": "V22.539",
-   "date": "2026-12-20",
-   "notes": [
-    "Dự thảo hợp đồng (đính kèm Thư mời báo giá): tự hoàn thành khi Thư mời báo giá của gói đã có ngày (ban hành) – không cần chọn ngày hoàn thành; thẻ nhập có dòng ghi chú"
    ]
   }
  ]
